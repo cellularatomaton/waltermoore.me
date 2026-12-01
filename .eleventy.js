@@ -45,14 +45,16 @@ module.exports = function(eleventyConfig) {
 
     return portfolio.map(project => {
       const markdownPath = path.join(__dirname, `src/projects/${project['project-slug']}/details.md`);
-      if (fs.existsSync(markdownPath)) {
-        const env = { projectSlug: project['project-slug'] };
-        project.details = md.render(fs.readFileSync(markdownPath, "utf-8"), env);
+      const env = { projectSlug: project['project-slug'] };
+      const markdown = fs.existsSync(markdownPath) ? fs.readFileSync(markdownPath, "utf-8").trim() : "";
+      // Narrative source, in order: details.md, then the JSON "details", then the JSON "description".
+      // An empty details.md must not hide the JSON text.
+      const narrative = markdown || (project.details || "").trim() || (project.description || "").trim();
+      if (narrative) {
+        // JSON text separates paragraphs with single newlines; markdown needs blank lines.
+        project.details = md.render(markdown || narrative.split("\n").join("\n\n"), env);
       } else {
-        const projectHasDetailsString = project.details && project.details !== "";
-        if(!projectHasDetailsString){
-          project.details = "<p>Details not available.</p>";
-        }
+        project.details = "<p>Details not available.</p>";
       }
       return project;
     });
@@ -115,6 +117,7 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy('./src/img');
+  eleventyConfig.addPassthroughCopy({ './src/Walter_Moore_Resume.pdf': 'Walter_Moore_Resume.pdf' });
   eleventyConfig.setServerOptions({
     watch: ['./public/css/styles.css']
   });

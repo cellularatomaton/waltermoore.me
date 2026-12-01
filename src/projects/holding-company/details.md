@@ -1,6 +1,6 @@
 # Perception Farms: Expanding Operations with a Craft Grow License
 
-Perception Farms is a vertically integrated cannabis company seeking to expand its operations in Chicago through a **Craft Grow license**. The initial licensing process involved a **point-based application** with various exhibits, including:
+Perception Farms is a holding company for state-licensed retail and cultivation businesses, seeking to expand its operations in Chicago through a **Craft Grow license**. The initial licensing process involved a **point-based application** with various exhibits, including:
 
 - **Exhibit D:** Continuing Education  
 - **Exhibit H:** Employment Practices  
@@ -26,10 +26,10 @@ The administrative work for the licensing process includes:
   - Participating in discussions to clarify scoring.  
   - Exploring the possibility of a limited remand.  
 
-# Vertically Integrated Cannabis Business
+# Vertically Integrated Holding Company
 
 ## Project Description
-This project involved the creation and growth of a vertically integrated cannabis business, spanning product development, regulatory compliance, and business operations in a highly regulated industry. The business was designed to manage every aspect of cannabis production and sales, from cultivation to retail, ensuring both operational efficiency and compliance with state and federal regulations.
+This project involved the creation and growth of a vertically integrated, state-licensed retail and cultivation business, spanning product development, regulatory compliance, and business operations in a highly regulated industry. The business was designed to manage every aspect of production and sales, from cultivation to retail, ensuring both operational efficiency and compliance with state and federal regulations.
 
 Key focus areas included:
 - Development of systems and processes to streamline operations, enhance customer experiences, and manage legal requirements.
