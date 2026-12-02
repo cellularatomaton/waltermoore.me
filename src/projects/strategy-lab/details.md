@@ -1,5 +1,7 @@
 # Strategy Lab
 
+![Strategy Lab: From Big Data To Big Ideas](img/strategy-lab-title.webp)
+
 ## Project Description
 The **Strategy Lab** project focused on the development and optimization of high-frequency trading systems for the futures and options markets. This initiative leveraged **Java**, **Python**, and **C++** to ensure low-latency performance and scalability. A key component of the project was the design and deployment of a custom suite for market analytics, system automation, and data visualization, utilizing the **MEAN stack** (MongoDB, Express.js, Angular.js, Node.js) with a Python and Docker-based backend.
 
@@ -24,6 +26,38 @@ The **Strategy Lab** project focused on the development and optimization of high
 5. **Component Library**:
    - Centralized definitions in `library.json` for port and component metadata.
    - Enabled import/export of strategy configurations as JSON objects, facilitating easy sharing and deployment.
+
+### A Tour of Strategy Lab
+
+![A strategy graph in the Strategy Lab editor](img/sl-graph-editor.png)
+*Flow-based strategy development: a strategy is a set of connected components, a graph.*
+
+![The Strategies list](img/sl-strategies.png)
+*Saved strategies, including FairValueTrader, Spreader, Market Data Test, Stopwatch and Echo Tree.*
+
+![An empty graph surface with the component library](img/sl-clean-slate.png)
+*A clean slate: drag and drop components from the library onto the graph surface, zoom in and out, toggle the library panel, import, export and save.*
+
+![A graph with its JSON definition alongside](img/sl-json-export.png)
+*Import or export a graph as a plain-text JSON object. Connections are dragged between component ports, and port and connection colors indicate the message type.*
+
+![Market data logging graph](img/sl-market-data-logging.png)
+*A market data logging example, with a profiling component for inline sampling.*
+
+![Selecting a component and its port groups](img/sl-port-groups.png)
+*Port groups allow user-defined filtering, for example by symbol.*
+
+![Registering a runtime instance](img/sl-instance-registration.png)
+*Registering a Strategy Lab runtime instance: instance parameters, panel toggles and save.*
+
+![The per-instance Python console](img/sl-python-console.png)
+*Each instance has its own Python console and set of parameters. The fully interactive console gives command-line control of the sandboxed runtime.*
+
+![The instrument selector](img/sl-instrument-selector.png)
+*Search for instruments and add them to the selected instance.*
+
+![Book depth for a selected instrument](img/sl-book-depth.png)
+*Select an instance instrument to populate its book depth.*
 
 ### Architecture:
 - **Frontend**: Built with **Angular.js** for an interactive graphical user interface.

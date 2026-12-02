@@ -65,7 +65,7 @@
     },{
         "project-slug": "strategy-lab",
         "company-slug": "guavatech",
-        "title": "HFT Engineering",
+        "title": "Strategy Lab",
         "image": "strategy-lab-1.webp",
         "urls": ["https://guavatech.com"],
         "skills": ["Startup"],
@@ -75,7 +75,7 @@
     },{
         "project-slug": "dedup",
         "company-slug": "guavatech",
-        "title": "HFT Engineering",
+        "title": "Low-Latency Packet Deduplication",
         "image": "dedup-1.webp",
         "urls": ["https://guavatech.com"],
         "skills": ["Startup", "Engineering", "Trading", "HFT"],
@@ -85,7 +85,7 @@
     },{
         "project-slug": "gpu-mining",
         "company-slug": "guavatech",
-        "title": "HFT Engineering",
+        "title": "GPU Cryptocurrency Mining",
         "image": "gpu-mining-1.webp",
         "urls": ["https://guavatech.com"],
         "skills": ["Startup", "Engineering", "Cryptocurrency"],
@@ -105,7 +105,7 @@
     },{
         "project-slug": "hanley-trading-platform",
         "company-slug": "hgc",
-        "title": "HFT Engineering",
+        "title": "Hanley Group Trading Platform",
         "image": "hanley-hft-1.webp",
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
         "skills": ["Financial Modeling", "Engineering"],
