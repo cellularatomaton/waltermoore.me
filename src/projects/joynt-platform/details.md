@@ -72,4 +72,4 @@ As the **Founder and CTO**, I played a pivotal role in bringing the JoYnt platfo
 
 The **JoYnt Platform** is a testament to my ability to lead complex projects, solve challenging problems, and deliver innovative solutions. By combining technical expertise, strategic thinking, and customer focus, I created a platform that not only meets the dynamic needs of the regulated retail industry but also positions itself as a leader in the market.
 
-Learn more about the JoYnt platform at: [JoYntPlatform.com](#)
+Learn more about the JoYnt platform at: [joyntshops.com](https://joyntshops.com/)
