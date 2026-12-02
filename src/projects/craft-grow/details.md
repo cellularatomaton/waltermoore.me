@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Perception Gardens is a craft grow operation designed to cultivate and dispense high-quality cannabis products in Chicago, Illinois. It is part of a vertically integrated concept that includes Perception Cannabis (a dispensary) and, in the future, Perception Labs (for processing). The operation is rooted in social equity principles, aiming to empower communities impacted by the war on drugs.
+Perception Gardens is a craft grow operation designed to cultivate high-quality products under a state Craft Grower license in Chicago, Illinois. It is part of a vertically integrated concept that includes a Perception Farms retail store and, in the future, Perception Labs (for processing). The operation is rooted in social equity principles, aiming to empower communities impacted by the war on drugs.
 
 ---
 
@@ -18,7 +18,7 @@ Perception Gardens is a craft grow operation designed to cultivate and dispense 
 
 ## Licensing and Compliance
 
-Perception Gardens is navigating the complex regulatory landscape of the Illinois cannabis industry, including applying for a Craft Grower license. This process involves meeting stringent requirements and submitting extensive documentation on various aspects of the operation, including:
+Perception Gardens is navigating the complex regulatory landscape of Illinois' licensed cultivation industry, including applying for a Craft Grower license. This process involves meeting stringent requirements and submitting extensive documentation on various aspects of the operation, including:
 
 - Principal Officer Information  
 - Operating Bylaws  

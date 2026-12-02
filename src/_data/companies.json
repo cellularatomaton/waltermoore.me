@@ -18,7 +18,7 @@
         "urls": ["https://www.perceptionfarms.com"],
         "image": "perception-farms.png",
         "slug": "pfi",
-        "description": "Perception Farms is a licensed, vertically integrating cannabis operator: a Chicago dispensary (Rogers Park, operating since 2024), a Minnesota Mezzobusiness license, a 15,000 sq ft cultivation build in Winona, and a flagship store planned in St. Paul. I own licensing, regulatory compliance, and technology across two state regimes, structured early-stage financing in an industry excluded from bank and SBA lending, and built the tracking and reporting systems behind state compliance. The group includes Perception Cannabis (the Chicago dispensary) and Perception Gardens (craft cultivation)."
+        "description": "Perception Farms is a holding company for state-licensed retail and cultivation businesses in highly regulated markets: a retail store in Chicago's Rogers Park (operating since 2024), and a Minnesota license covering cultivation in Winona, where a 15,000 sq ft facility is being built, and a flagship store planned in St. Paul. I own licensing, regulatory compliance, and technology across two state regimes, structured early-stage financing in an industry excluded from bank and SBA lending, and built the tracking and reporting systems behind state compliance."
     },{
         "title": "Product Architect (Contract)",
         "subtitle": "SKL Trading: London, UK",
@@ -31,14 +31,14 @@
         "description": "Rewrote market making platform with a modular design using ZeroMQ and Node TS. Implemented cryptocurency exchange connectivity and integrated Prometheus & Grafana metrics for improved insights. Led the development of a client UI with Redwood JS for liquidity management and analytics."
     },{
         "title": "Technology Consultant (Contract)",
-        "subtitle": "Cannabis Workforce Initiative: NY",
-        "name": "Cannabis Workforce Initiative",
+        "subtitle": "Workforce Development Institute (WDI): NY",
+        "name": "Workforce Development Institute (WDI)",
         "location": "NY",
         "date": "Nov 2023 – Feb 2024",
-        "urls": ["https://cannabisworkforce.org"],
-        "image": "cwi.jpeg",
+        "urls": ["https://wdiny.org"],
+        "image": "wdi.svg",
         "slug": "cwi",
-        "description": "Implemented a large language model integration using the OpenAI Assistant API. Led the design and development of the Career Coach system delivered as a PHP wordpress plugin."
+        "description": "Built an LLM-powered career coach on the OpenAI Assistants API and delivered it as a WordPress plugin."
     },{
         "title": "Director, Software Engineering",
         "subtitle": "Epsilon - Conversant: Chicago, IL",

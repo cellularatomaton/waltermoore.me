@@ -12,43 +12,13 @@
     },{
         "project-slug": "joynt-platform",
         "company-slug": "joynt",
-        "title": "Unified Menu Solution for Dispensaries",
+        "title": "Unified Menu Solution for Licensed Retailers",
         "image": "joynt-platform-1.webp",
         "urls": ["https://www.joyntshops.com"],
         "skills": ["Fundraising", "Sales", "Project Management", "Engineering", "Dev Ops", "Technical Writing", "Documentation"],
         "tools": ["React Native", "React", "NextJs", "Expo", "Vercel", "Github Actions", "DNS"],
         "languages": ["Typescript", "Javascript", "HTML"],
-        "description": "The JoYnt platform is a comprehensive solution for dispensary e-commerce, in-store kiosks, and digital signage, enabling seamless management of online sales, inventory, and customer orders. It integrates with point-of-sale systems like Treez for real-time tracking and regulatory compliance. With a scalable, user-friendly design, JoYnt empowers dispensary operators to adapt quickly to market changes and drive growth in the cannabis retail space."
-    },{
-        "project-slug": "dispensary",
-        "company-slug": "pfi",
-        "title": "Licensed Cannabis Dispensary",
-        "image": "dispensary-1.webp",
-        "urls": ["https://www.perceptionfarms.com", "https://www.perceptioncannabis.com"],
-        "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
-        "tools": ["Google Workspace", "Adobe Suite", "DNS"],
-        "languages": [],
-        "description": "The project involved leading the development and growth of a vertically integrated cannabis business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
-    },{
-        "project-slug": "craft-grow",
-        "company-slug": "pfi",
-        "title": "Craft Grower",
-        "image": "craft-grow-1.webp",
-        "urls": ["https://www.perceptionfarms.com", "https://www.perceptioncannabis.com"],
-        "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
-        "tools": ["Google Workspace", "Adobe Suite", "DNS"],
-        "languages": [],
-        "description": "The project involved leading the development and growth of a vertically integrated cannabis business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
-    },{
-        "project-slug": "holding-company",
-        "company-slug": "pfi",
-        "title": "Vertically Integrated Cannabis Brand",
-        "image": "holding-company-1.webp",
-        "urls": ["https://www.perceptionfarms.com", "https://www.perceptioncannabis.com"],
-        "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
-        "tools": ["Google Workspace", "Adobe Suite", "DNS", "Wix"],
-        "languages": [],
-        "description": "The project involved leading the development and growth of a vertically integrated cannabis business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
+        "description": "The JoYnt platform is a comprehensive solution for licensed retail e-commerce, in-store kiosks, and digital signage, enabling seamless management of online sales, inventory, and customer orders. It integrates with point-of-sale systems like Treez for real-time tracking and regulatory compliance. With a scalable, user-friendly design, JoYnt empowers retail operators to adapt quickly to market changes and drive growth in highly regulated retail."
     },{
         "project-slug": "skl-market-maker",
         "company-slug": "skl",
@@ -95,7 +65,7 @@
     },{
         "project-slug": "strategy-lab",
         "company-slug": "guavatech",
-        "title": "HFT Engineering",
+        "title": "Strategy Lab",
         "image": "strategy-lab-1.webp",
         "urls": ["https://guavatech.com"],
         "skills": ["Startup"],
@@ -105,7 +75,7 @@
     },{
         "project-slug": "dedup",
         "company-slug": "guavatech",
-        "title": "HFT Engineering",
+        "title": "Low-Latency Packet Deduplication",
         "image": "dedup-1.webp",
         "urls": ["https://guavatech.com"],
         "skills": ["Startup", "Engineering", "Trading", "HFT"],
@@ -115,7 +85,7 @@
     },{
         "project-slug": "gpu-mining",
         "company-slug": "guavatech",
-        "title": "HFT Engineering",
+        "title": "GPU Cryptocurrency Mining",
         "image": "gpu-mining-1.webp",
         "urls": ["https://guavatech.com"],
         "skills": ["Startup", "Engineering", "Cryptocurrency"],
@@ -135,7 +105,7 @@
     },{
         "project-slug": "hanley-trading-platform",
         "company-slug": "hgc",
-        "title": "HFT Engineering",
+        "title": "Hanley Group Trading Platform",
         "image": "hanley-hft-1.webp",
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
         "skills": ["Financial Modeling", "Engineering"],
@@ -163,28 +133,6 @@
         "languages": ["Javascript"],
         "description": "The Cryptfolio project is a Node.js-based tool that calculates market cap weighted portfolios using data from the CoinMarketCap API. Users input portfolio size and USD-denominated value, and the tool returns a portfolio with allocations based on market capitalization. It allows customization by including or excluding specific cryptocurrencies and provides output in either CLI or markdown formats, offering flexibility for various use cases.",
         "details": "Cryptfolio is a Node.js tool designed to calculate market cap weighted portfolios using data from the CoinMarketCap API. The tool allows users to input portfolio size (number of coins) and a USD-denominated notional value, and it returns a portfolio with allocations based on market capitalization. It supports customizations such as including or excluding specific cryptocurrencies and offers output in either CLI or markdown format. The project consists of two main components: a server for processing the portfolio logic and a client for displaying the results. The server connects to the CoinMarketCap API, retrieves market cap data, and calculates the portfolio weights accordingly. It then broadcasts the results to the client, which can be used to view the portfolio breakdown, including the market cap percentage and the amount of each cryptocurrency to hold. The tool also allows for flexibility in portfolio customization, such as selecting specific coins to include or exclude from the portfolio. To get started, users can install the dependencies, set up their environment variables, and run the server and client locally. Cryptfolio is useful for those looking to build a market cap weighted portfolio based on a set investment amount and is customizable to fit individual needs."
-    },{
-        "project-slug": "lottery-simulation",
-        "company-slug": "joynt",
-        "title": "Cannabis License Lottery Simulation",
-        "image": "lottery-1.webp",
-        "urls": ["https://github.com/cognitive-harmony-technologies/lottery-simulation"],
-        "skills": ["Technical Writing", "Simulation"],
-        "tools": ["Node", "Overleaf"],
-        "languages": ["Javascript", "HTML", "Latex"],
-        "description": "The Illinois Dispensary Tie Breaker Lottery Simulator is a tool developed by Cognitive Harmony Technologies in collaboration with Perception Farms, Inc, to help users assess their probability of winning a dispensary license in Illinois. By running simulations based on user input, the tool calculates the odds of success, considering factors like the number of applicants, application density, and the number of entries per participant. The simulator aims to highlight the unfairness of unlimited applications per entity, providing valuable insights for applicants and legislators.",
-        "details": "The Illinois Dispensary Tie Breaker Lottery Simulator is a tool developed by Cognitive Harmony Technologies in collaboration with Perception Farms, Inc., designed to simulate the Illinois dispensary license tie-breaker process. This simulator allows users to determine their probability of winning a license based on various parameters such as the number of simulations, application density, and the number of additional participants. The tool is aimed at helping applicants understand their chances and at raising awareness among legislators about the unfairness of unlimited applications per entity. Users can run simulations with custom input values, such as their company name and the number of applications they have submitted, and view the results to gauge their standing against other participants. The simulator is run via the command line using node.js and outputs the results in a detailed format that shows the odds for each participant, making it an invaluable resource for both applicants and policymakers concerned with the fairness of the lottery process."
-    },{
-        "project-slug": "equiseed",
-        "company-slug": "joynt",
-        "title": "Crypto Funding Whitepaper",
-        "image": "equiseed-1.webp",
-        "urls": ["https://github.com/cognitive-harmony-technologies/EquiSeed/blob/master/CHT_EquiSeed.pdf"],
-        "skills": ["Technical Writing", "Cryptocurrency"],
-        "tools": ["Overleaf"],
-        "languages": ["Latex"],
-        "description": "The Illinois Cannabis Regulation and Tax Act (CRTA) was designed to promote long-term wealth creation for communities most impacted by the war on drugs by giving social equity applicants (SECs) an advantage in the cannabis license application process. However, barriers to entry such as limited access to capital, reliance on predatory loans, and the influence of well-funded investors have hindered the success of SECs, threatening the original intent of the legislation. Cognitive Harmony Technologies, in partnership with Perception Farms, proposes a blockchain-based solution using smart contracts and a DAO to help SECs avoid predatory practices and protect their equity, ensuring the fair distribution of cannabis business licenses.",
-        "details": "EquiSeed EST & DAO is a blockchain-based solution designed to address the funding and financial challenges faced by Social Equity Companies (SECs) in the Illinois cannabis industry. The Illinois Cannabis Regulation and Tax Act (CRTA) was passed with the goal of promoting long-term wealth creation for communities that have been disproportionately impacted by the war on drugs. SECs, which include individuals from Disproportionately Impacted Areas (DIAs) or those with cannabis-related records, are given a competitive advantage in the cannabis licensing process through a 20% increase in their application scores. However, despite these advantages, SECs face significant barriers to entry, particularly in securing the capital needed for business development and build-out, which often forces them to rely on predatory investors and loan structures that undermine their long-term success.\nThe EquiSeed platform aims to solve these issues by using blockchain technology, specifically through the issuance of the EquiSeed Token (EST) and the governance of the transactions via a Decentralized Autonomous Organization (DAO). The EST represents debt from SECs to token holders, providing a decentralized and transparent way to fund cannabis businesses while protecting SECs from the predatory financial practices they currently face. The smart contracts associated with the DAO ensure that all financial transactions are automated and governed by the community, with SECs able to access funding without having to give up significant equity or fall prey to high-interest loans. This decentralized lending model allows SECs to secure the necessary capital for their businesses while maintaining control and ownership, thus aligning with the spirit of the CRTA.\nThe EquiSeed DAO is governed by a decentralized community of stakeholders, with each token holder entitled to vote on decisions related to loan approvals and platform governance. This structure allows the community to oversee and ensure the platform operates transparently, effectively, and fairly. SECs applying for loans must sign a Tokenization Agreement, which secures their loan with their cannabis business license as collateral. The platform will also include an EquiSeed Oracle to provide real-world data to the smart contracts and ensure stable coin swaps and loan paybacks. The long-term goal is to create a resilient, decentralized finance ecosystem that supports SECs in Illinois and potentially other states, helping them compete with larger, well-capitalized cannabis companies in a rapidly evolving market. Through this innovative approach, EquiSeed aims to democratize cannabis industry ownership, ensuring that the benefits of cannabis legalization reach those most affected by its criminalization."
     },{
         "project-slug": "arbmageddon",
         "company-slug": "waltermoore",
@@ -217,5 +165,58 @@
         "tools": ["Eleventy", "Vercel", "Github Actions", "SendGrid"],
         "languages": ["HTML", "Javascript"],
         "description": "Welcome to waltermoore.me, a sleek and modern portfolio site built with 11ty and styled with Tailwind CSS, showcasing Walter Moore's journey from software engineer to engineering director to founder. Deployed on Vercel for fast and reliable performance, the site highlights Walter's expertise, impactful projects, and professional philosophy with a clean, responsive design. Explore a dynamic timeline, portfolio of work, and insights into how Walter bridges technology and business to drive meaningful results."
+    
+    },{
+        "project-slug": "dispensary",
+        "company-slug": "pfi",
+        "title": "Licensed Retail Store",
+        "image": "dispensary-1.webp",
+        "urls": ["https://www.perceptionfarms.com"],
+        "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
+        "tools": ["Google Workspace", "Adobe Suite", "DNS"],
+        "languages": [],
+        "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
+    },{
+        "project-slug": "craft-grow",
+        "company-slug": "pfi",
+        "title": "Craft Grower",
+        "image": "craft-grow-1.webp",
+        "urls": ["https://www.perceptionfarms.com"],
+        "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
+        "tools": ["Google Workspace", "Adobe Suite", "DNS"],
+        "languages": [],
+        "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
+    },{
+        "project-slug": "holding-company",
+        "company-slug": "pfi",
+        "title": "Vertically Integrated Holding Company",
+        "image": "holding-company-1.webp",
+        "urls": ["https://www.perceptionfarms.com"],
+        "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
+        "tools": ["Google Workspace", "Adobe Suite", "DNS", "Wix"],
+        "languages": [],
+        "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
+    },{
+        "project-slug": "lottery-simulation",
+        "company-slug": "joynt",
+        "title": "Retail License Lottery Simulation",
+        "image": "lottery-1.webp",
+        "urls": ["https://github.com/cognitive-harmony-technologies/lottery-simulation"],
+        "skills": ["Technical Writing", "Simulation"],
+        "tools": ["Node", "Overleaf"],
+        "languages": ["Javascript", "HTML", "Latex"],
+        "description": "The Illinois retail license tie-breaker lottery simulator is a tool developed by Cognitive Harmony Technologies in collaboration with Perception Farms, Inc, to help users assess their probability of winning a retail license in Illinois. By running simulations based on user input, the tool calculates the odds of success, considering factors like the number of applicants, application density, and the number of entries per participant. The simulator aims to highlight the unfairness of unlimited applications per entity, providing valuable insights for applicants and legislators.",
+        "details": "The Illinois retail license tie-breaker lottery simulator is a tool developed by Cognitive Harmony Technologies in collaboration with Perception Farms, Inc., designed to simulate the Illinois retail license tie-breaker process. This simulator allows users to determine their probability of winning a license based on various parameters such as the number of simulations, application density, and the number of additional participants. The tool is aimed at helping applicants understand their chances and at raising awareness among legislators about the unfairness of unlimited applications per entity. Users can run simulations with custom input values, such as their company name and the number of applications they have submitted, and view the results to gauge their standing against other participants. The simulator is run via the command line using node.js and outputs the results in a detailed format that shows the odds for each participant, making it an invaluable resource for both applicants and policymakers concerned with the fairness of the lottery process."
+    },{
+        "project-slug": "equiseed",
+        "company-slug": "joynt",
+        "title": "Crypto Funding Whitepaper",
+        "image": "equiseed-1.webp",
+        "urls": ["https://github.com/cognitive-harmony-technologies/EquiSeed/blob/master/CHT_EquiSeed.pdf"],
+        "skills": ["Technical Writing", "Cryptocurrency"],
+        "tools": ["Overleaf"],
+        "languages": ["Latex"],
+        "description": "Illinois' licensing law, the CRTA, was designed to promote long-term wealth creation for communities most impacted by the war on drugs by giving social equity applicants (SECs) an advantage in the state license application process. However, barriers to entry such as limited access to capital, reliance on predatory loans, and the influence of well-funded investors have hindered the success of SECs, threatening the original intent of the legislation. Cognitive Harmony Technologies, in partnership with Perception Farms, proposes a blockchain-based solution using smart contracts and a DAO to help SECs avoid predatory practices and protect their equity, ensuring the fair distribution of state business licenses.",
+        "details": "EquiSeed EST & DAO is a blockchain-based solution designed to address the funding and financial challenges faced by Social Equity Companies (SECs) in Illinois' state-licensed retail and cultivation industry. Illinois' licensing law, the CRTA, was passed with the goal of promoting long-term wealth creation for communities that have been disproportionately impacted by the war on drugs. SECs, which include individuals from Disproportionately Impacted Areas (DIAs) or those with qualifying arrest or conviction records, are given a competitive advantage in the licensing process through a 20% increase in their application scores. However, despite these advantages, SECs face significant barriers to entry, particularly in securing the capital needed for business development and build-out, which often forces them to rely on predatory investors and loan structures that undermine their long-term success.\nThe EquiSeed platform aims to solve these issues by using blockchain technology, specifically through the issuance of the EquiSeed Token (EST) and the governance of the transactions via a Decentralized Autonomous Organization (DAO). The EST represents debt from SECs to token holders, providing a decentralized and transparent way to fund licensed businesses while protecting SECs from the predatory financial practices they currently face. The smart contracts associated with the DAO ensure that all financial transactions are automated and governed by the community, with SECs able to access funding without having to give up significant equity or fall prey to high-interest loans. This decentralized lending model allows SECs to secure the necessary capital for their businesses while maintaining control and ownership, thus aligning with the spirit of the CRTA.\nThe EquiSeed DAO is governed by a decentralized community of stakeholders, with each token holder entitled to vote on decisions related to loan approvals and platform governance. This structure allows the community to oversee and ensure the platform operates transparently, effectively, and fairly. SECs applying for loans must sign a Tokenization Agreement, which secures their loan with their state business license as collateral. The platform will also include an EquiSeed Oracle to provide real-world data to the smart contracts and ensure stable coin swaps and loan paybacks. The long-term goal is to create a resilient, decentralized finance ecosystem that supports SECs in Illinois and potentially other states, helping them compete with larger, well-capitalized operators in a rapidly evolving market. Through this innovative approach, EquiSeed aims to democratize industry ownership, ensuring that the benefits of legalization reach those most affected by its criminalization."
     }
 ]
