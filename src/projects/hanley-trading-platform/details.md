@@ -14,6 +14,8 @@ The **Hanley Group Trading Platform** project involved the development and manag
   - Improved financial models for market making across asset classes, including:
     - **Energy**, **foreign exchange**, **treasury**, and **agricultural futures and options**.
   - Leveraged **Matlab**, **Python**, and **C#** to enhance trading strategies.
+- **Machine Learning**:
+  - Implemented and backtested **support vector machines** and **genetic algorithms** in the high-frequency trading platform.
 
 ### Contributions:
 - **Platform Development**: Built a scalable, high-frequency trading platform tailored for proprietary market-making needs.

@@ -108,10 +108,20 @@
         "title": "Hanley Group Trading Platform",
         "image": "hanley-hft-1.webp",
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
-        "skills": ["Financial Modeling", "Engineering"],
+        "skills": ["Financial Modeling", "Engineering", "Machine Learning", "Support Vector Machines", "Genetic Algorithms", "Backtesting"],
         "tools": [".Net", "WCF", "MVC", "Websocket"],
         "languages": ["C#", "Python", "Matlab", "FIX", "FAST"],
-        "description": "The project involved the development and management of a high-frequency trading platform at INTL Hanley, using C#, WPF, and FIX/FAST protocols for proprietary market making in the futures and options markets. Additionally, I designed and implemented a web application with C#, WCF, and MVC for OTC term structured derivatives valuation and book management. My role at Hanley Group focused on improving financial models for market making across multiple asset classes, utilizing Matlab, Python, and C# to enhance trading strategies."
+        "description": "The project involved the development and management of a high-frequency trading platform at INTL Hanley, using C#, WPF, and FIX/FAST protocols for proprietary market making in the futures and options markets. Additionally, I designed and implemented a web application with C#, WCF, and MVC for OTC term structured derivatives valuation and book management. My role at Hanley Group focused on improving financial models for market making across multiple asset classes, utilizing Matlab, Python, and C# to enhance trading strategies. I also implemented and backtested support vector machines and genetic algorithms in the platform."
+    },{
+        "project-slug": "machine-learning",
+        "company-slug": "waltermoore",
+        "title": "Personal Machine Learning Projects",
+        "image": "machine-learning-1.webp",
+        "urls": [],
+        "skills": ["Machine Learning"],
+        "tools": ["TensorFlow", "PyTorch", "JAX", "Keras"],
+        "languages": [],
+        "description": "Low-stakes personal projects with TensorFlow, PyTorch, JAX and Keras, for example autonomous drone training and market-event sentiment analysis."
     },{
         "project-slug": "bybit-market-maker",
         "company-slug": "waltermoore",
