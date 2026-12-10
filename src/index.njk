@@ -119,14 +119,14 @@ title: Walter Moore — Product, Solutions and AI Enablement
 <section id="technical-background" class="mb-16">
   <div class="container mx-auto px-6">
     <h3 class="text-3xl font-bold text-center mb-6">Technical Foundation</h3>
-    <p class="text-lg text-center max-w-3xl mx-auto mb-4">Before Joynt, I spent six years as Director of Software Engineering at Epsilon (Conversant), and before that I built high-frequency trading systems at Hanley Group (later INTL FCStone) and Nuvatek. More recently I worked on crypto trading at SKL. The charts below count the projects in my portfolio by skill, tool, and language.</p>
+    <p class="text-lg text-center max-w-3xl mx-auto mb-4">Before Joynt, I spent six years as Director of Software Engineering at Epsilon (Conversant), and before that I built high-frequency trading systems at Hanley Group (later INTL FCStone) and Nuvatek. More recently I worked on crypto trading at SKL. The charts below count the projects in my portfolio by skill, tool, language, and protocol or format.</p>
   </div>
 </section>
 
 <section id="skill-chart" class="mb-16">
   <div class="container mx-auto px-6">
     <h2 class="text-2xl text-center font-bold">Project Count By Skill</h2>
-    <div class="chart-container w-full max-w-5xl h-[500px] mx-auto">
+    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ collections.skillCounts.length * 24 + 80 }}px">
       <canvas id="skillsChart"></canvas>
     </div>
   </div>
@@ -134,8 +134,10 @@ title: Walter Moore — Product, Solutions and AI Enablement
 
 <section id="tool-chart" class="mb-16">
   <div class="container mx-auto px-6">
+    {% set sharedTools = collections.toolCounts | minCount(2) %}
     <h2 class="text-2xl text-center font-bold">Project Count By Tool</h2>
-    <div class="chart-container w-full max-w-5xl h-[800px] mx-auto">
+    <p class="text-center mt-2">Tools used in two or more projects. Each project page lists all of its tools ({{ collections.toolCounts.length }} in all).</p>
+    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ sharedTools.length * 24 + 80 }}px">
       <canvas id="toolsChart"></canvas>
     </div>
   </div>
@@ -144,8 +146,17 @@ title: Walter Moore — Product, Solutions and AI Enablement
 <section id="language-chart" class="mb-16">
   <div class="container mx-auto px-6">
     <h2 class="text-2xl text-center font-bold">Project Count By Language</h2>
-    <div class="chart-container w-full max-w-5xl h-[500px] mx-auto">
+    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ collections.languageCounts.length * 24 + 80 }}px">
       <canvas id="languagesChart"></canvas>
+    </div>
+  </div>
+</section>
+
+<section id="protocol-chart" class="mb-16">
+  <div class="container mx-auto px-6">
+    <h2 class="text-2xl text-center font-bold">Project Count By Protocol &amp; Format</h2>
+    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ collections.protocolCounts.length * 24 + 80 }}px">
+      <canvas id="protocolsChart"></canvas>
     </div>
   </div>
 </section>
@@ -222,7 +233,7 @@ title: Walter Moore — Product, Solutions and AI Enablement
 </script>
 
 <script>
-  window.toolCounts = {{ collections.toolCounts | jsonify | safe }};
+  window.toolCounts = {{ collections.toolCounts | minCount(2) | jsonify | safe }};
   document.addEventListener("DOMContentLoaded", () => {
   if (!window.toolCounts) {
     console.error("Tool data not found!");
@@ -306,6 +317,55 @@ title: Walter Moore — Product, Solutions and AI Enablement
           const index = elements[0].index;
           const language = labels[index];
           window.location.href = `/portfolio?language=${encodeURIComponent(language)}`;
+        }
+      },
+
+      plugins: {
+        legend: {
+          display: false // 👈 Hides the legend
+        },
+      },
+    }
+  });
+});
+</script>
+
+<script>
+  window.protocolCounts = {{ collections.protocolCounts | jsonify | safe }};
+  document.addEventListener("DOMContentLoaded", () => {
+  if (!window.protocolCounts) {
+    console.error("Protocol data not found!");
+    return;
+  }
+
+  const labels = window.protocolCounts.map(item => item.protocol);
+  const data = window.protocolCounts.map(item => item.count);
+
+  const ctx = document.getElementById("protocolsChart").getContext("2d");
+
+  new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels: labels,
+      datasets: [
+        {
+          label: "Protocol Count",
+          data: data,
+          backgroundColor: window.tailwindColors.red,
+          borderColor: window.tailwindColors.redDark,
+          borderWidth: 1
+        }
+      ]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      onClick: (event, elements) => {
+        if (elements.length > 0) {
+          const index = elements[0].index;
+          const protocol = labels[index];
+          window.location.href = `/portfolio?protocol=${encodeURIComponent(protocol)}`;
         }
       },
 

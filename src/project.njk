@@ -65,6 +65,18 @@ pagination:
         </div>
         {% endif %}
     
+        {% if project.protocols and project.protocols.length > 0 %}
+        <!-- Protocols & Formats -->
+        <div class="w-full mb-6">
+          <h4 class="text-xl font-semibold mb-2">Protocols &amp; Formats</h4>
+          <div class="flex flex-wrap gap-2">
+            {% for protocol in project.protocols %}
+            <span class="inline-block px-3 py-1 text-sm bg-minimal-red text-minimal-redDark rounded-full">{{ protocol }}</span>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+
         {% if project.urls and project.urls.length > 0 %}
         <!-- Links -->
         <div class="w-full mb-6">

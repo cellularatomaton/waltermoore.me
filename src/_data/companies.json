@@ -21,7 +21,17 @@
         "group": "perception-farms",
         "description": "Perception Farms is a holding company for state-licensed retail and cultivation businesses in highly regulated markets: a retail store in Chicago's Rogers Park (operating since 2024), and a Minnesota license covering cultivation in Winona, where a 15,000 sq ft facility is being built, and a flagship store planned in St. Paul. I own licensing, regulatory compliance, and technology across two state regimes, structured early-stage financing in an industry excluded from bank and SBA lending, and built the tracking and reporting systems behind state compliance."
     },{
-        "title": "Product Architect (Contract)",
+        "title": "Co-Founder",
+        "subtitle": "Voxy AI: Remote",
+        "name": "Voxy AI",
+        "location": "Remote",
+        "date": "Feb 2023 – Apr 2025",
+        "urls": ["https://github.com/voxy-ai/guides"],
+        "image": "voxy.svg",
+        "slug": "voxy",
+        "description": "Took a conversational AI product for businesses to a working MVP: lead qualification, follow-up and telephony. Built retrieval-augmented generation in 2023, a LangChain service on Pub/Sub that grounded ChatGPT and PaLM answers in each client's knowledge base through custom embeddings. Wrote the TypeScript back end (Redis, Postgres), the Gatsby/React front end and the embeddable chat widget, deployed with Docker on Google Cloud."
+    },{
+        "title": "Senior Software Architect (Contract)",
         "subtitle": "SKL Trading: London, UK",
         "name": "SKL Trading",
         "location": "London, UK",
@@ -29,7 +39,7 @@
         "urls": ["https://www.sklventures.io"],
         "image": "skl.svg",
         "slug": "skl",
-        "description": "Rewrote market making platform with a modular design using ZeroMQ and Node TS. Implemented cryptocurency exchange connectivity and integrated Prometheus & Grafana metrics for improved insights. Led the development of a client UI with Redwood JS for liquidity management and analytics."
+        "description": "Rewrote market making platform with a modular design using ZeroMQ and Node TS. Implemented cryptocurrency exchange connectivity and integrated Prometheus & Grafana metrics for improved insights. Led the development of a client UI with RedwoodJS for liquidity management and analytics."
     },{
         "title": "Technology Consultant (Contract)",
         "subtitle": "Workforce Development Institute (WDI): NY",

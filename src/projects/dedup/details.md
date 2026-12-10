@@ -1,7 +1,7 @@
 # FPGA-Based Low-Latency Packet Deduplication System for Cross-Exchange Arbitrage
 
 ## Overview
-This project implemented a high-performance system leveraging **low-level C code** and the **Open Onload interface** to minimize latency in cross-exchange arbitrage. Designed for financial markets, the system utilized **FPGA NIC interfaces** to mirror **commodity and equity futures and options** over multiple physical routes, such as **fiber optics** and **microwave links**, while ensuring packet deduplication at the destination.
+This project implemented a high-performance system leveraging **low-level C code** and the **OpenOnload interface** to minimize latency in cross-exchange arbitrage. Designed for financial markets, the system utilized **FPGA NIC interfaces** to mirror **commodity and equity futures and options** over multiple physical routes, such as **fiber optics** and **microwave links**, while ensuring packet deduplication at the destination.
 
 ## Objectives
 - **Minimize Latency:** Provide ultra-low latency to support cross-exchange arbitrage in competitive financial markets.
@@ -13,8 +13,8 @@ This project implemented a high-performance system leveraging **low-level C code
    - High-speed data transmission and processing using FPGA NICs.
    - Support for packet mirroring across multiple physical routes.
 
-2. **Open Onload Interface:**
-   - Utilized Open Onload for accelerated networking performance and ultra-low latency packet processing.
+2. **OpenOnload Interface:**
+   - Utilized OpenOnload for accelerated networking performance and ultra-low latency packet processing.
 
 3. **Packet Deduplication Algorithm:**
    - Implemented efficient deduplication logic to filter redundant packets at the destination.
