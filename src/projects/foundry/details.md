@@ -29,7 +29,7 @@ Three comments are the whole control surface: `@foundry go`, `@foundry restart`,
 
 ## My Role: Creator
 
-I designed and built Foundry to run JoYnt's engineering as a one-person organization directing a team of AI developer agents. It applies what I learned leading engineering teams and building trading and regulatory reporting systems: speed is only valuable when you can prove what happened.
+I designed and built Foundry to run JoYnt's engineering as a one-person organization directing a team of AI developer agents. It applies what I learned leading engineering teams and building trading and regulatory reporting systems: speed is only valuable when you can prove what happened. Joynt is now developed entirely by AI agents through Foundry, and my merged pull request rate is 5.5x my 12-month average.
 
 - **Code**: [github.com/joyntshops/foundry](https://github.com/joyntshops/foundry)
 - **Live demo with real agent pull requests**: [github.com/joyntshops/foundry-demo](https://github.com/joyntshops/foundry-demo)
