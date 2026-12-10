@@ -31,7 +31,7 @@
         "slug": "voxy",
         "description": "Took a conversational AI product for businesses to a working MVP: lead qualification, follow-up and telephony. Built retrieval-augmented generation in 2023, a LangChain service on Pub/Sub that grounded ChatGPT and PaLM answers in each client's knowledge base through custom embeddings. Wrote the TypeScript back end (Redis, Postgres), the Gatsby/React front end and the embeddable chat widget, deployed with Docker on Google Cloud."
     },{
-        "title": "Product Architect (Contract)",
+        "title": "Senior Software Architect (Contract)",
         "subtitle": "SKL Trading: London, UK",
         "name": "SKL Trading",
         "location": "London, UK",
