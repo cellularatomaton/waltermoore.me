@@ -55,7 +55,7 @@ Built using **11ty (Eleventy)**, a highly customizable static site generator, an
 
 ### **Problem-Solving and Transition**
 - Demonstrates the ability to synthesize technical skills with business acumen.
-- Presents my current focus: engineering leadership and governed, AI-driven software delivery.
+- Presents my current focus: product leadership, forward deployed and solutions engineering, implementation, technical sales, and AI enablement, with engineering depth behind it.
 
 ---
 
@@ -65,7 +65,7 @@ The primary purpose of **WalterMoore.me** is to present my professional journey 
 
 - **Showcasing Career Evolution**: Highlighting my path from engineer to engineering director to founder.
 - **Demonstrating Versatility**: Showcasing the breadth of my technical, design, and strategic skills.
-- **Curating a Personal Brand**: Aligning my online presence with my career aspirations and goals in consulting and sales.
+- **Curating a Personal Brand**: Aligning my online presence with the roles I'm pursuing in product, solutions, implementation, technical sales, and AI enablement.
 
 This project is not just a portfolio but a comprehensive representation of my ability to create engaging, technically sound solutions while aligning them with business strategies.
 

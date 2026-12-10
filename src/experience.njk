@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: Portfolio - Walter Moore
+title: Experience - Walter Moore
 ---
 
 <!-- About Section -->
@@ -23,7 +23,7 @@ title: Portfolio - Walter Moore
 <section id="timeline" class="mb-16">
   <div class="container mx-auto px-6">
     <div class="relative border-l-2 border-minimal-primary">
-      {% for company in companies %}
+      {% for company in companies | visible %}
       <div class="mb-8 mx-6 flex items-center">
       
         <!-- Timeline Marker -->

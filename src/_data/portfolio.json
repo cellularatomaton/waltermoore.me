@@ -8,7 +8,7 @@
         "skills": ["AI Agents", "Engineering", "Dev Ops", "Compliance", "Technical Writing", "Documentation"],
         "tools": ["Github Actions", "Claude Code", "Node", "Git"],
         "languages": ["Typescript"],
-        "description": "Foundry is an open-source GitHub Action that turns a GitHub issue into a verified pull request. Comment \"@foundry go\" and Foundry claims the issue, runs a coding agent (Claude Code, aider, or any CLI) in an isolated git worktree, gates on the repository's lint, typecheck, build, and test commands, opens a PR, and stands up a preview. Humans review and approve; Foundry rebases, waits for CI, and merges. It runs JoYnt's agent-driven development and is MIT licensed."
+        "description": "Foundry is an open-source GitHub Action that turns a GitHub issue into a verified pull request. Comment \"@foundry go\" and Foundry claims the issue, runs a coding agent (Claude Code, aider, or any CLI) in an isolated git worktree, gates on the repository's lint, typecheck, build, and test commands, opens a PR, and stands up a preview. Humans review and approve; Foundry rebases, waits for CI, and merges. It is MIT licensed. Joynt is now developed entirely by AI agents through Foundry, and my merged pull request rate is 5.5x my 12-month average."
     },{
         "project-slug": "joynt-platform",
         "company-slug": "joynt",
@@ -18,7 +18,7 @@
         "skills": ["Fundraising", "Sales", "Project Management", "Engineering", "Dev Ops", "Technical Writing", "Documentation"],
         "tools": ["React Native", "React", "NextJs", "Expo", "Vercel", "Github Actions", "DNS"],
         "languages": ["Typescript", "Javascript", "HTML"],
-        "description": "The JoYnt platform is a comprehensive solution for licensed retail e-commerce, in-store kiosks, and digital signage, enabling seamless management of online sales, inventory, and customer orders. It integrates with point-of-sale systems like Treez for real-time tracking and regulatory compliance. With a scalable, user-friendly design, JoYnt empowers retail operators to adapt quickly to market changes and drive growth in highly regulated retail."
+        "description": "The JoYnt platform is a retail SaaS platform I built and still develop: e-commerce, in-store kiosks, digital signage and menu boards. I own the product, the P&L and the customer relationships, and I've spent the last two years helping retailers roll these systems out. It integrates with point-of-sale systems like Treez for real-time tracking and regulatory compliance. With a scalable, user-friendly design, JoYnt empowers retail operators to adapt quickly to market changes and drive growth in highly regulated retail."
     },{
         "project-slug": "skl-market-maker",
         "company-slug": "skl",
@@ -49,7 +49,7 @@
         "skills": ["Project Management", "Product Management", "Customer Success", "Engineering", "Technical Writing", "Documentation"],
         "tools": ["Linux", "Docker", "Elastic Search", "Logstash", "Kabana", "OpenAPI"],
         "languages": ["Java", "Javascript", "HTML"],
-        "description": "The project involved leading the design, development, testing, and deployment of Java server-side and JS client-side components for Conversant's RTB, CRM, and DMP platforms, operating at global scale. I was responsible for ensuring seamless deployments across hundreds to thousands of data center nodes, managing large-scale data processing, and maintaining high-performance solutions. Additionally, I led technical documentation efforts, including creating the OpenAPI Swagger server for API references, ensuring clear communication and system reliability across the organization.",
+        "description": "The project involved leading the design, development, testing, and deployment of Java server-side and JS client-side components for Conversant's RTB, CRM, and DMP platforms, operating at global scale. I was responsible for ensuring seamless deployments across hundreds to thousands of data center nodes, managing large-scale data processing, and maintaining high-performance solutions. As Director of Software Engineering, I led 10 to 15 developers on the ad server API and on Universal Site Tag through its go-to-market. Additionally, I led technical documentation efforts, including creating the OpenAPI Swagger server for API references, ensuring clear communication and system reliability across the organization.",
         "details": "The Conversant RTB, CRM, and DMP platforms are designed to manage large-scale data processing for digital advertising, handling massive volumes of real-time data across a global infrastructure. The platforms provide real-time bidding (RTB), customer relationship management (CRM), and data management platform (DMP) services, allowing clients to target and analyze audiences at scale. The project involved the design and development of Java server-side components and JS client-side components, which were implemented across numerous global data centers, handling hundreds to thousands of bare metal nodes. With an emphasis on scalability and performance, the platform was built to handle big data challenges, ensuring seamless deployment, high throughput, and low-latency processing. A key part of the project was developing and deploying the OpenAPI Swagger server, which hosted internal API reference documentation, facilitating smooth collaboration between technical teams. My Role: As Director of Software Engineering for the Ad Server API Team, I led the design, development, testing, and deployment of core components for the Conversant RTB, CRM, and DMP platforms. I guided my team through the creation of Java server-side components and JS client-side components, ensuring they were optimized for global scalability and integration with the platform’s overall architecture. I oversaw the development process to ensure adherence to best practices and quality assurance standards, focusing on optimizing data processing pipelines and achieving high performance across millions of data points. I also played a pivotal role in coordinating the deployment of these components across global data centers, ensuring efficient use of infrastructure and the scalability necessary to meet the growing demands of the platform. In addition to my technical leadership, I developed extensive documentation, including API reference guides using OpenAPI Swagger and detailed narrative and technical guides in Confluence, ensuring clarity and consistency across internal teams. This experience equipped me with a deep understanding of distributed systems, large-scale deployments, and big data challenges, all while ensuring the platform remained reliable, performant, and scalable to meet the needs of a fast-paced digital advertising industry."
     },{
         "project-slug": "artemis",
@@ -174,10 +174,11 @@
         "skills": ["Technical Writing", "Engineering", "UX", "Technical Writing", "Documentation"],
         "tools": ["Eleventy", "Vercel", "Github Actions", "SendGrid"],
         "languages": ["HTML", "Javascript"],
-        "description": "Welcome to waltermoore.me, a sleek and modern portfolio site built with 11ty and styled with Tailwind CSS, showcasing Walter Moore's journey from software engineer to engineering director to founder. Deployed on Vercel for fast and reliable performance, the site highlights Walter's expertise, impactful projects, and professional philosophy with a clean, responsive design. Explore a dynamic timeline, portfolio of work, and insights into how Walter bridges technology and business to drive meaningful results."
+        "description": "waltermoore.me is my portfolio site, built with 11ty, styled with Tailwind CSS and deployed on Vercel. It covers my work as an engineer, engineering director and founder, with a timeline of companies and a portfolio of projects."
     
     },{
         "project-slug": "dispensary",
+        "group": "perception-farms",
         "company-slug": "pfi",
         "title": "Licensed Retail Store",
         "image": "dispensary-1.webp",
@@ -188,6 +189,7 @@
         "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
     },{
         "project-slug": "craft-grow",
+        "group": "perception-farms",
         "company-slug": "pfi",
         "title": "Craft Grower",
         "image": "craft-grow-1.webp",
@@ -198,6 +200,7 @@
         "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
     },{
         "project-slug": "holding-company",
+        "group": "perception-farms",
         "company-slug": "pfi",
         "title": "Vertically Integrated Holding Company",
         "image": "holding-company-1.webp",
@@ -208,6 +211,7 @@
         "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
     },{
         "project-slug": "lottery-simulation",
+        "group": "perception-farms",
         "company-slug": "joynt",
         "title": "Retail License Lottery Simulation",
         "image": "lottery-1.webp",
@@ -219,6 +223,7 @@
         "details": "The Illinois retail license tie-breaker lottery simulator is a tool developed by Cognitive Harmony Technologies in collaboration with Perception Farms, Inc., designed to simulate the Illinois retail license tie-breaker process. This simulator allows users to determine their probability of winning a license based on various parameters such as the number of simulations, application density, and the number of additional participants. The tool is aimed at helping applicants understand their chances and at raising awareness among legislators about the unfairness of unlimited applications per entity. Users can run simulations with custom input values, such as their company name and the number of applications they have submitted, and view the results to gauge their standing against other participants. The simulator is run via the command line using node.js and outputs the results in a detailed format that shows the odds for each participant, making it an invaluable resource for both applicants and policymakers concerned with the fairness of the lottery process."
     },{
         "project-slug": "equiseed",
+        "group": "perception-farms",
         "company-slug": "joynt",
         "title": "Crypto Funding Whitepaper",
         "image": "equiseed-1.webp",

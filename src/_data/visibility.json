@@ -1,0 +1,4 @@
+{
+    "_comment": "Groups listed in hiddenGroups are left out of the build: their company entry, project cards and pages, home page card and links, and their skill, tool and language counts. Remove a group from this list to show it again. Entries join a group with a \"group\" field in companies.json or portfolio.json.",
+    "hiddenGroups": ["perception-farms"]
+}

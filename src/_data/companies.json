@@ -8,7 +8,7 @@
         "urls": ["https://www.joyntshops.com"],
         "image": "joynt.png",
         "slug": "joynt",
-        "description": "Retail SaaS for state-licensed, highly regulated markets: e-commerce, kiosk, digital signage, and a next-generation store operating platform. I run product and engineering end to end, with AI developer agents as the build team. I created Foundry, an open-source GitHub Action that turns issues into verified pull requests with human-gated merges and a full audit trail, and built the first production integration on the Treez headless e-commerce API."
+        "description": "A retail SaaS platform I built and still develop: e-commerce, in-store kiosks, digital signage and menu boards. I own the product, the P&L and the customer relationships, and I've spent the last two years helping retailers roll these systems out. Joynt began as Cognitive Harmony Technologies, which in 2021 used language models to check state license applications before submission; over 30 companies used it. I also built Foundry, my open-source tool that runs Claude Code on GitHub issues and opens a pull request only when lint, tests and build pass. Joynt is now developed entirely by AI agents through Foundry, and my merged pull request rate is 5.5x my 12-month average."
     },{
         "title": "Co-Founder & President (Part-time)",
         "subtitle": "Perception Farms: Chicago, IL",
@@ -18,6 +18,7 @@
         "urls": ["https://www.perceptionfarms.com"],
         "image": "perception-farms.png",
         "slug": "pfi",
+        "group": "perception-farms",
         "description": "Perception Farms is a holding company for state-licensed retail and cultivation businesses in highly regulated markets: a retail store in Chicago's Rogers Park (operating since 2024), and a Minnesota license covering cultivation in Winona, where a 15,000 sq ft facility is being built, and a flagship store planned in St. Paul. I own licensing, regulatory compliance, and technology across two state regimes, structured early-stage financing in an industry excluded from bank and SBA lending, and built the tracking and reporting systems behind state compliance."
     },{
         "title": "Product Architect (Contract)",
@@ -48,7 +49,7 @@
         "urls": ["https://www.conversant.com"],
         "image": "conversant.png",
         "slug": "conversant",
-        "description": "Led the Ad Server API team responsible for the Java server-side and JavaScript client-side components of Epsilon's real-time bidding, CRM, and DMP platforms. Owned design, delivery, and global rollout of components running on hundreds to thousands of bare-metal nodes across data centers worldwide, and set the coding standards, review practices, and QA gates for a system where every change shipped at web scale."
+        "description": "Six years leading the Ad Server API team of 10 to 15 developers, responsible for the Java server-side and JavaScript client-side components of Epsilon's real-time bidding, CRM, and DMP platforms, and for Universal Site Tag through its go-to-market. Owned design, delivery, and global rollout of components running on hundreds to thousands of bare-metal nodes across data centers worldwide, and set the coding standards, review practices, and QA gates for a system where every change shipped at web scale."
     },{
         "title": "Chief Architect",
         "subtitle": "Nuvatek: Chicago, IL",

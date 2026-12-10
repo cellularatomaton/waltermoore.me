@@ -10,12 +10,22 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addGlobalData("tailwindDarkThemeColor", tailwindConfig.exportedColors.black);
   eleventyConfig.addGlobalData("tailwindLightThemeColor", tailwindConfig.exportedColors.lightgray);
 
-  const companiesData = require("./src/_data/companies.json");
+  // Entries whose "group" is listed in src/_data/visibility.json hiddenGroups are left out of the build.
+  const { hiddenGroups = [] } = require("./src/_data/visibility.json");
+  const isVisible = item => !(item && item.group && hiddenGroups.includes(item.group));
+  eleventyConfig.addFilter("visible", items => (items || []).filter(isVisible));
+
+  const companiesData = require("./src/_data/companies.json").filter(isVisible);
   eleventyConfig.addCollection("companies", function () {
     return companiesData;
   });
 
-  const portfolio = require("./src/_data/portfolio.json");
+  const allProjects = require("./src/_data/portfolio.json");
+  const portfolio = allProjects.filter(isVisible);
+  // Hidden projects' folders are skipped entirely, so their details.md is not rendered as a page.
+  allProjects.filter(project => !isVisible(project)).forEach(project => {
+    eleventyConfig.ignores.add(`src/projects/${project['project-slug']}/**`);
+  });
   eleventyConfig.addCollection("projects", function(collectionApi) {
     const md = new markdownIt();
 
@@ -127,7 +137,7 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addFilter("filterByCompany", (projects, companySlug) => {
-    return projects.filter(project => project['company-slug'] === companySlug);
+    return projects.filter(project => isVisible(project) && project['company-slug'] === companySlug);
   });
 
   eleventyConfig.addFilter("findCompany", (slug, companies) => {
