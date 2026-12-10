@@ -5,9 +5,10 @@
         "title": "Foundry: Governance for AI Coding Agents",
         "image": "foundry-1.webp",
         "urls": ["https://github.com/joyntshops/foundry", "https://github.com/joyntshops/foundry-demo", "https://www.npmjs.com/package/@joynt/foundry"],
-        "skills": ["AI Agents", "Engineering", "Dev Ops", "Compliance", "Technical Writing", "Documentation"],
-        "tools": ["Github Actions", "Claude Code", "Node", "Git"],
-        "languages": ["Typescript"],
+        "skills": ["AI Agents", "AI Enablement", "Product Management", "Engineering", "Dev Ops", "Compliance", "Technical Writing", "Documentation"],
+        "tools": ["GitHub Actions", "Claude Code", "Aider", "Node.js", "npm", "Git", "Octokit", "Commander", "Vitest", "esbuild", "AWS Secrets Manager"],
+        "languages": ["TypeScript", "Shell"],
+        "protocols": ["HTTP", "REST", "JSON", "YAML", "JWT", "Markdown", "UML"],
         "description": "Foundry is an open-source GitHub Action that turns a GitHub issue into a verified pull request. Comment \"@foundry go\" and Foundry claims the issue, runs a coding agent (Claude Code, aider, or any CLI) in an isolated git worktree, gates on the repository's lint, typecheck, build, and test commands, opens a PR, and stands up a preview. Humans review and approve; Foundry rebases, waits for CI, and merges. It is MIT licensed. Joynt is now developed entirely by AI agents through Foundry, and my merged pull request rate is 5.5x my 12-month average."
     },{
         "project-slug": "joynt-platform",
@@ -15,10 +16,44 @@
         "title": "Unified Menu Solution for Licensed Retailers",
         "image": "joynt-platform-1.webp",
         "urls": ["https://www.joyntshops.com"],
-        "skills": ["Fundraising", "Sales", "Project Management", "Engineering", "Dev Ops", "Technical Writing", "Documentation"],
-        "tools": ["React Native", "React", "NextJs", "Expo", "Vercel", "Github Actions", "DNS"],
-        "languages": ["Typescript", "Javascript", "HTML"],
+        "skills": ["Product Management", "Customer Success", "Implementation", "Sales", "Fundraising", "Project Management", "Engineering", "Dev Ops", "Technical Writing", "Documentation"],
+        "tools": ["React Native", "React", "Next.js", "Expo", "Expo Router", "EAS", "Solito", "NativeWind", "Tailwind CSS", "styled-components", "Sanity", "Vercel", "Vercel KV", "GitHub Actions", "DNS"],
+        "languages": ["TypeScript", "JavaScript", "GROQ"],
+        "protocols": ["HTTP", "REST", "JSON", "HTML", "UML"],
         "description": "The JoYnt platform is a retail SaaS platform I built and still develop: e-commerce, in-store kiosks, digital signage and menu boards. I own the product, the P&L and the customer relationships, and I've spent the last two years helping retailers roll these systems out. It integrates with point-of-sale systems like Treez for real-time tracking and regulatory compliance. With a scalable, user-friendly design, JoYnt empowers retail operators to adapt quickly to market changes and drive growth in highly regulated retail."
+    },{
+        "project-slug": "joynt-store-platform",
+        "company-slug": "joynt",
+        "title": "Store Operating Platform: POS, Inventory & Seed-to-Sale Tracking",
+        "image": "joynt-store-platform-1.webp",
+        "urls": ["https://www.joyntshops.com"],
+        "skills": ["Product Management", "Implementation", "Compliance", "AI Agents", "AI Enablement", "Engineering", "Cloud Architecture", "Dev Ops", "Data Modeling", "Technical Writing", "Documentation"],
+        "languages": ["TypeScript", "SQL", "PL/pgSQL", "HCL", "Shell", "JavaScript"],
+        "tools": ["NestJS", "TypeORM", "PostgreSQL", "Redis", "Bull", "Kafka", "Amazon MSK", "OpenSearch", "Socket.IO", "Next.js", "React", "TanStack Query", "Tailwind CSS", "Recharts", "Express", "EJS", "Passport", "Zod", "Swagger", "MJML", "sharp", "Winston", "Jest", "Stripe", "SendGrid", "Telnyx", "PrintNode", "Metrc", "Treez", "Google Analytics", "Amazon Cognito", "Amazon S3", "Amazon SES", "AWS KMS", "AWS Secrets Manager", "Amazon ECS", "Amazon ECR", "Amazon RDS", "Amazon ElastiCache", "AWS Lambda", "Elastic Load Balancing", "Route 53", "CloudWatch", "OpenTelemetry", "Prometheus", "Terraform", "Docker", "GitHub Actions", "Claude Code", "Foundry"],
+        "protocols": ["HTTP", "REST", "OpenAPI", "WebSocket", "Webhooks", "JSON", "YAML", "JWT", "OAuth", "SMTP", "CSV", "ZPL", "ESC/POS", "OTLP", "HTML", "UML"],
+        "description": "The store operating platform behind Joynt, for state-licensed retailers: point of sale, inventory, CRM, loyalty, messaging, analytics, e-commerce and state seed-to-sale tracking through Metrc, with a Treez integration for stores that keep their existing POS.\nIt is a multi-tenant NestJS and PostgreSQL API with Kafka events, OpenSearch, Redis queues and Socket.IO, a Next.js admin, and a server-rendered storefront. Receipt and label printing go through PrintNode, payments through Stripe, and texts through Telnyx. It runs on AWS, managed with Terraform, with blue/green production deploys, migrations in the deploy pipeline, and a preview environment for each pull request.\nI own the product and review every change; the code is written by AI coding agents through Foundry."
+    },{
+        "project-slug": "voxy-ai",
+        "company-slug": "voxy",
+        "title": "Voxy: Managed Conversational AI",
+        "image": "voxy-ai-1.webp",
+        "urls": ["https://github.com/voxy-ai/guides"],
+        "skills": ["AI Agents", "LLM Applications", "Retrieval-Augmented Generation", "Conversational AI", "Product Management", "Startup", "Engineering", "Cloud Architecture", "Technical Writing"],
+        "languages": ["TypeScript", "JavaScript", "Python", "SQL"],
+        "tools": ["LangChain", "Steamship", "OpenAI", "PaLM", "Google Document AI", "Prisma", "PostgreSQL", "Redis", "Apollo Server", "Apollo Client", "TypeGraphQL", "React", "React Admin", "Gatsby", "Vite", "styled-components", "Auth0", "HubSpot", "Express", "tsoa", "Swagger", "Node.js", "Google Cloud Pub/Sub", "Cloud SQL", "Cloud Build", "Cloud Storage", "Docker"],
+        "protocols": ["GraphQL", "HTTP", "REST", "OpenAPI", "JSON", "YAML", "JWT", "HTML", "UML"],
+        "description": "Voxy was a managed conversational-AI service for businesses that I co-founded and took to a working MVP: AI agents that qualified leads, followed up and handled telephony, with a handoff to a person.\nIn 2023 I built retrieval-augmented generation for it: a LangChain service on Pub/Sub that grounded ChatGPT and PaLM answers in each client's knowledge base, with client documents ingested through Document AI. I wrote the TypeScript back end (a GraphQL API over Prisma and Postgres, with an admin dashboard for agents, personalities and knowledge bases), the Gatsby landing site and the embeddable chat widget, deployed with Docker on Google Cloud.\nI also wrote a business implementation guide to large language models for executives, which is public."
+    },{
+        "project-slug": "comply-ai",
+        "company-slug": "joynt",
+        "title": "Comply AI: Regulation Q&A Bot",
+        "image": "comply-ai-1.webp",
+        "urls": [],
+        "skills": ["LLM Applications", "Retrieval-Augmented Generation", "Conversational AI", "Compliance", "Engineering"],
+        "languages": ["Python", "Shell"],
+        "tools": ["LangChain", "OpenAI", "Chroma", "tiktoken", "Flask", "Gunicorn", "Dialogflow CX", "Google Cloud Run", "Cloud Build", "Docker", "Poppler", "Invoke", "pytest", "structlog", "Renovate"],
+        "protocols": ["HTTP", "REST", "Webhooks", "JSON", "PDF"],
+        "description": "A 2023 consulting bot, built at Cognitive Harmony Technologies, that answered questions from regulatory knowledge bases. Each knowledge base lists a state's rules and regulations as PDFs; the bot downloads and converts them to text, indexes them in a Chroma vector store with LangChain and OpenAI embeddings, and answers through a Flask webhook behind a Dialogflow CX agent, deployed on Google Cloud Run."
     },{
         "project-slug": "skl-market-maker",
         "company-slug": "skl",
@@ -26,8 +61,9 @@
         "image": "skl-market-maker-1.webp",
         "urls": ["https://www.sklventures.io"],
         "skills": ["Engineering", "UX", "Technical Writing", "Documentation"],
-        "tools": ["ZeroMQ", "Node", "PM2", "Prometheus", "Grafana"],
-        "languages": [],
+        "tools": ["ZeroMQ", "Node.js", "PM2", "Prometheus", "Grafana", "Kubernetes"],
+        "languages": ["TypeScript"],
+        "protocols": ["WebSocket", "REST", "HTTP", "JSON", "UML"],
         "description": "The project involved a complete rewrite of SKL Trading's market making platforms, with a focus on modular design using ZeroMQ and Node TS. I led the development of exchange connectivity integrations and tools to streamline processes, while implementing Prometheus metrics for enhanced operational insights through Grafana visualization."
     },{
         "project-slug": "skl-client-portal",
@@ -36,10 +72,22 @@
         "image": "skl-client-portal-1.webp",
         "urls": ["https://www.sklventures.io"],
         "skills": ["Engineering", "UX", "Technical Writing", "Documentation"],
-        "tools": ["Redwood JS"],
-        "languages": ["Typescript"],
+        "tools": ["RedwoodJS", "React", "Chart.js", "Redis", "Render", "Kubernetes", "Prometheus", "Grafana"],
+        "languages": ["TypeScript"],
+        "protocols": ["GraphQL", "HTTP", "JSON", "HTML", "UML"],
         "description": "I spearheaded the design and development of a client UI with Redwood JS, enabling liquidity management across multiple pools and exchanges with consolidated views and analytics for SKL’s clients.",
         "details": "SKL Trading Market Making Platform: The SKL Trading Market Making Platform was developed to optimize trading strategies and provide liquidity across multiple financial exchanges. The project involved a complete rewrite of the platform, focusing on a modular design using ZeroMQ and Node TS to enhance scalability, flexibility, and performance. The platform integrates a variety of exchange connectivity solutions and uses Prometheus for operational monitoring, with Grafana used for data visualization, enabling deep insights into market operations. A key feature was the development of a client-facing UI using Redwood JS, which allows clients to manage liquidity across multiple liquidity pools and exchanges, providing consolidated views, tools, analytics, and asset management capabilities. This platform is designed to provide seamless connectivity, high performance, and real-time visibility for market-making operations. My Role: As Senior Lead Developer, I led the complete rewrite of the market-making platform, creating a modular design that allowed for scalability and future enhancements. I oversaw the development of exchange connectivity solutions, which streamlined the process of connecting with various trading platforms and enabled seamless market operations. Additionally, I integrated Prometheus metrics across the platform, providing real-time operational insights and using Grafana for data visualization. I also led the development of the client-facing UI with Redwood JS, enabling liquidity management across exchanges with advanced analytics and asset management tools. Lastly, I contributed to the planning and execution of migrating the platform to Kubernetes to unlock greater scalability and reliability, ensuring the platform could handle increasing workloads and provide high availability."
+    },{
+        "project-slug": "wdi-career-coach",
+        "company-slug": "cwi",
+        "title": "AI Career Coach",
+        "image": "wdi-career-coach-1.webp",
+        "urls": ["https://wdiny.org"],
+        "skills": ["AI Agents", "LLM Applications", "Conversational AI", "Implementation", "Data Modeling", "Engineering"],
+        "languages": ["PHP", "JavaScript"],
+        "tools": ["WordPress", "OpenAI Assistants API", "Elementor", "Advanced Custom Fields", "WP-CLI", "Algolia", "jQuery", "Composer"],
+        "protocols": ["HTTP", "REST", "AJAX", "JSON", "XML", "HTML"],
+        "description": "For the Workforce Development Institute I built a career coach for a New York workforce program, shipped as a WordPress plugin. Job seekers and employers keep profiles, job openings, skills, education and goals as structured records, and a chat assistant on the OpenAI Assistants API coaches each user, keeping one conversation thread per person."
     },{
         "project-slug": "universal-site-tag",
         "company-slug": "conversant",
@@ -47,8 +95,9 @@
         "image": "universal-site-tag-1.webp",
         "urls": ["https://www.conversant.com"],
         "skills": ["Project Management", "Product Management", "Customer Success", "Engineering", "Technical Writing", "Documentation"],
-        "tools": ["Linux", "Docker", "Elastic Search", "Logstash", "Kabana", "OpenAPI"],
-        "languages": ["Java", "Javascript", "HTML"],
+        "tools": ["Linux", "Docker", "Maven", "Jenkins", "Kafka", "Greenplum", "PostgreSQL", "OpenTSDB", "Elasticsearch", "Logstash", "Kibana", "Nginx", "Swagger", "Wireshark", "Postman", "Charles Proxy"],
+        "languages": ["Java", "JavaScript"],
+        "protocols": ["HTTP", "REST", "OpenAPI", "JSON", "HTML", "UML"],
         "description": "The project involved leading the design, development, testing, and deployment of Java server-side and JS client-side components for Conversant's RTB, CRM, and DMP platforms, operating at global scale. I was responsible for ensuring seamless deployments across hundreds to thousands of data center nodes, managing large-scale data processing, and maintaining high-performance solutions. As Director of Software Engineering, I led 10 to 15 developers on the ad server API and on Universal Site Tag through its go-to-market. Additionally, I led technical documentation efforts, including creating the OpenAPI Swagger server for API references, ensuring clear communication and system reliability across the organization.",
         "details": "The Conversant RTB, CRM, and DMP platforms are designed to manage large-scale data processing for digital advertising, handling massive volumes of real-time data across a global infrastructure. The platforms provide real-time bidding (RTB), customer relationship management (CRM), and data management platform (DMP) services, allowing clients to target and analyze audiences at scale. The project involved the design and development of Java server-side components and JS client-side components, which were implemented across numerous global data centers, handling hundreds to thousands of bare metal nodes. With an emphasis on scalability and performance, the platform was built to handle big data challenges, ensuring seamless deployment, high throughput, and low-latency processing. A key part of the project was developing and deploying the OpenAPI Swagger server, which hosted internal API reference documentation, facilitating smooth collaboration between technical teams. My Role: As Director of Software Engineering for the Ad Server API Team, I led the design, development, testing, and deployment of core components for the Conversant RTB, CRM, and DMP platforms. I guided my team through the creation of Java server-side components and JS client-side components, ensuring they were optimized for global scalability and integration with the platform’s overall architecture. I oversaw the development process to ensure adherence to best practices and quality assurance standards, focusing on optimizing data processing pipelines and achieving high performance across millions of data points. I also played a pivotal role in coordinating the deployment of these components across global data centers, ensuring efficient use of infrastructure and the scalability necessary to meet the growing demands of the platform. In addition to my technical leadership, I developed extensive documentation, including API reference guides using OpenAPI Swagger and detailed narrative and technical guides in Confluence, ensuring clarity and consistency across internal teams. This experience equipped me with a deep understanding of distributed systems, large-scale deployments, and big data challenges, all while ensuring the platform remained reliable, performant, and scalable to meet the needs of a fast-paced digital advertising industry."
     },{
@@ -57,20 +106,22 @@
         "title": "Treasury HFT Engineering",
         "image": "artemis-1.webp",
         "urls": ["https://guavatech.com"],
-        "skills": ["Startup"],
-        "tools": [],
-        "languages": [],
+        "skills": ["Startup", "Engineering", "Trading", "HFT", "Software Architecture"],
+        "tools": ["Linux", "Boost.Python", "RabbitMQ", "Wireshark", "Postman"],
+        "languages": ["Java", "Python", "C++", "C"],
+        "protocols": ["AMQP", "HTTP", "JSON", "UML"],
         "description": "The project involved developing and optimizing high-frequency trading systems for futures and options markets, using Java, Python, and C++. I designed and deployed a custom suite for market analytics, system automation, and data visualization, utilizing the MEAN stack and integrating various systems using RabbitMQ. Additionally, I led the development of a cross-exchange cryptocurrency trading system and a proof-of-concept GPU cryptocurrency mining system, while ensuring high-performance and low-latency operations across distributed data centers.",
-        "details": "The project involved the development and optimization of high-frequency trading systems in the futures and options markets, leveraging Java, Python, and C++ to ensure low-latency performance and scalability. A key component of the project was the design and deployment of a custom suite for market analytics, system automation, and data visualization, utilizing the MEAN stack (MongoDB, Express.js, Angular.js, Node.js) with a Python and Docker-based backend. This suite allowed for high performance, providing low-level system access via a C++ plugin model. Additionally, I integrated several disparate systems using RabbitMQ as a messaging middle layer to ensure seamless communication between components. As part of a skunkworks initiative, I also prototyped and deployed a GPU-based cryptocurrency mining system, leveraging excess energy in existing data center infrastructure, and conducted research into blockchain and smart contract technologies, which led to the development of a dark chain offering. Furthermore, I created a cross-exchange cryptocurrency trading system, enabling more efficient trading across multiple platforms. My role as Chief Architect and Lead Developer involved overseeing the design, optimization, and extension of trading systems, ensuring they met the demanding needs of the futures and options markets. I also led the development of the analytics suite and trading systems, ensuring seamless integration of technologies and scalability for expanding into new markets. As the senior technical writer, I was responsible for documenting APIs, creating internal user guides, pitch presentations, and UX writing to support both internal teams and client-facing communication. I maintained and improved low-latency exchange message deduplication and quality of service (QoS) systems, ensuring the platform delivered the highest performance across physically separate data centers, contributing to the success and scalability of the platform."
+        "details": "The project involved the development and optimization of high-frequency trading systems in the futures and options markets, leveraging Java, Python, and C++ to ensure low-latency performance and scalability. A key component of the project was the design and deployment of a custom suite for market analytics, system automation, and data visualization, utilizing the MEAN stack (MongoDB, Express.js, Angular.js, Node.js) with a Python and Docker-based backend. This suite allowed for high performance, providing low-level system access via a C++ plugin model. Additionally, I integrated several disparate systems using RabbitMQ as a messaging middle layer to ensure seamless communication between components. As part of a skunkworks initiative, I also prototyped and deployed a GPU-based cryptocurrency mining system, leveraging excess energy in existing data center infrastructure, and conducted research into blockchain and smart contract technologies, which led to a concept for a private-chain (dark chain) offering that did not go past the design stage. Furthermore, I created a cross-exchange cryptocurrency trading system, enabling more efficient trading across multiple platforms. My role as Chief Architect and Lead Developer involved overseeing the design, optimization, and extension of trading systems, ensuring they met the demanding needs of the futures and options markets. I also led the development of the analytics suite and trading systems, ensuring seamless integration of technologies and scalability for expanding into new markets. As the senior technical writer, I was responsible for documenting APIs, creating internal user guides, pitch presentations, and UX writing to support both internal teams and client-facing communication. I maintained and improved low-latency exchange message deduplication and quality of service (QoS) systems, ensuring the platform delivered the highest performance across physically separate data centers, contributing to the success and scalability of the platform."
     },{
         "project-slug": "strategy-lab",
         "company-slug": "guavatech",
         "title": "Strategy Lab",
         "image": "strategy-lab-1.webp",
         "urls": ["https://guavatech.com"],
-        "skills": ["Startup"],
-        "tools": [],
-        "languages": [],
+        "skills": ["Startup", "Engineering", "Trading", "HFT", "Data Visualization", "UX"],
+        "tools": ["MongoDB", "Express", "AngularJS", "Node.js", "Docker", "RabbitMQ", "Boost.Python", "Linux", "Wireshark", "Postman"],
+        "languages": ["JavaScript", "Python", "C++", "Java"],
+        "protocols": ["AMQP", "HTTP", "REST", "JSON", "HTML", "UML"],
         "description": "The project involved developing and optimizing high-frequency trading systems for futures and options markets, using Java, Python, and C++. I designed and deployed a custom suite for market analytics, system automation, and data visualization, utilizing the MEAN stack and integrating various systems using RabbitMQ."
     },{
         "project-slug": "dedup",
@@ -78,9 +129,10 @@
         "title": "Low-Latency Packet Deduplication",
         "image": "dedup-1.webp",
         "urls": ["https://guavatech.com"],
-        "skills": ["Startup", "Engineering", "Trading", "HFT"],
-        "tools": ["Open Onload"],
+        "skills": ["Startup", "Engineering", "Trading", "HFT", "Low-Latency Networking"],
+        "tools": ["OpenOnload", "Solarflare NICs", "FPGA NICs", "Linux", "Wireshark"],
         "languages": ["C"],
+        "protocols": ["UDP Multicast"],
         "description": "I maintained and improved low-latency exchange message deduplication and quality of service (QoS) systems, ensuring the platform delivered the highest performance across physically separate data centers, contributing to the success and scalability of the platform."
     },{
         "project-slug": "gpu-mining",
@@ -88,19 +140,21 @@
         "title": "GPU Cryptocurrency Mining",
         "image": "gpu-mining-1.webp",
         "urls": ["https://guavatech.com"],
-        "skills": ["Startup", "Engineering", "Cryptocurrency"],
-        "tools": ["GETH"],
+        "skills": ["Startup", "Engineering", "Cryptocurrency", "Hardware"],
+        "tools": ["Geth", "Linux", "SketchUp"],
         "languages": ["Python"],
-        "description": "As part of a skunkworks initiative, I prototyped and deployed a GPU-based cryptocurrency mining system, leveraging excess energy capacity in existing data center infrastructure, and conducted research into blockchain and smart contract technologies, which led to the development of a dark chain offering."
+        "protocols": [],
+        "description": "As part of a skunkworks initiative, I prototyped and deployed a GPU-based cryptocurrency mining system, leveraging excess energy capacity in existing data center infrastructure, and conducted research into blockchain and smart contract technologies, which led to a concept for a private-chain (dark chain) offering that did not go past the design stage."
     },{
         "project-slug": "large-trader-reporting",
         "company-slug": "stonex",
         "title": "Large Trader Reporting",
         "image": "large-trader-reporting-1.webp",
         "urls": ["https://www.stonex.com"],
-        "skills": ["Financial Modeling", "Compliance", "Engineering", "Trading", "Options Pricing"],
-        "tools": [".Net", "RabbitMQ", "MongoDB"],
-        "languages": ["C#", "UML"],
+        "skills": ["Compliance", "Regulatory Reporting", "Engineering", "Trading"],
+        "tools": [".NET", "RabbitMQ", "MongoDB", "WebSphere MQ", "JMS"],
+        "languages": ["C#"],
+        "protocols": ["FIX", "FpML", "AMQP", "SOAP", "REST", "HTTP", "FTP", "JSON", "UML"],
         "description": "The project involved developing and delivering liquidity routing, monitoring, reconciliation, and Dodd-Frank large-trader reporting solutions at INTL FCStone, using a RabbitMQ, MongoDB, and C#-based communication layer to integrate with various third-party middleware solutions. I also contributed significantly to technical writing, creating API and UML documentation for internal teams and business case proposals for decision-makers."
     },{
         "project-slug": "hanley-trading-platform",
@@ -108,29 +162,43 @@
         "title": "Hanley Group Trading Platform",
         "image": "hanley-hft-1.webp",
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
-        "skills": ["Financial Modeling", "Engineering", "Machine Learning", "Support Vector Machines", "Genetic Algorithms", "Backtesting"],
-        "tools": [".Net", "WCF", "MVC", "Websocket"],
-        "languages": ["C#", "Python", "Matlab", "FIX", "FAST"],
+        "skills": ["Financial Modeling", "Options Pricing", "Engineering", "Machine Learning", "Support Vector Machines", "Genetic Algorithms", "Backtesting"],
+        "tools": [".NET", "WPF", "WCF", "ASP.NET MVC"],
+        "languages": ["C#", "Python", "MATLAB"],
+        "protocols": ["FIX", "FAST", "WebSocket", "HTTP", "UML"],
         "description": "The project involved the development and management of a high-frequency trading platform at INTL Hanley, using C#, WPF, and FIX/FAST protocols for proprietary market making in the futures and options markets. Additionally, I designed and implemented a web application with C#, WCF, and MVC for OTC term structured derivatives valuation and book management. My role at Hanley Group focused on improving financial models for market making across multiple asset classes, utilizing Matlab, Python, and C# to enhance trading strategies. I also implemented and backtested support vector machines and genetic algorithms in the platform."
     },{
         "project-slug": "machine-learning",
         "company-slug": "waltermoore",
         "title": "Personal Machine Learning Projects",
         "image": "machine-learning-1.webp",
-        "urls": [],
-        "skills": ["Machine Learning"],
-        "tools": ["TensorFlow", "PyTorch", "JAX", "Keras"],
-        "languages": [],
-        "description": "Low-stakes personal projects with TensorFlow, PyTorch, JAX and Keras, for example autonomous drone training and market-event sentiment analysis."
+        "urls": ["https://github.com/cellularatomaton/cryptelligence"],
+        "skills": ["Machine Learning", "Reinforcement Learning", "Imitation Learning", "Computer Vision", "Robotics", "Natural Language Processing", "Simulation"],
+        "tools": ["TensorFlow", "PyTorch", "JAX", "Keras", "Stable-Baselines3", "Gymnasium", "PyBullet", "Ultralytics YOLOv8", "OpenCV", "CasADi", "NumPy", "SciPy", "Weights & Biases", "TensorBoard", "Docker", "CUDA", "NVIDIA Jetson", "TensorRT", "Node.js", "natural", "Twitter API", "Coinbase (GDAX) API"],
+        "languages": ["Python", "JavaScript"],
+        "protocols": ["WebSocket", "HTTP", "REST", "JSON", "YAML"],
+        "description": "Low-stakes personal projects with TensorFlow, PyTorch, JAX and Keras. The current one is an autonomous drone racing agent that flies from a single camera and a noisy IMU: a YOLOv8 gate detector and an extended Kalman filter feed a model-predictive controller, and a PPO teacher policy trained in a PyBullet simulator is distilled into a vision-only student network, with domain randomization for sim-to-real transfer and TensorRT export for an NVIDIA Jetson.\nAn earlier one, Cryptelligence (2017), trained a Naive Bayes classifier on Bitcoin tweets, labeled by the Coinbase (GDAX) price and volume moves that followed each tweet, and streamed live buy and sell signals over a WebSocket."
+    },{
+        "project-slug": "portfolio-predict",
+        "company-slug": "waltermoore",
+        "title": "Prediction-Market Portfolio Optimizer",
+        "image": "portfolio-predict-1.webp",
+        "urls": ["https://github.com/cellularatomaton/portfolio-predict"],
+        "skills": ["Quantitative Finance", "Portfolio Optimization", "Machine Learning", "Natural Language Processing", "Backtesting", "Data Engineering"],
+        "languages": ["Python"],
+        "tools": ["NumPy", "pandas", "SciPy", "scikit-learn", "CVXPY", "DuckDB", "PyArrow", "sentence-transformers", "yfinance", "Polymarket API", "httpx", "Click", "Rich", "Plotly", "Jinja2", "Pydantic", "pytest", "Ruff", "mypy", "Black"],
+        "protocols": ["HTTP", "REST", "JSON", "YAML", "Parquet", "HTML", "Markdown"],
+        "description": "A command-line tool I use for my own investing. It builds long-only sector and ETF portfolios using Polymarket prediction markets as signals: it maps markets to sectors with sentence embeddings, forecasts returns with ridge, elastic-net and rolling-correlation models under walk-forward validation with point-in-time features, and sets weights by mean-variance or max-Sharpe optimization in CVXPY with Ledoit-Wolf covariance shrinkage and position and sector caps. Each run writes an HTML report and a manifest so results can be reproduced."
     },{
         "project-slug": "bybit-market-maker",
         "company-slug": "waltermoore",
         "title": "ByBit Market Maker",
         "image": "bybit-market-maker-1.webp",
         "urls": ["https://github.com/cellularatomaton/bybit-market-maker"],
-        "skills": ["Engingeering", "Cryptocurrency", "Trading", "Technical Writing"],
-        "tools": ["Node", "GCP", "CRA", "Websocket"],
-        "languages": ["Javascript"],
+        "skills": ["Engineering", "Cryptocurrency", "Trading", "Technical Writing"],
+        "tools": ["Node.js", "React", "Chakra UI", "Emotion", "Framer Motion", "Axios", "Create React App", "Google Cloud", "Bybit API"],
+        "languages": ["JavaScript"],
+        "protocols": ["WebSocket", "REST", "HTTP", "JSON"],
         "description": "The Bybit Market Maker is a proof-of-concept market making strategy that utilizes the Bybit v5 API, a Node.js websocket server, and a React front-end for real-time monitoring. The server connects to Bybit's public and private websocket streams, tracks the market state, and broadcasts updates to the front-end UI, which triggers market-making actions upon user interaction. Key challenges included overcoming IP blocking by Bybit and setting up infrastructure on Google Cloud Run to ensure smooth operation, with future enhancements suggested for better data handling and improved logging."
     },{
         "project-slug": "cryptfolio",
@@ -138,9 +206,10 @@
         "title": "Market Cap Weighted Portfolio Calculator",
         "image": "cryptfolio-1.webp",
         "urls": ["https://github.com/cellularatomaton/cryptfolio/blob/master/README_CLI.md", "https://github.com/cellularatomaton/cryptfolio/blob/master/README_BT.md"],
-        "skills": ["Engineering"],
-        "tools": ["Node"],
-        "languages": ["Javascript"],
+        "skills": ["Engineering", "Cryptocurrency", "Finance"],
+        "tools": ["Node.js", "Express", "Handlebars", "Cheerio", "Morgan", "argparse", "CoinMarketCap API"],
+        "languages": ["JavaScript"],
+        "protocols": ["HTTP", "JSON", "HTML"],
         "description": "The Cryptfolio project is a Node.js-based tool that calculates market cap weighted portfolios using data from the CoinMarketCap API. Users input portfolio size and USD-denominated value, and the tool returns a portfolio with allocations based on market capitalization. It allows customization by including or excluding specific cryptocurrencies and provides output in either CLI or markdown formats, offering flexibility for various use cases.",
         "details": "Cryptfolio is a Node.js tool designed to calculate market cap weighted portfolios using data from the CoinMarketCap API. The tool allows users to input portfolio size (number of coins) and a USD-denominated notional value, and it returns a portfolio with allocations based on market capitalization. It supports customizations such as including or excluding specific cryptocurrencies and offers output in either CLI or markdown format. The project consists of two main components: a server for processing the portfolio logic and a client for displaying the results. The server connects to the CoinMarketCap API, retrieves market cap data, and calculates the portfolio weights accordingly. It then broadcasts the results to the client, which can be used to view the portfolio breakdown, including the market cap percentage and the amount of each cryptocurrency to hold. The tool also allows for flexibility in portfolio customization, such as selecting specific coins to include or exclude from the portfolio. To get started, users can install the dependencies, set up their environment variables, and run the server and client locally. Cryptfolio is useful for those looking to build a market cap weighted portfolio based on a set investment amount and is customizable to fit individual needs."
     },{
@@ -149,9 +218,10 @@
         "title": "Cross Exchange Triangle Arbitrage",
         "image": "arbmageddon-1.webp",
         "urls": ["https://github.com/cellularatomaton/arbmageddon/blob/master/README.md", "https://www.loom.com/share/311ce3f6707c45cb9082277617d7d952"],
-        "skills": ["Engineering", "Cryptocurrency"],
-        "tools": ["Node", "ExpressJs", "Axios", "VueJs", "Lodash", "Websocket", "Winston", "Webpack"],
-        "languages": ["Typescript", "HTML"],
+        "skills": ["Engineering", "Cryptocurrency", "Trading"],
+        "tools": ["Node.js", "Express", "Vue", "Axios", "Lodash", "Winston", "Webpack", "Babel", "EJS", "vis.js", "Coinbase (GDAX) API", "Binance API"],
+        "languages": ["TypeScript", "JavaScript"],
+        "protocols": ["WebSocket", "REST", "HTTP", "JSON", "HTML"],
         "description": "ArbMageddon is a cryptocurrency arbitrage toolset built with Node.js, designed to facilitate arbitrage trading across multiple exchanges. The project is structured into three main components: a common module for models, strategies, and pricing logic; a server module that uses Express to host an asset graph and provide WebSocket or HTTP connections; and a single-page application (SPA) for user interaction with the system. This tool enables users to access real-time arbitrage opportunities by connecting to various exchanges, with a backend server managing the asset graph and a frontend UI for visualizing and executing trades.",
         "details": "ArbMageddon is a cryptocurrency arbitrage toolset built using Node.js, designed to identify and exploit arbitrage opportunities across multiple cryptocurrency exchanges. The project is divided into three main components: the common module, the server, and the single-page application (SPA). The common module contains the core functionality of the system, including models, trading strategies, exchange integrations, and pricing logic, which are shared across the other components. This module forms the backbone of the toolset, ensuring that all exchanges and trading strategies are consistently managed and executed. The server component, which runs on an Express server, hosts an instance of the asset graph built from the common module, and facilitates communication with the user interface through WebSocket or HTTP endpoints. This setup allows for real-time updates and synchronization between the backend and frontend components.\nThe backend server is responsible for managing the connections to various cryptocurrency exchanges, ensuring that the system is always up-to-date with the latest market data. By connecting to these exchanges, the server builds the asset graph, which represents the arbitrage opportunities available across multiple platforms. The server component is highly modular, enabling it to integrate with a variety of exchanges, and is designed to handle high-frequency trading scenarios with minimal latency. It also provides HTTP and WebSocket endpoints for communication, enabling real-time data flow to the user interface. To launch the server, users must install dependencies and run the server with debugging enabled, ensuring a smooth setup and operation for arbitrage activities.\nThe frontend is built as a single-page application (SPA) using modern JavaScript frameworks, providing a user-friendly interface for interacting with the system. The SPA allows users to visualize the asset graph and manage their trades, displaying real-time arbitrage opportunities, and offering features such as hot-reloading during development and production-level minification for efficient deployment. The setup for the SPA is straightforward, involving the installation of dependencies and running the application locally. The SPA communicates with the backend via WebSocket or HTTP, providing seamless interaction with the arbitrage toolset. ArbMageddon offers a comprehensive solution for cryptocurrency traders looking to take advantage of price discrepancies between exchanges, making it easier to automate and execute arbitrage strategies with minimal manual intervention."
     },{
@@ -161,21 +231,33 @@
         "image": "cli-stacker-1.webp",
         "urls": ["https://github.com/cellularatomaton/cli-stacker/blob/master/README.md"],
         "skills": ["Finance", "Cryptocurrency", "Engineering"],
-        "tools": ["Node", "Lodash"],
-        "languages": ["Javascript"],
+        "tools": ["Node.js", "Lodash", "Bittrex API"],
+        "languages": ["JavaScript"],
+        "protocols": ["REST", "HTTP", "JSON"],
         "description": "The CLI Stacker is a cryptocurrency trading tool that facilitates market making on the Bittrex exchange. The cli tool is designed to place buy and sell orders at various price levels based on a set of configurable parameters, such as order size, price precision, and stacking levels. It allows users to manage and track open orders, adjust bids and asks, cancel orders, and restock orders across different price levels, all through a command-line interface with real-time execution.",
         "details": "The **ArbMageddon StackerBot** is a cryptocurrency market-making bot designed to automate the process of placing and managing buy and sell orders across different price levels on the Bittrex exchange. The bot interacts with the Bittrex API to fetch real-time order book data and execute trades based on predefined parameters such as order size, price precision, and market conditions. It supports functions like stacking bids and asks at multiple levels, canceling open orders, and restocking orders at specified price points to ensure liquidity in the market. Users can customize the bot's behavior to stack buy and sell orders with adjustable levels, cancel orders when necessary, and ensure that new orders are placed based on the most up-to-date market data. The bot also provides real-time monitoring of the order book and market conditions, allowing for dynamic adjustment of trades. Advanced features include automated market making, where the bot continuously adjusts bids and asks to maintain a balance between buy and sell orders, enhancing liquidity and maximizing potential trading opportunities. The bot’s functionality is flexible, enabling users to tailor its behavior to suit various trading strategies and market conditions."
+    },{
+        "project-slug": "chord-tone-mapper",
+        "company-slug": "waltermoore",
+        "title": "Chord Tone Mapper",
+        "image": "chord-tone-mapper-1.webp",
+        "urls": ["https://github.com/cellularatomaton/chord-tone-mapper"],
+        "skills": ["Mobile Development", "UX", "Music Theory", "Engineering"],
+        "languages": ["Java"],
+        "tools": ["Android SDK", "Android Studio", "Gradle", "Android Support Library", "ConstraintLayout", "JUnit", "Espresso", "ProGuard"],
+        "protocols": ["XML"],
+        "description": "An Android app that shows where a chord's tones fall across the strings of a stringed instrument, so a player can see the chord on the fretboard. The tuning and number of strings are configurable, and the chord, note and interval model has unit tests."
     },{
         "project-slug": "portfolio-site",
         "company-slug": "waltermoore",
         "title": "Static Portfolio Site",
         "image": "portfolio-site-1.webp",
         "urls": ["waltermoore.me"],
-        "skills": ["Technical Writing", "Engineering", "UX", "Technical Writing", "Documentation"],
-        "tools": ["Eleventy", "Vercel", "Github Actions", "SendGrid"],
-        "languages": ["HTML", "Javascript"],
+        "skills": ["Technical Writing", "Engineering", "UX", "Documentation"],
+        "tools": ["Eleventy", "Tailwind CSS", "Chart.js", "Vercel", "GitHub Actions", "CodeQL", "SendGrid"],
+        "languages": ["JavaScript", "Nunjucks"],
+        "protocols": ["HTTP", "HTML", "JSON", "Markdown"],
         "description": "waltermoore.me is my portfolio site, built with 11ty, styled with Tailwind CSS and deployed on Vercel. It covers my work as an engineer, engineering director and founder, with a timeline of companies and a portfolio of projects."
-    
     },{
         "project-slug": "dispensary",
         "group": "perception-farms",
@@ -186,6 +268,7 @@
         "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
         "tools": ["Google Workspace", "Adobe Suite", "DNS"],
         "languages": [],
+        "protocols": [],
         "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
     },{
         "project-slug": "craft-grow",
@@ -197,6 +280,7 @@
         "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
         "tools": ["Google Workspace", "Adobe Suite", "DNS"],
         "languages": [],
+        "protocols": [],
         "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
     },{
         "project-slug": "holding-company",
@@ -208,6 +292,7 @@
         "skills": ["Startup", "Corporate Admin", "Fundraising", "Operations", "Technical Writing", "Compliance"],
         "tools": ["Google Workspace", "Adobe Suite", "DNS", "Wix"],
         "languages": [],
+        "protocols": [],
         "description": "The project involved leading the development and growth of a vertically integrated, state-licensed retail and cultivation business, with a focus on product development, regulatory compliance, and operational efficiency in a highly regulated industry. I directed business strategy, customer relationship management, and the integration of advanced POS systems, ensuring scalability and compliance with state and federal regulations. By fostering key partnerships and spearheading innovation, I successfully drove revenue growth while adapting to evolving market conditions."
     },{
         "project-slug": "lottery-simulation",
@@ -216,8 +301,9 @@
         "image": "lottery-1.webp",
         "urls": ["https://github.com/cognitive-harmony-technologies/lottery-simulation"],
         "skills": ["Technical Writing", "Simulation"],
-        "tools": ["Node", "Overleaf"],
-        "languages": ["Javascript", "HTML", "Latex"],
+        "tools": ["Node.js", "Overleaf"],
+        "languages": ["JavaScript"],
+        "protocols": ["HTML", "LaTeX"],
         "description": "The Illinois retail license tie-breaker lottery simulator is a tool developed by Cognitive Harmony Technologies to help users assess their probability of winning a retail license in Illinois. By running simulations based on user input, the tool calculates the odds of success, considering factors like the number of applicants, application density, and the number of entries per participant. The simulator aims to highlight the unfairness of unlimited applications per entity, providing valuable insights for applicants and legislators.",
         "details": "The Illinois retail license tie-breaker lottery simulator is a tool developed by Cognitive Harmony Technologies, designed to simulate the Illinois retail license tie-breaker process. This simulator allows users to determine their probability of winning a license based on various parameters such as the number of simulations, application density, and the number of additional participants. The tool is aimed at helping applicants understand their chances and at raising awareness among legislators about the unfairness of unlimited applications per entity. Users can run simulations with custom input values, such as their company name and the number of applications they have submitted, and view the results to gauge their standing against other participants. The simulator is run via the command line using node.js and outputs the results in a detailed format that shows the odds for each participant, making it an invaluable resource for both applicants and policymakers concerned with the fairness of the lottery process."
     },{
@@ -226,10 +312,22 @@
         "title": "Crypto Funding Whitepaper",
         "image": "equiseed-1.webp",
         "urls": ["https://github.com/cognitive-harmony-technologies/EquiSeed/blob/master/CHT_EquiSeed.pdf"],
-        "skills": ["Technical Writing", "Cryptocurrency"],
+        "skills": ["Technical Writing", "Cryptocurrency", "Blockchain", "Smart Contracts"],
         "tools": ["Overleaf"],
-        "languages": ["Latex"],
+        "languages": [],
+        "protocols": ["LaTeX"],
         "description": "Illinois' licensing law, the CRTA, was designed to promote long-term wealth creation for communities most impacted by the war on drugs by giving social equity applicants (SECs) an advantage in the state license application process. However, barriers to entry such as limited access to capital, reliance on predatory loans, and the influence of well-funded investors have hindered the success of SECs, threatening the original intent of the legislation. Cognitive Harmony Technologies proposes a blockchain-based solution using smart contracts and a DAO to help SECs avoid predatory practices and protect their equity, ensuring the fair distribution of state business licenses.",
         "details": "EquiSeed EST & DAO is a blockchain-based solution designed to address the funding and financial challenges faced by Social Equity Companies (SECs) in Illinois' state-licensed retail and cultivation industry. Illinois' licensing law, the CRTA, was passed with the goal of promoting long-term wealth creation for communities that have been disproportionately impacted by the war on drugs. SECs, which include individuals from Disproportionately Impacted Areas (DIAs) or those with qualifying arrest or conviction records, are given a competitive advantage in the licensing process through a 20% increase in their application scores. However, despite these advantages, SECs face significant barriers to entry, particularly in securing the capital needed for business development and build-out, which often forces them to rely on predatory investors and loan structures that undermine their long-term success.\nThe EquiSeed platform aims to solve these issues by using blockchain technology, specifically through the issuance of the EquiSeed Token (EST) and the governance of the transactions via a Decentralized Autonomous Organization (DAO). The EST represents debt from SECs to token holders, providing a decentralized and transparent way to fund licensed businesses while protecting SECs from the predatory financial practices they currently face. The smart contracts associated with the DAO ensure that all financial transactions are automated and governed by the community, with SECs able to access funding without having to give up significant equity or fall prey to high-interest loans. This decentralized lending model allows SECs to secure the necessary capital for their businesses while maintaining control and ownership, thus aligning with the spirit of the CRTA.\nThe EquiSeed DAO is governed by a decentralized community of stakeholders, with each token holder entitled to vote on decisions related to loan approvals and platform governance. This structure allows the community to oversee and ensure the platform operates transparently, effectively, and fairly. SECs applying for loans must sign a Tokenization Agreement, which secures their loan with their state business license as collateral. The platform will also include an EquiSeed Oracle to provide real-world data to the smart contracts and ensure stable coin swaps and loan paybacks. The long-term goal is to create a resilient, decentralized finance ecosystem that supports SECs in Illinois and potentially other states, helping them compete with larger, well-capitalized operators in a rapidly evolving market. Through this innovative approach, EquiSeed aims to democratize industry ownership, ensuring that the benefits of legalization reach those most affected by its criminalization."
+    },{
+        "project-slug": "cht-license-checker",
+        "company-slug": "joynt",
+        "title": "License Application Checker",
+        "image": "cht-license-checker-1.webp",
+        "urls": [],
+        "skills": ["Product Management", "Natural Language Processing", "Machine Learning", "Compliance", "Engineering", "Startup"],
+        "languages": ["Python", "JavaScript"],
+        "tools": ["spaCy", "Holmes Extractor", "Flask", "Falcon", "NumPy", "Amazon Textract", "AWS SDK", "AWS Amplify", "Vue", "Bulma", "Plotly", "Cheerio", "pdfreader", "Docker"],
+        "protocols": ["HTTP", "REST", "JSON", "HTML", "PDF"],
+        "description": "In 2021, at Cognitive Harmony Technologies, I built a tool that checked state license applications before submission, when mistakes can still be fixed. It pulled the text out of application PDFs with Amazon Textract, matched each section against the state's scoring criteria with spaCy language models, and showed the results in a Vue web app. More than 30 companies used it."
     }
 ]

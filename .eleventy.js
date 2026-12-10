@@ -126,11 +126,30 @@ module.exports = function(eleventyConfig) {
       .sort((a, b) => b.count - a.count);
   });
 
+  eleventyConfig.addCollection("protocolCounts", function (collectionApi) {
+    const protocolCounts = {};
+
+    portfolio.forEach(project => {
+      if (project.protocols) {
+        project.protocols.forEach(protocol => {
+          protocolCounts[protocol] = (protocolCounts[protocol] || 0) + 1;
+        });
+      }
+    });
+
+    return Object.entries(protocolCounts)
+      .map(([protocol, count]) => ({ protocol, count }))
+      .sort((a, b) => b.count - a.count);
+  });
+
   eleventyConfig.addPassthroughCopy('./src/img');
   eleventyConfig.addPassthroughCopy({ './src/Walter_Moore_Resume.pdf': 'Walter_Moore_Resume.pdf' });
   eleventyConfig.setServerOptions({
     watch: ['./public/css/styles.css']
   });
+
+  // Keeps chart rows whose project count is at least min (the tools chart would otherwise run to hundreds of rows).
+  eleventyConfig.addFilter("minCount", (rows, min) => (rows || []).filter(row => row.count >= min));
 
   eleventyConfig.addFilter("jsonify", function(obj) {
     return JSON.stringify(obj);
