@@ -70,6 +70,14 @@ module.exports = function(eleventyConfig) {
       });
     });
 
+    // Screenshots are shown at column width, so each one links to the full-size file.
+    const renderImage = md.renderer.rules.image;
+    md.renderer.rules.image = (tokens, idx, options, env, self) => {
+      const image = renderImage(tokens, idx, options, env, self);
+      const linked = tokens.slice(0, idx).filter(token => token.type === "link_open").length > tokens.slice(0, idx).filter(token => token.type === "link_close").length;
+      return linked ? image : `<a class="zoom" href="${md.utils.escapeHtml(tokens[idx].attrGet("src"))}">${image}</a>`;
+    };
+
     return portfolio.map(project => {
       const markdownPath = path.join(__dirname, `src/projects/${project['project-slug']}/details.md`);
       const env = { projectSlug: project['project-slug'] };

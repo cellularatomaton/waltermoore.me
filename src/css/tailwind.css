@@ -180,6 +180,9 @@
   .prose-site pre { overflow-x: auto; padding: 1rem; background: var(--tint); border-radius: 6px; }
   .prose-site pre code { padding: 0; }
   .prose-site hr { border-color: var(--line); margin-block: 2rem; }
+  .zoom { display: block; cursor: zoom-in; }
+  .screens { display: grid; gap: 1.75rem; margin-bottom: 2.25rem; }
+  .screens figcaption { margin-top: .5rem; font-size: .9375rem; color: var(--muted); }
   .prose-site img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 
   details summary { cursor: pointer; padding-block: .625rem; font-weight: 600; color: var(--link); }

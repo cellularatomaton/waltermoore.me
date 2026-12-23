@@ -1,18 +1,28 @@
 [
     {
+        "slug": "joynt-platform",
+        "alt": "An in-store TV menu listing products with photos and prices",
+        "caption": "In production: online stores, kiosks and in-store TV menus."
+    },
+    {
+        "slug": "joynt-store-platform",
+        "alt": "A point of sale register with a product grid and a customer's current sale",
+        "caption": "In development: the register. Sample data."
+    },
+    {
         "slug": "strategy-lab",
         "alt": "Strategy Lab's graph editor: a trading strategy drawn as connected components on a dark canvas",
         "caption": "Traders designed strategies as graphs before writing code."
     },
     {
-        "slug": "skl-client-portal",
-        "alt": "The client portal's inventory page, with volume, spread, depth, positions by exchange and charts, using sample data",
-        "caption": "Positions and depth across exchanges in one view. Sample data."
-    },
-    {
         "slug": "arbmageddon",
         "alt": "A network graph of currencies linked to the exchanges that trade them",
         "caption": "Exchanges and assets as a graph, to find arbitrage loops."
+    },
+    {
+        "slug": "bybit-market-maker",
+        "alt": "A dark trading screen with best bid and ask, open orders and fills",
+        "caption": "Live prices, orders and fills for a market-making strategy."
     },
     {
         "slug": "gpu-mining",

@@ -19,6 +19,11 @@ pagination:
 
 <div class="wrap section grid gap-12 lg:grid-cols-[minmax(0,1fr)_19rem] lg:gap-16">
   <div class="prose-site min-w-0">
+    {% if screens[project['project-slug']] %}<div class="screens">
+      {% for screen in screens[project['project-slug']] %}{% set src = "/projects/" + project['project-slug'] + "/img/" + screen.file %}
+      <figure><a class="zoom" href="{{ src }}"><img src="{{ src }}" alt="{{ screen.alt }}"></a><figcaption>{{ screen.caption }}</figcaption></figure>
+      {% endfor %}
+    </div>{% endif %}
     {{ project.details | safe }}
   </div>
   <aside aria-label="Project facts">
