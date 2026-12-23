@@ -1,0 +1,6 @@
+[
+    { "name": "Customer delivery", "items": "Technical discovery, solution architecture, proof of concept to production, adoption" },
+    { "name": "Applied AI", "items": "LLM applications, AI agents and orchestration, RAG, LangChain, OpenAI Assistants API, Claude Code, LLM evaluation, conversation tracing, tool-call inspection, system prompts, NLP (spaCy)" },
+    { "name": "Integration", "items": "REST, GraphQL, SDKs, webhooks, Kafka, RabbitMQ, FIX and FIXML, SOAP, file-based feeds" },
+    { "name": "Engineering", "items": "TypeScript, Python, Java, C#, C++, SQL, React, Node.js, PostgreSQL, AWS, Google Cloud, Docker, Kubernetes, Terraform, CI/CD, Prometheus, Grafana" }
+]

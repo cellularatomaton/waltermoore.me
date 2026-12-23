@@ -1,27 +1,24 @@
 ---
 layout: base.njk
-title: Contact - Walter Moore
+title: Contact — Walter Moore
+description: "Contact Walter Moore about remote forward deployed engineering, solutions engineering and product leadership roles."
 ---
-
-<!-- Contact Section -->
-<section id="contact" class="py-16">
-  <div class="container mx-auto px-6 text-center">
-    <h3 class="text-3xl font-bold mb-8">Let's Connect</h3>
-    <div class="w-full flex flex-row justify-center mb-8">
-      <img src="/img/pfp.png" alt="Walter Moore" class="w-48 h-48 border-4 border-minimal-primary dark:border-minimal-secondaryLight rounded-full shadow-lg">
-    </div>
-    <p class="text-lg max-w-2xl mx-auto mb-8">
-      I'm open to remote roles in forward deployed and solutions engineering, and in product leadership (Director of Product, Head of Product, Principal or Staff PM). In either one, I bring engineering depth and years of working directly with customers. The best way to reach me is on LinkedIn.
-    </p>
-    <a href="https://www.linkedin.com/in/waltermoore/" target="_blank" class="inline-block border-2 border-minimal-primary dark:border-minimal-secondaryLight px-8 py-3 rounded-xl hover:bg-minimal-primaryLight hover:text-minimal-primaryDark text-lg font-semibold">Connect on LinkedIn</a>
-    <div class="mt-10 flex flex-wrap justify-center gap-6">
-      <a href="/Walter_Moore_Resume.pdf" target="_blank" class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight">Resume (PDF)</a>
-      <a href="https://github.com/joyntshops/foundry" target="_blank" class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight">Foundry on GitHub</a>
-      <a href="https://www.joyntshops.com" target="_blank" class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight">joyntshops.com</a>
-      {% if not ('perception-farms' in visibility.hiddenGroups) %}
-      <a href="https://perceptionfarms.com" target="_blank" class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight">perceptionfarms.com</a>
-      {% endif %}
-      <a href="https://github.com/cellularatomaton" target="_blank" class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight">Personal GitHub</a>
-    </div>
+<div class="band"><div class="wrap band-head">
+  <h1>Contact</h1>
+  <p class="measure">I'm open to remote roles in forward deployed and solutions engineering, and in product leadership (Director of Product, Head of Product, Principal or Staff PM). In either one, I bring engineering depth and years of working directly with customers.</p>
+  <div class="actions">
+    <a class="btn btn-main" href="mailto:{{ site.email }}">Email me</a>
+    <a class="btn" href="{{ about['linked-in-url'] }}">Message me on LinkedIn</a>
   </div>
-</section>
+</div></div>
+
+<div class="wrap section">
+  <dl class="facts">
+    <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+    <div><dt>LinkedIn</dt><dd><a href="{{ about['linked-in-url'] }}">linkedin.com/in/waltermoore</a></dd></div>
+    <div><dt>Resume</dt><dd><a href="{{ site.resume }}">View resume (PDF)</a></dd></div>
+    <div><dt>Code</dt><dd><a href="https://github.com/joyntshops/foundry">Foundry on GitHub</a></dd><dd class="mt-2"><a href="https://github.com/cellularatomaton">Personal GitHub</a></dd></div>
+    <div><dt>{% if 'perception-farms' in visibility.hiddenGroups %}Company{% else %}Companies{% endif %}</dt><dd><a href="https://www.joyntshops.com">joyntshops.com</a></dd>
+    {% if not ('perception-farms' in visibility.hiddenGroups) %}<dd class="mt-2"><a href="https://perceptionfarms.com">perceptionfarms.com</a></dd>{% endif %}</div>
+  </dl>
+</div>

@@ -1,57 +1,36 @@
 ---
 layout: base.njk
-title: Experience - Walter Moore
+title: Experience — Walter Moore
+description: "Walter Moore's roles at Joynt, Epsilon, SKL Trading, Nuvatek, INTL FCStone and Hanley Group, with dates and what he delivered in each."
 ---
+<div class="band"><div class="wrap band-head">
+  <h1>Experience</h1>
+  <p class="measure">{{ about['experience-intro'].split('\n')[0] }}</p>
+  <div class="actions"><a class="btn btn-main" href="{{ site.resume }}">View resume (PDF)</a></div>
+</div></div>
 
-<!-- About Section -->
-<section id="about" class="my-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center mb-12">Companies I Have Worked With</h3>
-    <div class="w-full flex flex-row justify-center mb-12">
-      <img src="/img/pfp.png" alt="Your Bio Picture" class="w-48 h-48 border-4 border-minimal-primary dark:border-minimal-secondaryLight rounded-full shadow-lg">
+<div class="wrap pb-12">
+  {% for company in companies | visible %}
+  <article class="job{% if loop.first %} border-t-0{% endif %}">
+    <div class="logo"><img src="/img/{{ company.image }}" alt="" eleventy:widths="256" sizes="128px"></div>
+    <div class="measure">
+      {% if company.slug == 'waltermoore' %}
+      <h2 class="!text-2xl">Personal projects</h2>
+      {% else %}
+      <h2 class="!text-2xl">{{ company.title }}</h2>
+      <p class="font-semibold">{{ company.name }}, {{ company.location }}</p>
+      <p class="dates">{{ company.date }}</p>
+      {% endif %}
+      {% for para in company.description.split('\n') %}<p class="mt-3">{{ para }}</p>{% endfor %}
+      <p class="mt-3"><a href="/companies/{{ company.slug }}/">{% if company.slug == 'waltermoore' %}See my personal projects{% else %}Projects at {{ company.name }}{% endif %}</a></p>
     </div>
-    <div class="flex flex-col lg:flex-row gap-8 w-full">
-      <p class="text-lg text-justify">
-          {{about['experience-intro']}}
-      </p>
-    </div>
-    <p class="text-lg text-center mt-8"><a href="/Walter_Moore_Resume.pdf" target="_blank" class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight">Download my resume (PDF)</a></p>
-  </div>
-</section>
-
-<!-- Timeline Section -->
-<section id="timeline" class="mb-16">
-  <div class="container mx-auto px-6">
-    <div class="relative border-l-2 border-minimal-primary">
-      {% for company in companies | visible %}
-      <div class="mb-8 mx-6 flex items-center">
-      
-        <!-- Timeline Marker -->
-        <div class="absolute w-4 h-4 bg-minimal-secondary rounded-full -left-2.5 border border-minimal-primaryDark"></div>
-        <a class="w-full" href="/companies/{{company['slug']}}/" >
-          <div class="flex flex-row items-stretch rounded-xl shadow-lg border-2 border-minimal-primary dark:border-minimal-secondaryLight">
-          <!-- Company Content -->
-          <div class="grow shrink flex-col p-4">
-            <div class="flex flex-row justify-between gap-4">
-              <div class="flex flex-col">
-                <h4 class="text-xl font-semibold">{{ company.title }}</h4>
-                <p class="">{{ company.subtitle }}</p>
-                <span class="text-sm">{{ company.date }}</span>
-              </div>
-              <div class="flex md:hidden flex-col justify-center w-32 rounded-lg bg-white flex-none p-2">
-                <img src="/img/{{ company.image }}" alt="{{ company.title }}" class="object-contain">
-              </div>
-            </div>
-            <p class="mt-2 text-justify">{{ company.description }}</p>
-          </div>
-          <!-- Company Image -->
-          <div class="hidden md:flex flex-col justify-center w-48 bg-white flex-none p-8 rounded-r-lg">
-            <img src="/img/{{ company.image }}" alt="{{ company.title }}" class="object-contain">
-          </div>
-        </div>
-        </a>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+  </article>
+  {% endfor %}
+  <section class="job">
+    <h2 class="!text-2xl md:col-start-2">Education</h2>
+    <ul class="stack md:col-start-2">
+      <li><strong>M.S., Financial Engineering</strong><br>Illinois Institute of Technology</li>
+      <li><strong>B.S., Theoretical Physics / Applied Mathematics</strong><br>Loyola University Chicago</li>
+    </ul>
+  </section>
+</div>

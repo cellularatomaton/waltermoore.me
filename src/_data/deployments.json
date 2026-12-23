@@ -1,0 +1,38 @@
+[
+    {
+        "headline": "Seven of seven subsidiaries on one reporting platform",
+        "company": "INTL FCStone",
+        "problem": "Seven US subsidiaries, each on its own legacy systems, had to report trades to the CFTC.",
+        "work": "I met with each one, often onsite, to learn its systems, then built the platform myself, full stack (C#, RabbitMQ, FIXML).",
+        "result": "All seven adopted it in about 18 months.",
+        "url": "/projects/large-trader-reporting/",
+        "link": "About the reporting platform"
+    },
+    {
+        "headline": "An AI career coach on the client's existing WordPress stack",
+        "company": "Workforce Development Institute",
+        "problem": "A New York workforce program wanted a coaching assistant for its job seekers and employers.",
+        "work": "I delivered the architecture, design and MVP as a WordPress plugin on the OpenAI Assistants API.",
+        "result": "A working MVP, tested on manually validated scenarios and debugged through conversation traces.",
+        "url": "/projects/wdi-career-coach/",
+        "link": "About the career coach"
+    },
+    {
+        "headline": "A retail platform proven in two states, expanding into a third",
+        "company": "Joynt",
+        "problem": "State-licensed retailers needed online ordering, kiosks, signage and menus that work with the point of sale they already have.",
+        "work": "I led it from customer discovery through deployment and support, and built the first production integration with Treez's headless e-commerce API.",
+        "result": "In production with retailers since 2024. Proven in Illinois and New Jersey, now expanding into Minnesota.",
+        "url": "/projects/joynt-platform/",
+        "link": "About the retail platform"
+    },
+    {
+        "headline": "A customer migration, unblocked",
+        "company": "Epsilon",
+        "problem": "A peer organization wanted a stricter design for Universal Site Tag.",
+        "work": "I walked its product managers through real customer events, showing the design would block about 25% of a planned migration that included major national retailers.",
+        "result": "They adopted my design.",
+        "url": "/projects/universal-site-tag/",
+        "link": "About Universal Site Tag"
+    }
+]

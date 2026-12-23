@@ -1,0 +1,39 @@
+{% macro card(project, company, heading) %}
+<li class="card" data-skill="{{ project.skills | join('|') }}" data-language="{{ project.languages | join('|') }}" data-tool="{{ project.tools | join('|') }}" data-protocol="{{ (project.protocols or []) | join('|') }}">
+  <h3><a href="/projects/{{ project['project-slug'] }}/">{{ project.title }}</a></h3>
+  {% if company and company.slug != 'waltermoore' %}<span class="muted">{{ company.name }}</span>{% endif %}
+  <p>{{ project.summary or project.description }}</p>
+  {% if project.languages.length %}<p class="tech">{{ project.languages | join(', ') }}</p>{% endif %}
+</li>
+{% endmacro %}
+
+{% macro tags(label, items, param) %}
+{% if items and items.length %}
+<div>
+  <dt>{{ label }}</dt>
+  <dd class="tags">{% for item in items %}<a href="/portfolio/?{{ param }}={{ item | urlencode }}">{{ item }}</a>{% endfor %}</dd>
+</div>
+{% endif %}
+{% endmacro %}
+
+{% macro select(label, param, rows) %}
+<div>
+  <label for="f-{{ param }}">{{ label }}</label>
+  <select id="f-{{ param }}" name="{{ param }}">
+    <option value="">Any</option>
+    {% for row in rows %}<option value="{{ row[param] }}">{{ row[param] }} ({{ row.count }})</option>
+    {% endfor %}
+  </select>
+</div>
+{% endmacro %}
+
+{% macro bars(label, param, rows) %}
+<div>
+  <h3>{{ label }}</h3>
+  <ul class="bars mt-3">
+    {% for row in rows | firstRows(8) %}
+    <li><a href="/portfolio/?{{ param }}={{ row[param] | urlencode }}"><i style="width: {{ (row.count / rows[0].count * 100) | round }}%"></i><span>{{ row[param] }}</span><span>{{ row.count }}</span></a></li>
+    {% endfor %}
+  </ul>
+</div>
+{% endmacro %}

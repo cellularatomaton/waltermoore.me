@@ -1,381 +1,121 @@
 ---
 layout: base.njk
-title: Walter Moore — Forward Deployed Engineering and Product
 ---
-<!-- Hero Section -->
-<section id="hero" class="bg-gradient-to-t from-minimal-black to-minimal-primaryDark py-24 lg:py-0 lg:min-h-screen flex items-center">
-  <div class="container mx-auto px-6 text-center text-minimal-secondaryLight flex flex-col items-center">
-    <img src="/img/pfp.png" alt="Walter Moore" class="mt-10 mb-6 w-48 h-48 border-4 border-minimal-secondaryLight rounded-full shadow-lg object-cover">
-    <h1 class="text-4xl lg:text-5xl font-extrabold mb-2">Walter Moore</h1>
-    <p class="text-xl lg:text-2xl font-bold mb-4">Forward Deployed Engineering · Product</p>
-    <p class="max-w-lg text-base lg:text-lg mb-6">I work directly with customers, build what they need and get it into production. I've done that at Joynt, Epsilon and INTL FCStone.</p>
-    <div class="flex flex-row items-center gap-4 mb-8">
-      <a href="https://github.com/joyntshops/foundry" target="_blank" class="underline hover:text-minimal-primary">Foundry</a>
-      <span class="text-minimal-secondaryDark">|</span>
-      <a href="https://www.joyntshops.com" target="_blank" class="underline hover:text-minimal-primary">JoYnt</a>
-      {% if not ('perception-farms' in visibility.hiddenGroups) %}
-      <span class="text-minimal-secondaryDark">|</span>
-      <a href="https://perceptionfarms.com" target="_blank" class="underline hover:text-minimal-primary">Perception Farms</a>
-      {% endif %}
+<div class="band">
+  <div class="wrap hero">
+    <div class="hero-photo">
+      <img src="/img/pfp.png" alt="Walter Moore" loading="eager" fetchpriority="high" eleventy:widths="176,272,544" sizes="(min-width: 768px) 272px, 88px">
     </div>
-    <p class="max-w-lg text-sm lg:text-base mb-8 text-minimal-secondaryDark">Open to remote forward deployed engineering and product leadership roles.</p>
-    <a href="https://www.linkedin.com/in/waltermoore/" target="_blank" class="border border-minimal-secondaryLight text-minimal-secondaryLight px-8 py-3 rounded-xl shadow hover:bg-gray-100 hover:text-minimal-primaryDark">Let's Talk</a>
+    <div class="hero-title">
+      <h1>Walter Moore</h1>
+      <p class="hero-role">Forward Deployed Engineering · Product</p>
+    </div>
+    <div class="hero-body">
+      <p class="hero-pitch measure">I work directly with customers, build what they need and get it into production. I've done that at Joynt, Epsilon and INTL FCStone.</p>
+      <p class="mt-4">Open to remote forward deployed engineering and product leadership roles. Remote in the US, onsite with customers as needed.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="{{ site.resume }}">View resume (PDF)</a>
+        <a class="btn" href="mailto:{{ site.email }}">Email me</a>
+        <a class="btn" href="{{ about['linked-in-url'] }}">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section wrap" id="deployments">
+  <h2>Selected customer deployments</h2>
+  <div class="mt-6">
+    {% for item in deployments %}
+    <article class="case">
+      <h3>{{ item.headline }}</h3>
+      <p class="muted">{{ item.company }}</p>
+      <dl>
+        <div><dt>The problem</dt><dd>{{ item.problem }}</dd></div>
+        <div><dt>What I did</dt><dd>{{ item.work }}</dd></div>
+        <div><dt>The result</dt><dd>{{ item.result }}</dd></div>
+      </dl>
+      <p class="case-links"><a href="{{ item.url }}">{{ item.link }}</a></p>
+    </article>
+    {% endfor %}
   </div>
 </section>
 
-<!-- About Section -->
-<section id="about" class="my-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center mb-8">About Me</h3>
+<section class="section section-tint" id="foundry">
+  <div class="wrap grid gap-10 md:grid-cols-2 md:gap-16">
+    <div class="stack">
+      <h2>Foundry: AI coding agents, with checks</h2>
+      <p>An open-source GitHub Action I built. It runs a coding agent (Claude Code, aider or any CLI agent) on an issue and opens a pull request only when lint, typecheck, build and tests pass.</p>
+      <p class="flex flex-wrap items-center gap-x-5 gap-y-2"><span class="figure-big">5.5x</span> <span class="min-w-0 flex-1 basis-40">My pull request merge rate on my own projects, compared with my earlier 12-month average.</span></p>
+      <p><a href="/projects/foundry/">How Foundry works</a></p>
+      <p><a href="https://github.com/joyntshops/foundry">Code on GitHub</a></p>
+    </div>
+    <ol class="loop self-start">
+      <li>Someone with write access comments <code>@foundry go</code> on an issue.</li>
+      <li>An agent works on it in its own git worktree.</li>
+      <li>Foundry runs the repository's lint, typecheck, build and tests.</li>
+      <li>If they pass, it opens a pull request with a preview.</li>
+      <li>A person reviews and approves before anything merges.</li>
+    </ol>
+  </div>
+</section>
 
-    <div class="mt-10 flex flex-col gap-4 w-full">
-      {% for para in about.introduction.split('\n') %}
-      <p class="text-lg">{{ para }}</p>
+{% if not ('perception-farms' in visibility.hiddenGroups) %}
+<section class="section wrap stack" id="perception-farms">
+  <h2>Perception Farms</h2>
+  <p class="measure">A holding company for state-licensed retail and cultivation businesses in highly regulated markets: a retail store in Chicago, and a Minnesota license covering cultivation in Winona and a flagship store in St. Paul. Licensing, compliance, and technology across two state regimes.</p>
+  <p><a href="https://perceptionfarms.com">perceptionfarms.com</a></p>
+</section>
+{% endif %}
+
+<section class="section wrap" id="experience">
+  <h2>Experience</h2>
+  <ul class="roles mt-6">
+    {% for company in companies | visible %}{% if company.slug != 'waltermoore' %}
+    <li>
+      <span class="dates">{{ company.date }}</span>
+      <span><a class="font-semibold" href="/companies/{{ company.slug }}/">{{ company.name }}</a><br>{{ company.title }}</span>
+    </li>
+    {% endif %}{% endfor %}
+  </ul>
+  <p class="mt-6"><a href="/experience/">What I did in each role</a></p>
+</section>
+
+<section class="section section-tint" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="mt-6 grid gap-6 md:grid-cols-2 md:gap-x-16">
+      {% for group in skills %}
+      <div><dt class="font-bold">{{ group.name }}</dt><dd>{{ group.items }}</dd></div>
       {% endfor %}
-      <h3><span class="font-bold">LinkedIn: </span><a class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight" href="{{about['linked-in-url']}}" target="_blank">{{about['linked-in-url']}}</a></h3>
-      <h3><span class="font-bold">GitHub: </span><a class="text-minimal-secondaryDark underline hover:text-minimal-primaryLight" href="{{about['github-url']}}" target="_blank">{{about['github-url']}}</a></h3>
-    </div>
+    </dl>
+    <p class="mt-6"><a href="/portfolio/">Browse projects by skill, language or tool</a></p>
   </div>
 </section>
 
-<!-- Ventures Section -->
-<section id="ventures" class="mb-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center mb-10">Current Work</h3>
-    <div class="grid gap-8 md:grid-cols-2 {% if 'perception-farms' in visibility.hiddenGroups %}lg:grid-cols-2{% else %}lg:grid-cols-3{% endif %}">
-      <!-- Foundry -->
-      <a href="https://github.com/joyntshops/foundry" target="_blank" class="flex flex-col rounded-xl border border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full hover:shadow-lg transition-shadow">
-        <div class="p-8 flex flex-col h-full">
-          <h4 class="text-2xl font-bold mb-4">Foundry</h4>
-          <p class="text-lg mb-4 flex-grow">An open-source GitHub Action that runs a coding agent (Claude Code, aider or any CLI agent) on an issue and opens a pull request only when lint, typecheck, build and tests pass. A person still merges.</p>
-          <p class="text-base font-semibold text-minimal-secondary dark:text-minimal-primary">AI coding agents are now Joynt's build team. On my own projects, my pull request merge rate is 5.5x my earlier 12-month average.</p>
-          <p class="mt-4 underline text-minimal-secondaryDark hover:text-minimal-primaryLight">github.com/joyntshops/foundry</p>
-        </div>
-      </a>
-      <!-- JoYnt -->
-      <a href="https://www.joyntshops.com" target="_blank" class="flex flex-col rounded-xl border border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full hover:shadow-lg transition-shadow">
-        <div class="p-8 flex flex-col h-full">
-          <h4 class="text-2xl font-bold mb-4">JoYnt</h4>
-          <p class="text-lg mb-4 flex-grow">Retail software for state-licensed stores: online ordering, in-store kiosks and digital signage. I own the product, the P&L and the customer relationships.</p>
-          <p class="text-base font-semibold text-minimal-secondary dark:text-minimal-primary">In production with retailers since 2024. A store operating platform (POS, inventory tracking and CRM) is in development.</p>
-          <p class="mt-4 underline text-minimal-secondaryDark hover:text-minimal-primaryLight">joyntshops.com</p>
-        </div>
-      </a>
-      {% if not ('perception-farms' in visibility.hiddenGroups) %}
-      <!-- Perception Farms -->
-      <a href="https://perceptionfarms.com" target="_blank" class="flex flex-col rounded-xl border border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full hover:shadow-lg transition-shadow">
-        <div class="p-8 flex flex-col h-full">
-          <h4 class="text-2xl font-bold mb-4">Perception Farms</h4>
-          <p class="text-lg mb-4 flex-grow">A holding company for state-licensed retail and cultivation businesses in highly regulated markets: a retail store in Chicago, and a Minnesota license covering cultivation in Winona and a flagship store in St. Paul.</p>
-          <p class="text-base font-semibold text-minimal-secondary dark:text-minimal-primary">Licensing, compliance, and technology across two state regimes.</p>
-          <p class="mt-4 underline text-minimal-secondaryDark hover:text-minimal-primaryLight">perceptionfarms.com</p>
-        </div>
-      </a>
-      {% endif %}
-    </div>
-    <p class="text-lg font-semibold text-center mt-10">Need someone who can work with your customers, build the solution and own the product? <a href="https://www.linkedin.com/in/waltermoore/" target="_blank" class="underline hover:text-minimal-primaryLight">Let's talk.</a></p>
-  </div>
-</section>
-
-<!-- Navigation Section -->
-<section id="projects" class="mb-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center">LEARN MORE</h3>
-    <div class="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-      <div class="flex flex-col rounded-xl border border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full">
-        <a href="/experience" class="flex flex-col">
-          <img src="/img/experience.webp" alt="Experience" class=" w-full aspect-square object-cover object-top rounded-t-lg">
-          <div class="grow shrink flex flex-col justify-between p-6">
-            <div class="flex flex-row justify-center">
-              <h4 class="text-xl font-bold mt-4">EXPERIENCE</h4>
-            </div>
-          </div>
-        </a>
+<section class="section wrap" id="about">
+  <h2>About me</h2>
+  {% set paras = about.introduction.split('\n') %}
+  <div class="measure stack mt-6">
+    {% for para in paras %}{% if loop.index <= 2 %}<p>{{ para }}</p>{% endif %}{% endfor %}
+    <details>
+      <summary>More of my background</summary>
+      <div class="stack mt-2">
+        {% for para in paras %}{% if loop.index > 2 %}<p>{{ para }}</p>{% endif %}{% endfor %}
       </div>
-      <div class="flex flex-col rounded-xl border border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full">
-        <a href="/portfolio" class="flex flex-col">
-          <img src="/img/project.webp" alt="Portfolio" class=" w-full aspect-square object-cover object-top rounded-t-lg">
-          <div class="grow shrink flex flex-col justify-between p-6">
-            <div class="flex flex-row justify-center">
-              <h4 class="text-xl font-bold mt-4">PORTFOLIO</h4>
-            </div>
-          </div>
-        </a>
-      </div>
-      <div class="flex flex-col rounded-xl border border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full">
-        <a href="/contact" class="flex flex-col">
-          <img src="/img/contact.webp" alt="Contact" class=" w-full aspect-square object-cover object-top rounded-t-lg">
-          <div class="grow shrink flex flex-col justify-between p-6">
-            <div class="flex flex-row justify-center">
-              <h4 class="text-xl font-bold mt-4">CONTACT</h4>
-            </div>
-          </div>
-        </a>
-      </div>
+    </details>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap band-head">
+    <h2>Need someone who can work with your customers, build the solution and own the product?</h2>
+    <div class="actions">
+      <a class="btn btn-main" href="mailto:{{ site.email }}">Email me</a>
+      <a class="btn" href="{{ about['linked-in-url'] }}">Message me on LinkedIn</a>
     </div>
   </div>
 </section>
 
-<section id="technical-background" class="mb-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center mb-6">Technical Foundation</h3>
-    <p class="text-lg text-center max-w-3xl mx-auto mb-4">Before Joynt, I spent six years as Director of Software Engineering at Epsilon (Conversant), and before that I built high-frequency trading systems at Hanley Group (later INTL FCStone) and Nuvatek. More recently I worked on crypto trading at SKL. The charts below count the projects in my portfolio by skill, tool, language, and protocol or format.</p>
-  </div>
-</section>
-
-<section id="skill-chart" class="mb-16">
-  <div class="container mx-auto px-6">
-    <h2 class="text-2xl text-center font-bold">Project Count By Skill</h2>
-    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ collections.skillCounts.length * 24 + 80 }}px">
-      <canvas id="skillsChart"></canvas>
-    </div>
-  </div>
-</section>
-
-<section id="tool-chart" class="mb-16">
-  <div class="container mx-auto px-6">
-    {% set sharedTools = collections.toolCounts | minCount(2) %}
-    <h2 class="text-2xl text-center font-bold">Project Count By Tool</h2>
-    <p class="text-center mt-2">Tools used in two or more projects. Each project page lists all of its tools ({{ collections.toolCounts.length }} in all).</p>
-    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ sharedTools.length * 24 + 80 }}px">
-      <canvas id="toolsChart"></canvas>
-    </div>
-  </div>
-</section>
-
-<section id="language-chart" class="mb-16">
-  <div class="container mx-auto px-6">
-    <h2 class="text-2xl text-center font-bold">Project Count By Language</h2>
-    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ collections.languageCounts.length * 24 + 80 }}px">
-      <canvas id="languagesChart"></canvas>
-    </div>
-  </div>
-</section>
-
-<section id="protocol-chart" class="mb-16">
-  <div class="container mx-auto px-6">
-    <h2 class="text-2xl text-center font-bold">Project Count By Protocol &amp; Format</h2>
-    <div class="chart-container w-full max-w-5xl mx-auto" style="height: {{ collections.protocolCounts.length * 24 + 80 }}px">
-      <canvas id="protocolsChart"></canvas>
-    </div>
-  </div>
-</section>
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
-<!-- Inject Tailwind colors dynamically -->
-<script>
-    window.tailwindColors = {{ tailwindColors | dump | safe }};
-    console.log("Tailwind Colors:", window.tailwindColors);
-    const isDarkMode = window.matchMedia("(prefers-color-scheme: dark)").matches || document.documentElement.classList.contains("dark");
-    console.log("isDarkMode", isDarkMode)
-    const textColor = isDarkMode
-      ? window.tailwindColors.secondaryLight
-      : window.tailwindColors.primaryDark;
-    const borderColor = isDarkMode
-      ? window.tailwindColors.secondaryDark
-      : window.tailwindColors.primaryLight;
-    {# Chart.defaults.backgroundColor = '#9BD0F5';
-    Chart.defaults.borderColor = '#36A2EB'; #}
-    Chart.defaults.color = textColor;
-    Chart.defaults.borderColor = borderColor;
+<script type="application/ld+json">
+{{ { "@context": "https://schema.org", "@type": "Person", "name": "Walter Moore", "url": site.url, "image": site.url + "/img/pfp.png", "description": site.description, "email": site.email, "sameAs": [about['linked-in-url'], "https://github.com/cellularatomaton"], "alumniOf": ["Illinois Institute of Technology", "Loyola University Chicago"] } | jsonify | safe }}
 </script>
-
-
-
-<script>
-  window.skillCounts = {{ collections.skillCounts | jsonify | safe }};
-  document.addEventListener("DOMContentLoaded", () => {
-  if (!window.skillCounts) {
-    console.error("Skill data not found!");
-    return;
-  }
-
-  const labels = window.skillCounts.map(item => item.skill);
-  const data = window.skillCounts.map(item => item.count);
-
-  const ctx = document.getElementById("skillsChart").getContext("2d");
-
-  new Chart(ctx, {
-    type: "bar",
-    data: {
-      labels: labels,
-      datasets: [
-        {
-          label: "Skill Count",
-          data: data,
-          backgroundColor: window.tailwindColors.blue,
-          borderColor: window.tailwindColors.blueDark,
-          borderWidth: 1
-        }
-      ]
-    },
-    options: {
-      indexAxis: 'y',
-      responsive: true,
-      maintainAspectRatio: false,
-      onClick: (event, elements) => {
-        if (elements.length > 0) {
-          const index = elements[0].index;
-          const skill = labels[index];
-          window.location.href = `/portfolio?skill=${encodeURIComponent(skill)}`;
-        }
-      },
-      
-      plugins: {
-        legend: {
-          display: false // 👈 Hides the legend
-        },
-      },
-    }
-  });
-});
-</script>
-
-<script>
-  window.toolCounts = {{ collections.toolCounts | minCount(2) | jsonify | safe }};
-  document.addEventListener("DOMContentLoaded", () => {
-  if (!window.toolCounts) {
-    console.error("Tool data not found!");
-    return;
-  }
-
-  const labels = window.toolCounts.map(item => item.tool);
-  const data = window.toolCounts.map(item => item.count);
-
-  const ctx = document.getElementById("toolsChart").getContext("2d");
-
-  new Chart(ctx, {
-    type: "bar",
-    data: {
-      labels: labels,
-      datasets: [
-        {
-          label: "Tool Count",
-          data: data,
-          backgroundColor: window.tailwindColors.yellow,
-          borderColor: window.tailwindColors.yellowDark,
-          borderWidth: 1
-        }
-      ]
-    },
-    options: {
-      indexAxis: 'y',
-      responsive: true,
-      maintainAspectRatio: false,
-      onClick: (event, elements) => {
-        if (elements.length > 0) {
-          const index = elements[0].index;
-          const tool = labels[index];
-          window.location.href = `/portfolio?tool=${encodeURIComponent(tool)}`;
-        }
-      },
-      
-      plugins: {
-        legend: {
-          display: false // 👈 Hides the legend
-        },
-      },
-    }
-  });
-});
-</script>
-
-<script>
-  window.languageCounts = {{ collections.languageCounts | jsonify | safe }};
-  document.addEventListener("DOMContentLoaded", () => {
-  if (!window.languageCounts) {
-    console.error("Language data not found!");
-    return;
-  }
-
-  const labels = window.languageCounts.map(item => item.language);
-  const data = window.languageCounts.map(item => item.count);
-
-  const ctx = document.getElementById("languagesChart").getContext("2d");
-
-  new Chart(ctx, {
-    type: "bar",
-    data: {
-      labels: labels,
-      datasets: [
-        {
-          label: "Language Count",
-          data: data,
-          backgroundColor: window.tailwindColors.green,
-          borderColor: window.tailwindColors.greenDark,
-          borderWidth: 1
-        }
-      ]
-    },
-    options: {
-      indexAxis: 'y',
-      responsive: true,
-      maintainAspectRatio: false,
-      onClick: (event, elements) => {
-        if (elements.length > 0) {
-          const index = elements[0].index;
-          const language = labels[index];
-          window.location.href = `/portfolio?language=${encodeURIComponent(language)}`;
-        }
-      },
-
-      plugins: {
-        legend: {
-          display: false // 👈 Hides the legend
-        },
-      },
-    }
-  });
-});
-</script>
-
-<script>
-  window.protocolCounts = {{ collections.protocolCounts | jsonify | safe }};
-  document.addEventListener("DOMContentLoaded", () => {
-  if (!window.protocolCounts) {
-    console.error("Protocol data not found!");
-    return;
-  }
-
-  const labels = window.protocolCounts.map(item => item.protocol);
-  const data = window.protocolCounts.map(item => item.count);
-
-  const ctx = document.getElementById("protocolsChart").getContext("2d");
-
-  new Chart(ctx, {
-    type: "bar",
-    data: {
-      labels: labels,
-      datasets: [
-        {
-          label: "Protocol Count",
-          data: data,
-          backgroundColor: window.tailwindColors.red,
-          borderColor: window.tailwindColors.redDark,
-          borderWidth: 1
-        }
-      ]
-    },
-    options: {
-      indexAxis: 'y',
-      responsive: true,
-      maintainAspectRatio: false,
-      onClick: (event, elements) => {
-        if (elements.length > 0) {
-          const index = elements[0].index;
-          const protocol = labels[index];
-          window.location.href = `/portfolio?protocol=${encodeURIComponent(protocol)}`;
-        }
-      },
-
-      plugins: {
-        legend: {
-          display: false // 👈 Hides the legend
-        },
-      },
-    }
-  });
-});
-</script>
-

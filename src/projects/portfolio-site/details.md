@@ -19,8 +19,7 @@ Built using **11ty (Eleventy)**, a highly customizable static site generator, an
 
 ### 3. **Interactive Portfolio**
 - A showcase of projects with **detailed cards** featuring:
-  - Project images
-  - Descriptions
+  - Short summaries
   - Associated skills and technologies
 - Clicking on a card dynamically opens a **dedicated project page** with comprehensive details, powered by JSON datasets.
 

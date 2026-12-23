@@ -8,7 +8,7 @@
         "urls": ["https://www.joyntshops.com"],
         "image": "joynt.png",
         "slug": "joynt",
-        "description": "Retail SaaS for regulated stores: e-commerce, in-store kiosks, digital signage and menus. I led the platform end to end, from customer discovery and architecture through full-stack development, deployment and ongoing support, and built the first production integration with Treez's headless e-commerce API. Retailers have run it in production since 2024, and we're now expanding into our third market, Minnesota, after proving the product in Illinois and New Jersey. I own the product, the P&L and the customer relationships. Joynt began as Cognitive Harmony Technologies. In 2021 I built its first product, an NLP tool that scored each written requirement in Illinois license applications and found missing points before submission. More than 30 companies used it. I also built Foundry, an open-source tool that takes work from a GitHub issue to a verified pull request. A person decides every merge."
+        "description": "Retail SaaS for regulated stores: e-commerce, in-store kiosks, digital signage and menus. I led the platform end to end, from customer discovery and architecture through full-stack development, deployment and ongoing support, and built the first production integration with Treez's headless e-commerce API. Retailers have run it in production since 2024, and we're now expanding into our third market, Minnesota, after proving the product in Illinois and New Jersey.\nI own the product, the P&L and the customer relationships.\nJoynt began as Cognitive Harmony Technologies. In 2021 I built its first product, an NLP tool that scored each written requirement in Illinois license applications and found missing points before submission. More than 30 companies used it.\nI also built Foundry, an open-source tool that takes work from a GitHub issue to a verified pull request. A person decides every merge."
     },{
         "title": "Co-Founder & President (Part-time)",
         "subtitle": "Perception Farms: Chicago, IL",
@@ -29,7 +29,7 @@
         "urls": ["https://github.com/voxy-ai/guides"],
         "image": "voxy.webp",
         "slug": "voxy",
-        "description": "Voxy was a managed conversational-AI service I co-founded in 2023, when deploying an LLM in front of customers still took specialist engineering. As product and engineering lead I defined the offering: AI agents that qualify leads, follow up and hand off to a person, each grounded in the client's own knowledge base and configured through an admin dashboard without code. To reach a working MVP quickly we built on a hosted agent platform, and within three months had alpha proofs of concept running for two affiliated companies: a compliance assistant and a lead-qualification bot for an immigration law firm. Over the following months, off-the-shelf tools from competitors and the model providers commoditised the core product. We chose to wind Voxy down rather than rebuild without a defensible position."
+        "description": "Voxy was a managed conversational-AI service I co-founded in 2023, when deploying an LLM in front of customers still took specialist engineering. As product and engineering lead I defined the offering: AI agents that qualify leads, follow up and hand off to a person, each grounded in the client's own knowledge base and configured through an admin dashboard without code.\nTo reach a working MVP quickly we built on a hosted agent platform, and within three months had alpha proofs of concept running for two affiliated companies: a compliance assistant and a lead-qualification bot for an immigration law firm.\nOver the following months, off-the-shelf tools from competitors and the model providers commoditised the core product. We chose to wind Voxy down rather than rebuild without a defensible position."
     },{
         "title": "Senior Software Architect (Contract)",
         "subtitle": "SKL Trading: London, UK",
@@ -53,13 +53,13 @@
     },{
         "title": "Director, Software Engineering",
         "subtitle": "Epsilon - Conversant: Chicago, IL",
-        "name": "Conversant",
+        "name": "Epsilon (Conversant)",
         "location": "Chicago, IL",
         "date": "Oct 2016 –  Feb 2022",
         "urls": ["https://www.conversant.com"],
         "image": "conversant.png",
         "slug": "conversant",
-        "description": "Owned the architecture, delivery and global rollout of the ad server API, with Java services and JavaScript client components running on hundreds to thousands of bare-metal servers. Led 10 to 15 engineers for a division with about $1 billion in revenue. Led engineering on Universal Site Tag through its go-to-market. When a peer organization wanted a stricter design, I walked its product managers through real customer events and configurations, showing it would block about 25% of a planned migration that included major national retailers. They adopted my design. Set coding standards, review practices and QA gates, and built the team's OpenAPI documentation server."
+        "description": "Owned the architecture, delivery and global rollout of the ad server API, with Java services and JavaScript client components running on hundreds to thousands of bare-metal servers. Led 10 to 15 engineers for a division with about $1 billion in revenue.\nLed engineering on Universal Site Tag through its go-to-market. When a peer organization wanted a stricter design, I walked its product managers through real customer events and configurations, showing it would block about 25% of a planned migration that included major national retailers. They adopted my design.\nSet coding standards, review practices and QA gates, and built the team's OpenAPI documentation server."
     },{
         "title": "Chief Architect",
         "subtitle": "Nuvatek: Chicago, IL",
@@ -79,23 +79,23 @@
         "urls": ["https://www.stonex.com"],
         "image": "stonex.png",
         "slug": "stonex",
-        "description": "Reported to the COO and built centralized regulatory reporting for seven US subsidiaries myself, full stack: brokerages, proprietary trading, currency dealers and physical metals businesses. I met with each one individually, often onsite, to learn its systems, and integrated their legacy platforms through SDKs, messaging, web services and files. I mapped each business's CFTC-reportable transactions into FIXML (C#, RabbitMQ, MongoDB). All seven adopted it in about 18 months. Also built firm-wide liquidity routing, monitoring and reconciliation, delivered as shared APIs (FIX, FpML, JSON)."
+        "description": "Reported to the COO and built centralized regulatory reporting for seven US subsidiaries myself, full stack: brokerages, proprietary trading, currency dealers and physical metals businesses. I met with each one individually, often onsite, to learn its systems, and integrated their legacy platforms through SDKs, messaging, web services and files. I mapped each business's CFTC-reportable transactions into FIXML (C#, RabbitMQ, MongoDB). All seven adopted it in about 18 months.\nAlso built firm-wide liquidity routing, monitoring and reconciliation, delivered as shared APIs (FIX, FpML, JSON)."
     },{
-        "title": "Director Of Software Development",
+        "title": "Director of Software Development",
         "subtitle": "Hanley Group: Chicago, IL",
         "name": "Hanley Group",
         "location": "Chicago, IL",
-        "date": "Jun 2010 - Jan 2012",
+        "date": "Jun 2010 – Jan 2012",
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
         "image": "intl-hanley.jpg",
         "slug": "hgc",
         "description": "As INTL Hanley Director Of Software Development (Jun 2010 - Jan 2012): Developed, managed, operated and delivered C#, WPF, FIX/FAST based high frequency trading platform for proprietary market making in the futures and options markets. Designed and implemented C#, WCF and MVC based web application for OTC term structured derivatives valuation and book management."
     },{
-        "title": "Manager Of Financial Engineering",
+        "title": "Manager of Financial Engineering",
         "subtitle": "Hanley Group: Chicago, IL",
         "name": "Hanley Group",
         "location": "Chicago, IL",
-        "date": "Feb 2009 - Jun 2010",
+        "date": "Feb 2009 – Jun 2010",
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
         "image": "hanley.png",
         "slug": "hanley",
