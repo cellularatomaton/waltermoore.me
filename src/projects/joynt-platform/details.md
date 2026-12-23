@@ -1,6 +1,6 @@
 ## Overview
 
-The **JoYnt Platform** is an innovative, all-in-one solution designed specifically for state-licensed retailers in highly regulated markets. It integrates **e-commerce**, **in-store kiosk ordering**, and **digital signage management** into a single, cohesive platform. Built with a modern, cutting-edge tech stack, JoYnt empowers retail operators to efficiently manage their business operations while providing a seamless experience for their customers across multiple touchpoints.
+Retail SaaS for regulated stores: e-commerce, in-store kiosks, digital signage and menus. I led the platform end to end, from customer discovery and architecture through full-stack development, deployment and ongoing support, and built the first production integration with Treez's headless e-commerce API. It has been live in stores since 2024, with as many as 12 locations live at once. I own the product, the P&L and the customer relationships.
 
 ### Key Features
 - **Unified Platform**: Combines online sales, in-store kiosk orders, and digital TV menu management.
@@ -33,12 +33,12 @@ The JoYnt platform transforms how licensed retail stores operate by addressing k
 
 ---
 
-## My Role: Founder & Chief Technical Officer (CTO)
+## My Role: Co-Founder, CEO & CTO
 
-As the **Founder and CTO**, I played a pivotal role in bringing the JoYnt platform from concept to reality. My responsibilities spanned across all aspects of the project, from business strategy to technical development and customer engagement.
+As **Co-Founder, CEO & CTO**, I played a pivotal role in bringing the JoYnt platform from concept to reality. My responsibilities spanned across all aspects of the project, from business strategy to technical development and customer engagement.
 
 ### Leadership and Strategy
-- **Founding and Funding**: Raised initial capital to finance platform development, including technology, market research, and operations.
+- **Founding and Funding**: Raised the initial capital and invested my own to finance platform development, including technology, market research, and operations.
 - **Vision to Execution**: Translated the idea of a unified licensed-retail solution into a fully functional product.
 - **Customer-Centric Approach**: Positioned JoYnt as a regulated-retail-first platform, addressing key pain points and delivering tailored solutions.
 
@@ -56,7 +56,6 @@ As the **Founder and CTO**, I played a pivotal role in bringing the JoYnt platfo
 ### Sales and Marketing
 - **Value Proposition Development**: Defined the platform’s key benefits to address customer pain points.
 - **Customer Engagement**: Conducted consultations, product demos, and provided ongoing support to build strong relationships with retail store owners.
-- **Market Positioning**: Positioned JoYnt as a leader in regulated retail technology by emphasizing innovation, reliability, and flexibility.
 
 ---
 
@@ -64,12 +63,11 @@ As the **Founder and CTO**, I played a pivotal role in bringing the JoYnt platfo
 
 - **Streamlined Retail Operations**: Enabled businesses to manage their e-commerce, in-store kiosks, and digital menus from a single platform.
 - **Scalable Solution**: Designed a platform capable of adapting to the rapidly evolving regulated retail industry.
-- **Industry Leadership**: Established JoYnt as a key player in regulated retail technology through strategic product development and strong customer relationships.
 
 ---
 
 ## Conclusion
 
-The **JoYnt Platform** is a testament to my ability to lead complex projects, solve challenging problems, and deliver innovative solutions. By combining technical expertise, strategic thinking, and customer focus, I created a platform that not only meets the dynamic needs of the regulated retail industry but also positions itself as a leader in the market.
+The **JoYnt Platform** is a testament to my ability to lead complex projects, solve challenging problems, and deliver innovative solutions. By combining technical expertise, strategic thinking, and customer focus, I created a platform that meets the needs of regulated retail stores.
 
 Learn more about the JoYnt platform at: [joyntshops.com](https://joyntshops.com/)
