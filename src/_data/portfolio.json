@@ -9,7 +9,7 @@
         "tools": ["GitHub Actions", "Claude Code", "Aider", "Node.js", "npm", "Git", "Octokit", "Commander", "Vitest", "esbuild", "AWS Secrets Manager"],
         "languages": ["TypeScript", "Shell"],
         "protocols": ["HTTP", "REST", "JSON", "YAML", "JWT", "Markdown", "UML"],
-        "description": "Foundry is an open-source GitHub Action that turns a GitHub issue into a verified pull request. Comment \"@foundry go\" and Foundry claims the issue, runs a coding agent (Claude Code, aider, or any CLI) in an isolated git worktree, gates on the repository's lint, typecheck, build, and test commands, opens a PR, and stands up a preview. Humans review and approve; Foundry rebases, waits for CI, and merges. It is MIT licensed. Joynt is now developed entirely by AI agents through Foundry, and my merged pull request rate is 5.5x my 12-month average."
+        "description": "Foundry is an open-source GitHub Action that turns a GitHub issue into a verified pull request. Comment \"@foundry go\" and Foundry claims the issue, runs a coding agent (Claude Code, aider, or any CLI) in an isolated git worktree, gates on the repository's lint, typecheck, build, and test commands, opens a PR, and stands up a preview. Humans review and approve; Foundry rebases, waits for CI, and merges. It is MIT licensed. Joynt is now developed entirely by AI agents through Foundry. On my own projects, my pull request merge rate is 5.5x my earlier 12-month average."
     },{
         "project-slug": "joynt-platform",
         "company-slug": "joynt",
