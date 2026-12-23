@@ -1,0 +1,22 @@
+[
+    {
+        "slug": "strategy-lab",
+        "alt": "Strategy Lab's graph editor: a trading strategy drawn as connected components on a dark canvas",
+        "caption": "Traders designed strategies as graphs before writing code."
+    },
+    {
+        "slug": "skl-client-portal",
+        "alt": "The client portal's inventory page, with volume, spread, depth, positions by exchange and charts, using sample data",
+        "caption": "Positions and depth across exchanges in one view. Sample data."
+    },
+    {
+        "slug": "arbmageddon",
+        "alt": "A network graph of currencies linked to the exchanges that trade them",
+        "caption": "Exchanges and assets as a graph, to find arbitrage loops."
+    },
+    {
+        "slug": "gpu-mining",
+        "alt": "A 3D model of a server rack filled with graphics cards and fans",
+        "caption": "The rack, modeled in SketchUp."
+    }
+]

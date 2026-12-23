@@ -9,7 +9,7 @@ pagination:
 ---
 {% from "macros.njk" import tags %}
 {% set employer = project['company-slug'] | findCompany(companies) %}
-<div class="band"><div class="wrap band-head">
+<div class="band"><canvas class="automaton" data-automaton aria-hidden="true"></canvas><div class="wrap band-head">
   <h1 class="measure">{{ project.title }}</h1>
   {% if project.summary %}<p class="measure">{{ project.summary }}</p>{% endif %}
 </div></div>

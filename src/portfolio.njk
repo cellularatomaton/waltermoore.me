@@ -4,10 +4,25 @@ title: Projects — Walter Moore
 description: "Projects Walter Moore has built or led: AI agents, retail SaaS, ad serving, regulatory reporting and trading systems. Filter by skill, language, tool or protocol."
 ---
 {% from "macros.njk" import card, select, bars %}
-<div class="band"><div class="wrap band-head">
+<div class="band"><canvas class="automaton" data-automaton aria-hidden="true"></canvas><div class="wrap band-head">
   <h1>Projects</h1>
   <p class="measure">{{ about['portfolio-intro'].split('\n')[0] }}</p>
 </div></div>
+
+<section class="wrap section pb-0" id="featured">
+  <h2>A look inside</h2>
+  <ul class="shots mt-6">
+    {% for item in featured %}{% for project in portfolio | visible %}{% if project['project-slug'] == item.slug %}
+    <li>
+      <a href="/projects/{{ item.slug }}/">
+        <img src="/img/featured/{{ item.slug }}.webp" alt="{{ item.alt }}" eleventy:widths="480,960" sizes="(min-width: 768px) 34rem, 100vw">
+        <strong>{{ project.title }}</strong>
+      </a>
+      <p>{{ item.caption }}</p>
+    </li>
+    {% endif %}{% endfor %}{% endfor %}
+  </ul>
+</section>
 
 <div class="wrap section" id="projects">
   <form class="filters" id="filters" action="/portfolio/">
@@ -68,6 +83,7 @@ description: "Projects Walter Moore has built or led: AI agents, retail SaaS, ad
       card.hidden = !match;
       if (match) shown++;
     });
+    document.getElementById("featured").hidden = chosen.length > 0;
     groups.forEach(function (g) { g.hidden = !g.querySelector(".card:not([hidden])"); });
     status.textContent = !chosen.length ? "" : shown
       ? shown + (shown === 1 ? " project matches" : " projects match")
