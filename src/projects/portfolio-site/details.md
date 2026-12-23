@@ -1,6 +1,6 @@
 ## About the Project
 
-**[WalterMoore.me](https://waltermoore.me)** is my professional portfolio site, designed to highlight my expertise and career journey. It covers my path from software engineer to engineering director to founder. The site serves as a testament to my technical skills, strategic thinking, and ability to bridge the gap between engineering and business solutions.
+**[WalterMoore.me](https://waltermoore.me)** is my professional portfolio site, designed to highlight my expertise and career journey. It covers my path from software engineer to engineering leader. The site serves as a testament to my technical skills, strategic thinking, and ability to bridge the gap between engineering and business solutions.
 
 Built using **11ty (Eleventy)**, a highly customizable static site generator, and styled with **Tailwind CSS**, the site exemplifies modern web development practices. Hosted on **Vercel**, it utilizes serverless architecture to deliver exceptional performance, reliability, and scalability.
 
@@ -14,7 +14,7 @@ Built using **11ty (Eleventy)**, a highly customizable static site generator, an
 
 ### 2. **Dynamic Timeline**
 - An engaging visual timeline that showcases key milestones in my career.
-- Highlights my growth from engineer to engineering leader and founder.
+- Highlights my growth from engineer to engineering leader.
 - Effectively demonstrates the evolution of my projects and expertise over time.
 
 ### 3. **Interactive Portfolio**
@@ -63,7 +63,7 @@ Built using **11ty (Eleventy)**, a highly customizable static site generator, an
 
 The primary purpose of **WalterMoore.me** is to present my professional journey in a way that resonates with both technical and business audiences. Key objectives include:
 
-- **Showcasing Career Evolution**: Highlighting my path from engineer to engineering director to founder.
+- **Showcasing Career Evolution**: Highlighting my path from engineer to engineering leader.
 - **Demonstrating Versatility**: Showcasing the breadth of my technical, design, and strategic skills.
 - **Curating a Personal Brand**: Aligning my online presence with the roles I'm pursuing in forward deployed engineering and product.
 
