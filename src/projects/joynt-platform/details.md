@@ -1,6 +1,6 @@
 ## Overview
 
-Retail SaaS for regulated stores: e-commerce, in-store kiosks, digital signage and menus. I led the platform end to end, from customer discovery and architecture through full-stack development, deployment and ongoing support, and built the first production integration with Treez's headless e-commerce API. It has been live in stores since 2024, with as many as 12 locations live at once. I own the product, the P&L and the customer relationships.
+Retail SaaS for regulated stores: e-commerce, in-store kiosks, digital signage and menus. I led the platform end to end, from customer discovery and architecture through full-stack development, deployment and ongoing support, and built the first production integration with Treez's headless e-commerce API. It has been live in stores since 2024 and has supported more than 10 locations at once. I own the product, the P&L and the customer relationships.
 
 ### Key Features
 - **Unified Platform**: Combines online sales, in-store kiosk orders, and digital TV menu management.
