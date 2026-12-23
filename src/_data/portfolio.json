@@ -256,7 +256,7 @@
         "tools": ["Eleventy", "Tailwind CSS", "Chart.js", "Vercel", "GitHub Actions", "CodeQL", "SendGrid"],
         "languages": ["JavaScript", "Nunjucks"],
         "protocols": ["HTTP", "HTML", "JSON", "Markdown"],
-        "description": "waltermoore.me is my portfolio site, built with 11ty, styled with Tailwind CSS and deployed on Vercel. It covers my work as an engineer, engineering director and founder, with a timeline of companies and a portfolio of projects."
+        "description": "waltermoore.me is my portfolio site, built with 11ty, styled with Tailwind CSS and deployed on Vercel. It covers my work as an engineer and engineering leader, with a timeline of companies and a portfolio of projects."
     },{
         "project-slug": "dispensary",
         "group": "perception-farms",

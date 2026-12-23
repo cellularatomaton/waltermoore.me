@@ -33,9 +33,9 @@ The JoYnt platform transforms how licensed retail stores operate by addressing k
 
 ---
 
-## My Role: Co-Founder, CEO & CTO
+## My Role: Co-Founder & CTO
 
-As **Co-Founder, CEO & CTO**, I played a pivotal role in bringing the JoYnt platform from concept to reality. My responsibilities spanned across all aspects of the project, from business strategy to technical development and customer engagement.
+As **Co-Founder & CTO**, I played a pivotal role in bringing the JoYnt platform from concept to reality. My responsibilities spanned across all aspects of the project, from business strategy to technical development and customer engagement.
 
 ### Leadership and Strategy
 - **Founding and Funding**: Raised the initial capital and invested my own to finance platform development, including technology, market research, and operations.
