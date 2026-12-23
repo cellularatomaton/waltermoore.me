@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 ---
+{% from "macros.njk" import art %}
 <div class="band">
   <canvas class="automaton" data-automaton data-grow aria-hidden="true"></canvas>
   <div class="wrap hero">
@@ -8,7 +9,10 @@ layout: base.njk
       <img src="/img/pfp.png" alt="Walter Moore" loading="eager" fetchpriority="high" eleventy:widths="176,272,544" sizes="(min-width: 768px) 272px, 88px">
     </div>
     <div class="hero-title">
-      <h1>Walter Moore</h1>
+      <h1 class="hero-name">
+        <img class="lettering" src="/img/lettering-walter.webp" width="537" height="107" alt="Walter" eleventy:ignore>
+        <img class="lettering" src="/img/lettering-moore.webp" width="500" height="107" alt="Moore" eleventy:ignore>
+      </h1>
       <p class="hero-role">Forward Deployed Engineering · Product</p>
     </div>
     <div class="hero-body">
@@ -82,15 +86,29 @@ layout: base.njk
   <p class="mt-6"><a href="/experience/">What I did in each role</a></p>
 </section>
 
-<section class="section section-tint" id="skills">
+<section class="section section-tint" id="outside-work">
   <div class="wrap">
-    <h2>Skills</h2>
-    <dl class="mt-6 grid gap-6 md:grid-cols-2 md:gap-x-16">
-      {% for group in skills %}
-      <div><dt class="font-bold">{{ group.name }}</dt><dd>{{ group.items }}</dd></div>
-      {% endfor %}
-    </dl>
-    <p class="mt-6"><a href="/portfolio/">Browse projects by skill, language or tool</a></p>
+    <h2>Outside work</h2>
+    <div class="mt-6 grid gap-8 md:grid-cols-3 md:gap-12">
+      <div>
+        {{ art("drone") }}
+        <h3 class="mt-4">Teaching a drone to race</h3>
+        <p class="mt-2">An autonomous racing agent that flies from a single camera and a noisy motion sensor. It trains in a simulator.</p>
+        <p class="mt-2"><a href="/projects/machine-learning/">About the drone project</a></p>
+      </div>
+      <div>
+        {{ art("chord-tone-mapper") }}
+        <h3 class="mt-4">Music on the fretboard</h3>
+        <p class="mt-2">I play guitar and piano, and built an Android app that shows where a chord's tones fall across the strings.</p>
+        <p class="mt-2"><a href="/projects/chord-tone-mapper/">About Chord Tone Mapper</a></p>
+      </div>
+      <div>
+        {{ art("automaton") }}
+        <h3 class="mt-4">Simple rules, complex patterns</h3>
+        <p class="mt-2">I studied theoretical physics. The pattern at the top of this page is a cellular automaton: each cell is set by just the three above it. The same idea is in my GitHub name, <a href="https://github.com/cellularatomaton">cellularatomaton</a>.</p>
+      </div>
+    </div>
+    <p class="mt-8">Away from a screen, I like woodworking, cooking, baking and gardening.</p>
   </div>
 </section>
 
@@ -108,26 +126,15 @@ layout: base.njk
   </div>
 </section>
 
-<section class="section section-tint" id="outside-work">
+<section class="section section-tint" id="skills">
   <div class="wrap">
-    <h2>Outside work</h2>
-    <div class="mt-6 grid gap-8 md:grid-cols-3 md:gap-12">
-      <div>
-        <h3>Teaching a drone to race</h3>
-        <p class="mt-2">An autonomous racing agent that flies from a single camera and a noisy motion sensor. It trains in a simulator.</p>
-        <p class="mt-2"><a href="/projects/machine-learning/">About the drone project</a></p>
-      </div>
-      <div>
-        <h3>Music on the fretboard</h3>
-        <p class="mt-2">I play guitar and piano, and built an Android app that shows where a chord's tones fall across the strings.</p>
-        <p class="mt-2"><a href="/projects/chord-tone-mapper/">About Chord Tone Mapper</a></p>
-      </div>
-      <div>
-        <h3>Simple rules, complex patterns</h3>
-        <p class="mt-2">I studied theoretical physics. The pattern at the top of this page is a cellular automaton: each cell is set by just the three above it. The same idea is in my GitHub name, <a href="https://github.com/cellularatomaton">cellularatomaton</a>.</p>
-      </div>
-    </div>
-    <p class="mt-8">Away from a screen, I like woodworking, cooking, baking and gardening.</p>
+    <h2>Skills</h2>
+    <dl class="mt-6 grid gap-6 md:grid-cols-2 md:gap-x-16">
+      {% for group in skills %}
+      <div><dt class="font-bold">{{ group.name }}</dt><dd>{{ group.items }}</dd></div>
+      {% endfor %}
+    </dl>
+    <p class="mt-6"><a href="/portfolio/">Browse projects by skill, language or tool</a></p>
   </div>
 </section>
 

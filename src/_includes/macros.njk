@@ -1,9 +1,15 @@
+{# Decorative: the title beside it says what the project is. #}
+{% macro art(name) %}<span class="art" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false"><use href="/img/project-icons.svg#{{ name }}"></use></svg></span>{% endmacro %}
+
 {% macro card(project, company, heading) %}
 <li class="card" data-skill="{{ project.skills | join('|') }}" data-language="{{ project.languages | join('|') }}" data-tool="{{ project.tools | join('|') }}" data-protocol="{{ (project.protocols or []) | join('|') }}">
+  {{ art(project['project-slug']) }}
+  <div class="card-text">
   <h3><a href="/projects/{{ project['project-slug'] }}/">{{ project.title }}</a></h3>
   {% if company and company.slug != 'waltermoore' %}<span class="muted">{{ company.name }}</span>{% endif %}
   <p>{{ project.summary or project.description }}</p>
   {% if project.languages.length %}<p class="tech">{{ project.languages | join(', ') }}</p>{% endif %}
+  </div>
 </li>
 {% endmacro %}
 
