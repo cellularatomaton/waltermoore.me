@@ -24,8 +24,8 @@
     "joynt-store-platform": [
         {
             "file": "register.webp",
-            "alt": "The register: a product grid with category buttons on the left, and a sale for one customer with tax and total on the right",
-            "caption": "The register, with several orders open at once. Sample data."
+            "alt": "The register: a grid of edibles with photos and prices under category buttons, and the current sale with tax and total on the right",
+            "caption": "The register, with a sale in progress."
         },
         {
             "file": "fulfillment.webp",
