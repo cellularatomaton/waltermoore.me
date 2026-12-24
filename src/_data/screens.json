@@ -11,9 +11,19 @@
             "caption": "Greenlight Apothecary's store: the same platform with its own branding."
         },
         {
-            "file": "releaf-products.webp",
-            "alt": "A grid of flower products in Releaf Newton's store, with photos, brands and strain types",
-            "caption": "Browsing a category at Releaf Newton."
+            "file": "filters.webp",
+            "alt": "Left, the filter panel on a phone with Hybrid and Flower ticked, and options for brand, type, size and terpenes with product counts. Right, the matching products on a desktop.",
+            "caption": "Search filters on a phone, and the filtered results on a desktop."
+        },
+        {
+            "file": "product.webp",
+            "alt": "A product page with a photo, description, quantity and Add to cart button, and a list of the product's facts and lab results",
+            "caption": "Product details, including lab results."
+        },
+        {
+            "file": "cart.webp",
+            "alt": "A shopping cart with two products, quantity buttons, the discount saved and the cart total",
+            "caption": "The cart, with a store discount applied."
         },
         {
             "file": "signage.webp",
