@@ -15,6 +15,11 @@
         "caption": "AI agents that answered from each client's own knowledge base, 2023–2024."
     },
     {
+        "slug": "wdi-career-coach",
+        "alt": "Mockup of a job seeker's dashboard, with goals and a chart of the jobs they qualify for",
+        "caption": "A job seeker's dashboard for a New York workforce program. Design mockup."
+    },
+    {
         "slug": "strategy-lab",
         "alt": "Strategy Lab's graph editor: a trading strategy drawn as connected components on a dark canvas",
         "caption": "Traders designed strategies as graphs before writing code."
@@ -23,10 +28,5 @@
         "slug": "arbmageddon",
         "alt": "A network graph of currencies linked to the exchanges that trade them",
         "caption": "Exchanges and assets as a graph, to find arbitrage loops."
-    },
-    {
-        "slug": "bybit-market-maker",
-        "alt": "A dark trading screen with best bid and ask, open orders and fills",
-        "caption": "Live prices, orders and fills for a market-making strategy."
     }
 ]

@@ -68,5 +68,22 @@
             "alt": "Architecture diagram: a chat widget on the client's website and an agent runtime on Steamship both call a GraphQL API on Google Cloud, which is backed by Postgres and an admin dashboard. The runtime calls OpenAI.",
             "caption": "The system as deployed in late 2023."
         }
+    ],
+    "wdi-career-coach": [
+        {
+            "file": "goals.webp",
+            "alt": "A job seeker's dashboard: three goals with progress bars, next to a pie chart of the jobs they qualify for",
+            "caption": "A job seeker's goals and the jobs they qualify for. Design mockup with sample data."
+        },
+        {
+            "file": "chat.webp",
+            "alt": "A chat between a job seeker and the coach, with a box for asking a question",
+            "caption": "The coaching chat. Design mockup with placeholder text."
+        },
+        {
+            "file": "jobs.webp",
+            "alt": "An admin list of job descriptions, each with its category, job type and number of open positions",
+            "caption": "The job descriptions staff manage. Design mockup with sample data."
+        }
     ]
 }
