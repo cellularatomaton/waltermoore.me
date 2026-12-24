@@ -26,7 +26,7 @@
         "name": "Voxy AI",
         "location": "Remote",
         "date": "Aug 2023 – Apr 2024",
-        "urls": ["https://github.com/voxy-ai/guides"],
+        "urls": ["https://voxy.tech"],
         "image": "voxy.webp",
         "slug": "voxy",
         "description": "Voxy was a managed conversational-AI service I co-founded in 2023, when deploying an LLM in front of customers still took specialist engineering. As product and engineering lead I defined the offering: AI agents that qualify leads, follow up and hand off to a person, each grounded in the client's own knowledge base and configured through an admin dashboard without code.\nTo reach a working MVP quickly we built on a hosted agent platform, and within three months had alpha proofs of concept running for two affiliated companies: a compliance assistant and a lead-qualification bot for an immigration law firm.\nOver the following months, off-the-shelf tools from competitors and the model providers commoditised the core product. We chose to wind Voxy down rather than rebuild without a defensible position."
