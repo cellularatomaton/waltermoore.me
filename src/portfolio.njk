@@ -1,47 +1,111 @@
 ---
 layout: base.njk
-title: Portfolio - Walter Moore
+title: Projects — Walter Moore
+description: "Projects Walter Moore has built or led: AI agents, retail SaaS, ad serving, regulatory reporting and trading systems. Filter by skill, language, tool or protocol."
 ---
+{% from "macros.njk" import card, select, bars %}
+<div class="band"><canvas class="automaton" data-automaton aria-hidden="true"></canvas><div class="wrap band-head">
+  <h1>Projects</h1>
+  <p class="measure">{{ about['portfolio-intro'].split('\n')[0] }}</p>
+</div></div>
 
-<!-- About Section -->
-<section id="about" class="my-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center mb-12">My Project Portfolio</h3>
-    <div class="w-full flex flex-row justify-center mb-12">
-    <img src="/img/pfp.png" alt="Your Bio Picture" class="w-48 h-48 border-4 border-minimal-primary dark:border-minimal-secondaryLight rounded-full shadow-lg">
-    </div>
-    <div class="flex flex-col lg:flex-row gap-8 w-full">
-      <p class="text-lg text-justify">
-          {{about['portfolio-intro']}}
-      </p>
+<section class="wrap section pb-0" id="featured">
+  <h2>A look inside</h2>
+  <ul class="shots mt-6">
+    {% for item in featured %}{% for project in portfolio | visible %}{% if project['project-slug'] == item.slug %}
+    <li>
+      <a href="/projects/{{ item.slug }}/">
+        <img src="/img/featured/{{ item.slug }}.webp" alt="{{ item.alt }}" eleventy:widths="480,960" sizes="(min-width: 768px) 34rem, 100vw">
+        <strong>{{ project.title }}</strong>
+      </a>
+      <p>{{ item.caption }}</p>
+    </li>
+    {% endif %}{% endfor %}{% endfor %}
+  </ul>
+</section>
+
+<div class="wrap section" id="projects">
+  <form class="filters" id="filters" action="/portfolio/">
+    {{ select("Skill", "skill", collections.skillCounts) }}
+    {{ select("Language", "language", collections.languageCounts) }}
+    {{ select("Tool", "tool", collections.toolCounts) }}
+    {{ select("Protocol or format", "protocol", collections.protocolCounts) }}
+    <button type="reset" hidden>Clear filters</button>
+  </form>
+  <p class="muted mt-4 min-h-[1.75rem]" id="filter-status" role="status"></p>
+
+  <section class="project-group mt-6">
+    <h2>Client and company work</h2>
+    <ul class="cards mt-6">
+      {% for project in portfolio | visible %}{% if project['company-slug'] != 'waltermoore' %}
+      {{ card(project, project['company-slug'] | findCompany(companies)) }}
+      {% endif %}{% endfor %}
+    </ul>
+  </section>
+  <section class="project-group mt-12">
+    <h2>Personal projects</h2>
+    <ul class="cards mt-6">
+      {% for project in portfolio | visible %}{% if project['company-slug'] == 'waltermoore' %}
+      {{ card(project) }}
+      {% endif %}{% endfor %}
+    </ul>
+  </section>
+</div>
+
+<section class="section section-tint">
+  <div class="wrap">
+    <h2>What I've used most</h2>
+    <p class="mt-3">Number of projects that used each one. Choose any to see them.</p>
+    <div class="mt-8 grid gap-10 md:grid-cols-2 md:gap-x-16">
+      {{ bars("Skills", "skill", collections.skillCounts) }}
+      {{ bars("Languages", "language", collections.languageCounts) }}
+      {{ bars("Tools", "tool", collections.toolCounts) }}
+      {{ bars("Protocols and formats", "protocol", collections.protocolCounts) }}
     </div>
   </div>
 </section>
 
-<!-- Portfolio Section -->
-<section id="projects" class="mb-16">
-  <div class="container mx-auto px-6">
-    <div class="grid gap-4 lg:gap-8 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-      {% for project in portfolio | visible %}
-      
-      <div class="flex flex-col rounded-xl border border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full">
-        <a href="/projects/{{project['project-slug']}}/" class="flex flex-col">
-          <img src="/projects/{{project['project-slug']}}/img/{{project.image}}" alt="Project Image" class=" w-full aspect-square object-cover rounded-t-lg">
-          <div class="grow shrink flex flex-col justify-between p-4">
-            <div>
-              <h4 class="md:text-lg truncate font-bold">{{project.title}}</h4>
-              {# <p class="line-clamp-4 mt-2 text-justify">{{project.description}}</p> #}
-            </div>
-            <div class="mt-4 flex flex-wrap">
-              <h2 class="mr-4 mb-2">Skills: <span class="px-3 py-1 text-sm bg-minimal-blue text-minimal-blueDark rounded-full">{{project.skills.length}}</span></h2>
-              <h2 class="mr-4 mb-2">Languages: <span class="px-3 py-1 text-sm bg-minimal-green text-minimal-greenDark rounded-full">{{project.languages.length}}</span></h2>
-              <h2 class="mr-4 mb-2">Tools: <span class="px-3 py-1 text-sm bg-minimal-yellow text-minimal-yellowDark rounded-full">{{project.tools.length}}</span></h2>
-              <h2 class="mr-4 mb-2">Protocols: <span class="px-3 py-1 text-sm bg-minimal-red text-minimal-redDark rounded-full">{{project.protocols.length if project.protocols else 0}}</span></h2>
-            </div>
-          </div>
-        </a>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+<script>
+(function () {
+  var form = document.getElementById("filters");
+  var status = document.getElementById("filter-status");
+  var cards = [].slice.call(document.querySelectorAll(".card"));
+  var groups = [].slice.call(document.querySelectorAll(".project-group"));
+  var fields = ["skill", "language", "tool", "protocol"];
+
+  function apply(updateUrl) {
+    var chosen = fields.filter(function (f) { return form.elements[f].value; });
+    var shown = 0;
+    cards.forEach(function (card) {
+      var match = chosen.every(function (f) {
+        return card.getAttribute("data-" + f).split("|").indexOf(form.elements[f].value) !== -1;
+      });
+      card.hidden = !match;
+      if (match) shown++;
+    });
+    document.getElementById("featured").hidden = chosen.length > 0;
+    groups.forEach(function (g) { g.hidden = !g.querySelector(".card:not([hidden])"); });
+    status.textContent = !chosen.length ? "" : shown
+      ? shown + (shown === 1 ? " project matches" : " projects match")
+      : "No project matches all of these. Clear a filter to see more.";
+    form.querySelector("button").hidden = !chosen.length;
+    if (updateUrl) {
+      var q = chosen.map(function (f) { return f + "=" + encodeURIComponent(form.elements[f].value); }).join("&");
+      history.replaceState(null, "", location.pathname + (q ? "?" + q : ""));
+    }
+  }
+
+  var params = new URLSearchParams(location.search);
+  fields.forEach(function (f) {
+    var wanted = params.get(f);
+    if (wanted) form.elements[f].value = wanted;
+    if (form.elements[f].selectedIndex < 0) form.elements[f].value = "";
+  });
+  form.addEventListener("change", function () { apply(true); });
+  form.addEventListener("reset", function () { setTimeout(function () { apply(true); }, 0); });
+  form.addEventListener("submit", function (e) { e.preventDefault(); });
+  // Also covers Back, when the browser restores earlier choices.
+  window.addEventListener("pageshow", function () { apply(false); });
+  apply(false);
+})();
+</script>

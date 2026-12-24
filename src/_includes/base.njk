@@ -1,114 +1,74 @@
+{%- if project %}{% set pageTitle = project.title + " — Walter Moore" %}{% set pageDescription = project.summary or site.description %}
+{%- elif company %}{% if company.slug == 'waltermoore' %}{% set pageTitle = "Personal projects — Walter Moore" %}{% set pageDescription = "Walter Moore's personal projects in machine learning, trading tools and more." %}{% else %}{% set pageTitle = company.name + ": " + company.title + " — Walter Moore" %}{% set pageDescription = "Walter Moore at " + company.name + ": role, dates and projects." %}{% endif %}
+{%- else %}{% set pageTitle = title or site.title %}{% set pageDescription = description or site.description %}{% endif -%}
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ pageTitle }}</title>
+    <meta name="description" content="{{ pageDescription }}">
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#1f2d3d">
+
+    <!-- Link previews (LinkedIn, Slack, iMessage, X) need absolute image URLs -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Walter Moore">
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ pageDescription }}">
+    <meta property="og:image" content="{{ site.url }}/img/og-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Walter Moore: Forward Deployed Engineering and Product">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="manifest" href="/img/site.webmanifest">
+    <script>document.documentElement.classList.add("js");</script>
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YVTDX8FV3W"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-YVTDX8FV3W');
     </script>
-
-    <!-- HTML Meta Tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <meta name="description" content="Walter Moore: 18 years taking complex software from customer problem to production, at Epsilon, INTL FCStone and Joynt. Creator of Foundry, an open-source tool that runs AI coding agents on GitHub issues. Open to remote forward deployed engineering and product leadership roles.">
-    <meta name="theme-color" content="{{tailwindLightThemeColor}}" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="{{tailwindDarkThemeColor}}" media="(prefers-color-scheme: dark)">
-    
-    <!-- Facebook Meta Tags -->
-    <meta property="og:url" content="https://waltermoore.me">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Walter Moore — Forward Deployed Engineering and Product">
-    <meta property="og:description" content="Walter Moore: 18 years taking complex software from customer problem to production, at Epsilon, INTL FCStone and Joynt. Creator of Foundry, an open-source tool that runs AI coding agents on GitHub issues. Open to remote forward deployed engineering and product leadership roles.">
-    <meta property="og:image" content="/img/waltermoore-og.png">
-
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta property="twitter:domain" content="waltermoore.me">
-    <meta property="twitter:url" content="https://waltermoore.me">
-    <meta name="twitter:title" content="Walter Moore — Forward Deployed Engineering and Product">
-    <meta name="twitter:description" content="Walter Moore: 18 years taking complex software from customer problem to production, at Epsilon, INTL FCStone and Joynt. Creator of Foundry, an open-source tool that runs AI coding agents on GitHub issues. Open to remote forward deployed engineering and product leadership roles.">
-    <meta name="twitter:image" content="/img/waltermoore-og.png">
-
-    <title>{{ title }}</title>
-    <link rel="stylesheet" href="/css/styles.css">
-    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
-    <link rel="manifest" href="/img/site.webmanifest">
   </head>
-  <body class="text-minimal-primaryDark dark:text-minimal-secondaryLight bg-minimal-lightgray dark:bg-minimal-black">
-    <!-- Header -->
-    <header class=" bg-minimal-lightgray dark:bg-minimal-black shadow sticky top-0 z-50">
-      <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="/">
-          <img src="/img/waltermoore.png" alt="{{ project.title }}" class="w-64"/>
-        </a>
-        <!-- Hamburger Icon -->
-        <button 
-          id="menu-toggle" 
-          class="lg:hidden block focus:outline-none"
-          aria-label="Toggle navigation"
-        >
-          <!-- Icon (Hamburger) -->
-          <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" fill="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-
-        <!-- Navigation -->
-        <nav 
-          id="nav-menu" 
-          class="hidden lg:block absolute top-full left-0 lg:static lg:flex w-full lg:w-auto bg-minimal-lightgray dark:bg-minimal-black lg:bg-transparent border-t-2 lg:border-t-0 shadow-md lg:shadow-none"
-        >
-          <ul class="w-[250px] mx-auto my-8 lg:my-0 lg:w-auto lg:mx-0 flex flex-col lg:flex-row items-center lg:space-x-6">
-            <li><a href="/" class="nav-link block px-6 py-2 hover:text-minimal-primary">About</a></li>
-            <li><a href="/experience" class="nav-link block px-6 py-2 hover:text-minimal-primary">Experience</a></li>
-            <li><a href="/portfolio" class="nav-link block px-6 py-2 hover:text-minimal-primary">Portfolio</a></li>
-            <li><a href="/contact" class="nav-link block px-6 py-2 hover:text-minimal-primary">Contact</a></li>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="band band-top">
+      <header class="wrap site-bar{% if page.url == '/' %} is-home{% endif %}">
+        {% if page.url != '/' %}<a class="site-name" href="/"><img class="lettering" src="/img/lettering.webp" width="1081" height="107" alt="Walter Moore" eleventy:ignore></a>{% endif %}
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="/experience/"{% if page.url == '/experience/' %} aria-current="page"{% elif company %} aria-current="true"{% endif %}>Experience</a></li>
+            <li><a href="/portfolio/"{% if page.url == '/portfolio/' %} aria-current="page"{% elif project %} aria-current="true"{% endif %}>Projects</a></li>
+            <li><a href="/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact</a></li>
           </ul>
         </nav>
-      </div>
-    </header>
-    <main class="min-h-screen">
+        <a class="btn" href="{{ site.resume }}">Resume<span class="sr-only"> (PDF)</span></a>
+      </header>
+    </div>
+    <main id="main">
       {{ content | safe }}
     </main>
-    <!-- Footer -->
-    <footer class="py-4">
-      <div class="container mx-auto px-6 text-center">
-        <p>&copy; 2024 Walter Moore. All Rights Reserved.</p>
+    <footer class="site-foot">
+      <div class="wrap">
+        <ul>
+          <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li><a href="{{ about['linked-in-url'] }}">LinkedIn</a></li>
+          <li><a href="{{ about['github-url'] }}">GitHub</a></li>
+          <li><a href="{{ site.resume }}">Resume (PDF)</a></li>
+        </ul>
+        <p class="muted mt-3">&copy; {{ buildYear }} Walter Moore</p>
       </div>
     </footer>
-    <!-- JavaScript for Toggle -->
-    <script>
-      const menuToggle = document.getElementById('menu-toggle');
-      const navMenu = document.getElementById('nav-menu');
-
-      menuToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('hidden');
-        navMenu.classList.toggle('block');
-      });
-
-      document.addEventListener("DOMContentLoaded", function () {
-        // Get current path
-        const currentPath = window.location.pathname;
-
-        // Select all nav links
-        const navLinks = document.querySelectorAll(".nav-link");
-
-        // Loop through each link and check if it matches the current path
-        navLinks.forEach(link => {
-          if ( currentPath.slice(0,-1) === link.getAttribute("href") || currentPath === link.getAttribute("href") ) {
-            link.classList.add("underline");
-            link.classList.add("text-minimal-secondary");
-            link.classList.add("dark:text-minimal-primary");
-          }
-        });
-      });
-    </script>
+    <script src="/js/automaton.js" defer></script>
   </body>
 </html>

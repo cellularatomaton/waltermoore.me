@@ -1,6 +1,15 @@
 {
-    "rewrites": [
-      { "source": "/api/(.*)", "destination": "/api/$1" }
-    ]
-  }
-  
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/projects/:slug/details",
+      "destination": "/projects/:slug",
+      "permanent": true
+    }
+  ]
+}

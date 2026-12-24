@@ -2,13 +2,24 @@
 const fs = require("fs");
 const path = require("path");
 const markdownIt = require("markdown-it");
-const tailwindConfig = require("./tailwind.config.js");
+const { eleventyImageTransformPlugin } = require("@11ty/eleventy-img");
 
 module.exports = function(eleventyConfig) {
 
-  eleventyConfig.addGlobalData("tailwindColors", tailwindConfig.exportedColors);
-  eleventyConfig.addGlobalData("tailwindDarkThemeColor", tailwindConfig.exportedColors.black);
-  eleventyConfig.addGlobalData("tailwindLightThemeColor", tailwindConfig.exportedColors.lightgray);
+  eleventyConfig.addGlobalData("buildYear", () => new Date().getFullYear());
+
+  // Serve every <img> as resized WebP with width and height set, so pages stay light and don't shift.
+  eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+    formats: ["webp"],
+    widths: [640, 1280],
+    svgShortCircuit: true,
+    urlPath: "/img/opt/",
+    outputDir: "public/img/opt/",
+    htmlOptions: { imgAttributes: { loading: "lazy", decoding: "async", sizes: "(min-width: 768px) 42rem, 100vw" } }
+  });
+
+  // details.md files are read into the project pages below; they are not pages themselves.
+  eleventyConfig.ignores.add("src/projects/**/details.md");
 
   // Entries whose "group" is listed in src/_data/visibility.json hiddenGroups are left out of the build.
   const { hiddenGroups = [] } = require("./src/_data/visibility.json");
@@ -33,6 +44,12 @@ module.exports = function(eleventyConfig) {
     md.core.ruler.push("rewrite_image_and_link_paths", function(state) {
       const projectSlug = state.env.projectSlug || ""; // Get project slug from environment
 
+      // The page already has an h1, so a document that starts at h1 moves down one level.
+      const headings = state.tokens.filter(token => /^heading_(open|close)$/.test(token.type));
+      if (headings.some(token => token.tag === "h1")) {
+        headings.forEach(token => { token.tag = `h${Math.min(6, Number(token.tag[1]) + 1)}`; });
+      }
+
       state.tokens.forEach(token => {
         if (token.type === "inline" && token.children) {
           token.children.forEach(child => {
@@ -52,6 +69,14 @@ module.exports = function(eleventyConfig) {
         }
       });
     });
+
+    // Screenshots are shown at column width, so each one links to the full-size file.
+    const renderImage = md.renderer.rules.image;
+    md.renderer.rules.image = (tokens, idx, options, env, self) => {
+      const image = renderImage(tokens, idx, options, env, self);
+      const linked = tokens.slice(0, idx).filter(token => token.type === "link_open").length > tokens.slice(0, idx).filter(token => token.type === "link_close").length;
+      return linked ? image : `<a class="zoom" href="${md.utils.escapeHtml(tokens[idx].attrGet("src"))}">${image}</a>`;
+    };
 
     return portfolio.map(project => {
       const markdownPath = path.join(__dirname, `src/projects/${project['project-slug']}/details.md`);
@@ -143,17 +168,15 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy('./src/img');
+  eleventyConfig.addPassthroughCopy('./src/js');
   eleventyConfig.addPassthroughCopy({ './src/Walter_Moore_Resume.pdf': 'Walter_Moore_Resume.pdf' });
   eleventyConfig.setServerOptions({
     watch: ['./public/css/styles.css']
   });
 
-  // Keeps chart rows whose project count is at least min (the tools chart would otherwise run to hundreds of rows).
-  eleventyConfig.addFilter("minCount", (rows, min) => (rows || []).filter(row => row.count >= min));
-
-  eleventyConfig.addFilter("jsonify", function(obj) {
-    return JSON.stringify(obj);
-  });
+  eleventyConfig.addFilter("firstRows", (rows, n) => (rows || []).slice(0, n));
+  eleventyConfig.addFilter("shortUrl", url => url.replace(/^https?:\/\/(web\.archive\.org\/web\/\d+\/http:\/\/)?(www\.)?/, "").replace(/\/$/, ""));
+  eleventyConfig.addFilter("jsonify", obj => JSON.stringify(obj).replace(/</g, "\\u003c"));
 
   eleventyConfig.addFilter("filterByCompany", (projects, companySlug) => {
     return projects.filter(project => isVisible(project) && project['company-slug'] === companySlug);

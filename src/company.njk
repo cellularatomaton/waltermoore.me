@@ -1,59 +1,32 @@
 ---
 layout: base.njk
-title: Company - Walter Moore
 permalink: "/companies/{{ company.slug }}/"
 pagination:
   data: collections.companies
   size: 1
   alias: company
+  addAllPagesToCollections: true
 ---
+{% from "macros.njk" import card %}
+{% set personal = company.slug == 'waltermoore' %}
+<div class="band"><canvas class="automaton" data-automaton aria-hidden="true"></canvas><div class="wrap band-head">
+  <h1>{% if personal %}Personal projects{% else %}{{ company.name }}{% endif %}</h1>
+  {% if not personal %}<p>{{ company.title }}<br>{{ company.date }}, {{ company.location }}</p>{% endif %}
+</div></div>
 
-<section id="about" class="my-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center mb-8">{{ company.name }}</h3>
-    <div class="flex flex-col md:flex-row justify-center items-center mb-8">
-      <img 
-        class="bg-minimal-white w-96 p-8 rounded-xl border-2 border-minimal-primary dark:border-minimal-secondaryLight shadow-lg"
-        src="/img/{{ company.image }}"/>
-    </div>
-    <h3 class="text-3xl font-bold text-center mb-16">{{ company.location }}</h3>
-    <div class="flex flex-row items-stretch gap-8 rounded-xl border-2 border-minimal-primary dark:border-minimal-secondaryLight shadow-lg p-4">
-      <!-- Details Section -->
-      <div class="grow">
-        <h4 class="text-2xl font-semibold">{{ company.title }}</h4>
-        <h4 class="text-2xl">{{ company.date }}</h4>
-        <p class="mt-2">{{ company.description }}</p>
-        
-      </div>
-      <!-- PFP Image -->
-      <img src="/img/pfp.png" alt="{{ project.title }}" class="w-32 h-32 aspect-square rounded-lg shadow-lg"> 
-    </div>
+<div class="wrap section">
+  <div class="measure stack">
+    {% if not personal %}<div class="logo"><img src="/img/{{ company.image }}" alt="" eleventy:widths="256" sizes="128px"></div>{% endif %}
+    {% for para in company.description.split('\n') %}<p>{{ para }}</p>{% endfor %}
+    {% if not personal %}{% for url in company.urls %}<p><a href="{{ url }}">{{ company.name }} website{% if 'web.archive.org' in url %} (archived){% endif %}</a></p>{% endfor %}{% endif %}
   </div>
-</section>
 
-<!-- Portfolio Section -->
-<section id="projects" class="mb-16">
-  <div class="container mx-auto px-6">
-    <h3 class="text-3xl font-bold text-center mb-16">Sample Projects</h3>
-    <div class="grid gap-4 lg:gap-8 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-      {% for project in portfolio | filterByCompany(company.slug) %}
-      
-      <div class="flex flex-col rounded-xl border-2 border-minimal-primary dark:border-minimal-secondaryLight h-full">
-        <a href="/projects/{{project['project-slug']}}/" class="flex flex-col h-full">
-          <img src="/projects/{{project['project-slug']}}/img/{{project.image}}" alt="Project Image" class="w-full aspect-square object-cover object-top rounded-t-xl">
-          <div class="grow shrink flex flex-col justify-between p-4">
-            <h4 class="md:text-xl font-bold truncate">{{project.title}}</h4>
-            {# <p class="line-clamp-4 mt-2">{{project.description}}</p> #}
-            <div class="mt-4 flex flex-wrap">
-              <h2 class="mr-4 mb-2">Skills: <span class="px-3 py-1 text-sm bg-minimal-blue text-minimal-blueDark rounded-full">{{project.skills.length}}</span></h2>
-              <h2 class="mr-4 mb-2">Languages: <span class="px-3 py-1 text-sm bg-minimal-green text-minimal-greenDark rounded-full">{{project.languages.length}}</span></h2>
-              <h2 class="mr-4 mb-2">Tools: <span class="px-3 py-1 text-sm bg-minimal-yellow text-minimal-yellowDark rounded-full">{{project.tools.length}}</span></h2>
-              <h2 class="mr-4 mb-2">Protocols: <span class="px-3 py-1 text-sm bg-minimal-red text-minimal-redDark rounded-full">{{project.protocols.length if project.protocols else 0}}</span></h2>
-            </div>
-          </div>
-        </a>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+  {% set related = portfolio | filterByCompany(company.slug) %}
+  {% if related.length %}
+  <h2 class="mt-12">Projects</h2>
+  <ul class="cards mt-6">
+    {% for project in related %}{{ card(project) }}{% endfor %}
+  </ul>
+  {% endif %}
+  <p class="mt-10"><a href="/experience/">All experience</a></p>
+</div>

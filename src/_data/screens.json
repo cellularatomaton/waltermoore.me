@@ -1,0 +1,45 @@
+{
+    "joynt-platform": [
+        {
+            "file": "signage.webp",
+            "alt": "An in-store TV menu listing eight products in two columns, with photos, strength, type and price",
+            "caption": "Digital menu for in-store TVs."
+        }
+    ],
+    "joynt-store-platform": [
+        {
+            "file": "register.webp",
+            "alt": "The register: a product grid with category buttons on the left, and a sale for one customer with tax and total on the right",
+            "caption": "The register, with several orders open at once. Sample data."
+        },
+        {
+            "file": "fulfillment.webp",
+            "alt": "The fulfillment board, with orders in columns from Pending to Fulfilled",
+            "caption": "Orders move across the fulfillment board as staff pick and check them. Sample data."
+        },
+        {
+            "file": "inventory.webp",
+            "alt": "The inventory page, with stock totals, shortcuts for receiving and transfers, and a list of recent stock movements",
+            "caption": "Inventory totals and recent stock movements. Sample data."
+        }
+    ],
+    "arbmageddon": [
+        {
+            "file": "arbmageddon-graph.png",
+            "alt": "A network graph of currencies linked to the exchanges that trade them",
+            "caption": "Exchanges and assets as a graph."
+        },
+        {
+            "file": "terminal.webp",
+            "alt": "A trading screen listing arbitrage routes with their spreads, next to four price charts",
+            "caption": "Arbitrage routes ranked by spread, with charts for the selected one."
+        }
+    ],
+    "bybit-market-maker": [
+        {
+            "file": "monitor.webp",
+            "alt": "A dark screen with start and stop buttons, best bid and ask for BTCUSDT, open orders and fills",
+            "caption": "The monitoring screen, with live prices, orders and fills."
+        }
+    ]
+}
