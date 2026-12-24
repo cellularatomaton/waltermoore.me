@@ -10,6 +10,11 @@
         "caption": "In development: the register. Sample data."
     },
     {
+        "slug": "voxy-ai",
+        "alt": "Voxy's website, with a sample chat between a visitor and an AI agent",
+        "caption": "AI agents that answered from each client's own knowledge base, 2023–2024."
+    },
+    {
         "slug": "strategy-lab",
         "alt": "Strategy Lab's graph editor: a trading strategy drawn as connected components on a dark canvas",
         "caption": "Traders designed strategies as graphs before writing code."

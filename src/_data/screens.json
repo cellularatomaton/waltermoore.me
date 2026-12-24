@@ -56,5 +56,17 @@
             "alt": "A dark screen with start and stop buttons, best bid and ask for BTCUSDT, open orders and fills",
             "caption": "The monitoring screen, with live prices, orders and fills."
         }
+    ],
+    "voxy-ai": [
+        {
+            "file": "site.webp",
+            "alt": "Voxy's website, with the headline \"AI agents that knew the business they spoke for\" beside a sample chat between a visitor and a law firm's agent",
+            "caption": "Voxy's website. The chat is an illustration, not a real conversation."
+        },
+        {
+            "file": "architecture.webp",
+            "alt": "Architecture diagram: a chat widget on the client's website and an agent runtime on Steamship both call a GraphQL API on Google Cloud, which is backed by Postgres and an admin dashboard. The runtime calls OpenAI.",
+            "caption": "The system as deployed in late 2023."
+        }
     ]
 }
