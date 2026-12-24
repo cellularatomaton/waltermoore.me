@@ -1,6 +1,31 @@
 {
     "joynt-platform": [
         {
+            "file": "releaf-menu.webp",
+            "alt": "Releaf Newton's online menu, with category tiles drawn like national park signs: flower, edibles, pre-rolls, vape carts and more",
+            "caption": "Releaf Newton's online store, live in New Jersey."
+        },
+        {
+            "file": "greenlight-menu.webp",
+            "alt": "Greenlight Apothecary's online menu, with black category tiles showing product photos",
+            "caption": "Greenlight Apothecary's store: the same platform with its own branding."
+        },
+        {
+            "file": "filters.webp",
+            "alt": "Left, the filter panel on a phone with Hybrid and Flower ticked, and options for brand, type, size and terpenes with product counts. Right, the matching products on a desktop.",
+            "caption": "Search filters on a phone, and the filtered results on a desktop."
+        },
+        {
+            "file": "product.webp",
+            "alt": "A product page with a photo, description, quantity and Add to cart button, and a list of the product's facts and lab results",
+            "caption": "Product details, including lab results."
+        },
+        {
+            "file": "cart.webp",
+            "alt": "A shopping cart with two products, quantity buttons, the discount saved and the cart total",
+            "caption": "The cart, with a store discount applied."
+        },
+        {
             "file": "signage.webp",
             "alt": "An in-store TV menu listing eight products in two columns, with photos, strength, type and price",
             "caption": "Digital menu for in-store TVs."
@@ -9,18 +34,18 @@
     "joynt-store-platform": [
         {
             "file": "register.webp",
-            "alt": "The register: a product grid with category buttons on the left, and a sale for one customer with tax and total on the right",
-            "caption": "The register, with several orders open at once. Sample data."
+            "alt": "The register: a grid of edibles with photos and prices under category buttons, and the current sale with tax and total on the right",
+            "caption": "The register, with a sale in progress."
         },
         {
-            "file": "fulfillment.webp",
-            "alt": "The fulfillment board, with orders in columns from Pending to Fulfilled",
-            "caption": "Orders move across the fulfillment board as staff pick and check them. Sample data."
+            "file": "dashboard.webp",
+            "alt": "The dashboard, with today's sales, transactions, active customers and low stock items above a grid of modules such as Point of Sale, Inventory and Compliance",
+            "caption": "The dashboard, with the day's numbers and the platform's modules."
         },
         {
-            "file": "inventory.webp",
-            "alt": "The inventory page, with stock totals, shortcuts for receiving and transfers, and a list of recent stock movements",
-            "caption": "Inventory totals and recent stock movements. Sample data."
+            "file": "segment.webp",
+            "alt": "A form for a customer segment called Top Spenders, with rules for customer type, monetary score and lifetime value",
+            "caption": "Building a customer segment from rules. Customers join it automatically when they match."
         }
     ],
     "arbmageddon": [
@@ -40,6 +65,35 @@
             "file": "monitor.webp",
             "alt": "A dark screen with start and stop buttons, best bid and ask for BTCUSDT, open orders and fills",
             "caption": "The monitoring screen, with live prices, orders and fills."
+        }
+    ],
+    "voxy-ai": [
+        {
+            "file": "site.webp",
+            "alt": "Voxy's website, with the headline \"AI agents that knew the business they spoke for\" beside a sample chat between a visitor and a law firm's agent",
+            "caption": "Voxy's website. The chat is an illustration, not a real conversation."
+        },
+        {
+            "file": "architecture.webp",
+            "alt": "Architecture diagram: a chat widget on the client's website and an agent runtime on Steamship both call a GraphQL API on Google Cloud, which is backed by Postgres and an admin dashboard. The runtime calls OpenAI.",
+            "caption": "The system as deployed in late 2023."
+        }
+    ],
+    "wdi-career-coach": [
+        {
+            "file": "goals.webp",
+            "alt": "A job seeker's dashboard: three goals with progress bars, next to a pie chart of the jobs they qualify for",
+            "caption": "A job seeker's goals and the jobs they qualify for. Design mockup with sample data."
+        },
+        {
+            "file": "chat.webp",
+            "alt": "A chat between a job seeker and the coach, with a box for asking a question",
+            "caption": "The coaching chat. Design mockup with placeholder text."
+        },
+        {
+            "file": "jobs.webp",
+            "alt": "An admin list of job descriptions, each with its category, job type and number of open positions",
+            "caption": "The job descriptions staff manage. Design mockup with sample data."
         }
     ]
 }

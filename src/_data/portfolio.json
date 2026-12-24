@@ -41,7 +41,7 @@
         "title": "Voxy: Managed Conversational AI",
         "summary": "AI agents that qualify leads, follow up and hand off to a person, each grounded in the client's own knowledge base.",
         "image": "voxy-ai-1.webp",
-        "urls": ["https://github.com/voxy-ai/guides"],
+        "urls": ["https://voxy.tech"],
         "skills": ["AI Agents", "LLM Applications", "Retrieval-Augmented Generation", "Conversational AI", "Product Management", "Startup", "Engineering", "Cloud Architecture", "Technical Writing"],
         "languages": ["TypeScript", "JavaScript", "Python", "SQL"],
         "tools": ["LangChain", "Steamship", "OpenAI", "PaLM", "Google Document AI", "Prisma", "PostgreSQL", "Redis", "Apollo Server", "Apollo Client", "TypeGraphQL", "React", "React Admin", "Gatsby", "Vite", "styled-components", "Auth0", "HubSpot", "Express", "tsoa", "Swagger", "Node.js", "Google Cloud Pub/Sub", "Cloud SQL", "Cloud Build", "Cloud Storage", "Docker"],

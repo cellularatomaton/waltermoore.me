@@ -1,13 +1,23 @@
 [
     {
         "slug": "joynt-platform",
-        "alt": "An in-store TV menu listing products with photos and prices",
-        "caption": "In production: online stores, kiosks and in-store TV menus."
+        "alt": "Releaf Newton's online menu, with category tiles drawn like national park signs",
+        "caption": "In production: Releaf Newton's online store."
     },
     {
         "slug": "joynt-store-platform",
-        "alt": "A point of sale register with a product grid and a customer's current sale",
-        "caption": "In development: the register. Sample data."
+        "alt": "A point of sale register with product photos and the current sale",
+        "caption": "In development: the register."
+    },
+    {
+        "slug": "voxy-ai",
+        "alt": "Voxy's website, with a sample chat between a visitor and an AI agent",
+        "caption": "AI agents that answered from each client's own knowledge base, 2023–2024."
+    },
+    {
+        "slug": "wdi-career-coach",
+        "alt": "Mockup of a job seeker's dashboard, with goals and a chart of the jobs they qualify for",
+        "caption": "A job seeker's dashboard for a New York workforce program. Design mockup."
     },
     {
         "slug": "strategy-lab",
@@ -18,15 +28,5 @@
         "slug": "arbmageddon",
         "alt": "A network graph of currencies linked to the exchanges that trade them",
         "caption": "Exchanges and assets as a graph, to find arbitrage loops."
-    },
-    {
-        "slug": "bybit-market-maker",
-        "alt": "A dark trading screen with best bid and ask, open orders and fills",
-        "caption": "Live prices, orders and fills for a market-making strategy."
-    },
-    {
-        "slug": "gpu-mining",
-        "alt": "A 3D model of a server rack filled with graphics cards and fans",
-        "caption": "The rack, modeled in SketchUp."
     }
 ]
