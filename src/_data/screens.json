@@ -1,6 +1,21 @@
 {
     "joynt-platform": [
         {
+            "file": "releaf-menu.webp",
+            "alt": "Releaf Newton's online menu, with category tiles drawn like national park signs: flower, edibles, pre-rolls, vape carts and more",
+            "caption": "Releaf Newton's online store, live in New Jersey."
+        },
+        {
+            "file": "greenlight-menu.webp",
+            "alt": "Greenlight Apothecary's online menu, with black category tiles showing product photos",
+            "caption": "Greenlight Apothecary's store: the same platform with its own branding."
+        },
+        {
+            "file": "releaf-products.webp",
+            "alt": "A grid of flower products in Releaf Newton's store, with photos, brands and strain types",
+            "caption": "Browsing a category at Releaf Newton."
+        },
+        {
             "file": "signage.webp",
             "alt": "An in-store TV menu listing eight products in two columns, with photos, strength, type and price",
             "caption": "Digital menu for in-store TVs."
