@@ -16,8 +16,8 @@
     },
     {
         "slug": "wdi-career-coach",
-        "alt": "Mockup of a job seeker's dashboard, with goals and a chart of the jobs they qualify for",
-        "caption": "A job seeker's dashboard for a New York workforce program. Design mockup."
+        "alt": "Diagram of a chat message going from the browser to WordPress, on to OpenAI, and back as a reply",
+        "caption": "A coach for a New York workforce program that keeps one ongoing conversation per person."
     },
     {
         "slug": "strategy-lab",
