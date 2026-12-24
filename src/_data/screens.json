@@ -38,14 +38,14 @@
             "caption": "The register, with a sale in progress."
         },
         {
-            "file": "fulfillment.webp",
-            "alt": "The fulfillment board, with orders in columns from Pending to Fulfilled",
-            "caption": "Orders move across the fulfillment board as staff pick and check them. Sample data."
+            "file": "dashboard.webp",
+            "alt": "The dashboard, with today's sales, transactions, active customers and low stock items above a grid of modules such as Point of Sale, Inventory and Compliance",
+            "caption": "The dashboard, with the day's numbers and the platform's modules."
         },
         {
-            "file": "inventory.webp",
-            "alt": "The inventory page, with stock totals, shortcuts for receiving and transfers, and a list of recent stock movements",
-            "caption": "Inventory totals and recent stock movements. Sample data."
+            "file": "segment.webp",
+            "alt": "A form for a customer segment called Top Spenders, with rules for customer type, monetary score and lifetime value",
+            "caption": "Building a customer segment from rules. Customers join it automatically when they match."
         }
     ],
     "arbmageddon": [
