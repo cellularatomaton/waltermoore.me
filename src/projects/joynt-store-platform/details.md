@@ -6,7 +6,7 @@ Joynt's e-commerce, kiosks and digital signage have been in production with reta
 
 ## Two decisions I'm proudest of
 
-- **Pricing based on usage.** A small store pays for what it uses, so it can grow into the platform.
+- **Pricing based on usage.** Joynt's current products bill a flat monthly fee. When this platform launches, a store will pay for what it uses, so a small one can grow into it.
 - **Time travel.** The platform keeps earlier versions of its records instead of overwriting them. An operator or a regulator can see what the records said on a past date, not just what they say now.
 
 ## How it's built

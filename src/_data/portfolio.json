@@ -27,7 +27,7 @@
         "project-slug": "joynt-store-platform",
         "company-slug": "joynt",
         "title": "Store Operating Platform: POS, Inventory & Seed-to-Sale Tracking",
-        "summary": "A multi-tenant platform for point of sale, inventory tracking and CRM, in development, with usage-based pricing and a full history of its records.",
+        "summary": "A multi-tenant platform for point of sale, inventory tracking and CRM, in development, with a full history of its records and usage-based pricing planned for launch.",
         "image": "joynt-store-platform-1.webp",
         "urls": ["https://www.joyntshops.com"],
         "skills": ["Product Management", "Implementation", "Compliance", "AI Agents", "AI Enablement", "Engineering", "Cloud Architecture", "Dev Ops", "Data Modeling", "Technical Writing", "Documentation"],

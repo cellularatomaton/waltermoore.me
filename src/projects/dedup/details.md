@@ -1,4 +1,4 @@
-In futures trading, market data that arrives a moment sooner is worth paying for. Microwave links are faster than fiber but less reliable, so the same exchange packets were sent over both routes. At the far end, software kept the first copy of each packet and dropped the second.
+Microwave links carry market data faster than fiber, which is exactly why trading firms use them. The same exchange packets also traveled over fiber, so each one could arrive twice. At the far end, software kept the first copy of each packet and dropped the second.
 
 ![The exchange's packets travel by microwave and by fiber. At the destination the first copy of each packet goes on to the trading system and the later copy is dropped.](img/routes.webp)
 *Concept diagram: two routes, one clean stream.*
