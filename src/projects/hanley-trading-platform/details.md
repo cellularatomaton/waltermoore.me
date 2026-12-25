@@ -1,31 +1,17 @@
-# Hanley Group Trading Platform
+Hanley Group was a proprietary market maker in futures and options, later acquired by INTL FCStone. I started on a trading desk and went on to run software development, and I never stopped writing code.
 
-## Project Description
-The **Hanley Group Trading Platform** project involved the development and management of a high-frequency trading platform for proprietary market making in the futures and options markets. This platform was designed to optimize trading strategies, enhance operational efficiency, and improve the accuracy of market-making operations across multiple asset classes.
+## On the energy desk
 
-### Key Features:
-- **High-Frequency Trading Platform**:
-  - Developed using **C#**, **WPF**, and **FIX/FAST protocols** for low-latency and high-performance trading.
-  - Focused on proprietary market making in futures and options markets.
-- **Web Application for OTC Derivatives**:
-  - Designed and implemented a web application using **C#**, **WCF**, and **MVC**.
-  - Enabled valuation and book management of OTC term-structured derivatives.
-- **Financial Modeling**:
-  - Improved financial models for market making across asset classes, including:
-    - **Energy**, **foreign exchange**, **treasury**, and **agricultural futures and options**.
-  - Leveraged **Matlab**, **Python**, and **C#** to enhance trading strategies.
-- **Machine Learning**:
-  - Implemented and backtested **support vector machines** and **genetic algorithms** in the high-frequency trading platform.
+I was first embedded on the energy futures desk, where I developed pricing models and changed how the market-making operation executed its trades.
 
-### Contributions:
-- **Platform Development**: Built a scalable, high-frequency trading platform tailored for proprietary market-making needs.
-- **Derivative Valuation Tools**: Created advanced tools for OTC derivatives valuation and management.
-- **Financial Engineering**: Developed and refined models to improve trading strategy accuracy and efficiency.
-- **Technical Expertise**: Utilized a diverse tech stack, including WPF, FIX/FAST protocols, Matlab, Python, and C#, to deliver cutting-edge solutions.
+I personally built several trading strategies. The most complicated was an "N-Leg Spreader", which trades any number of related contracts together as one spread.
 
-### Outcomes:
-- Enhanced trading efficiency and profitability through robust high-frequency trading capabilities.
-- Improved decision-making and operational transparency with advanced valuation tools.
-- Supported strategic growth by optimizing models for diverse asset classes.
+## Manager of Financial Engineering
 
-This project demonstrates expertise in high-frequency trading platform development, financial modeling, and the creation of innovative tools for derivatives management in a competitive financial environment.
+I led five financial engineers who worked on the trading desks, and made sure the platform's interfaces and APIs supported what every strategy needed. We built pricing and risk models for energy, foreign exchange, treasury and agricultural futures and options in MATLAB, Python and C#. I also implemented and backtested support vector machines and genetic algorithms.
+
+## Director of Software Development
+
+I led a team of 15 across engineering, database, QA and deployment. We built new exchange adapters, new strategies and the trading interface (C#, WPF, FIX/FAST), and I approved every code review.
+
+I also designed and built a web application for valuing over-the-counter derivatives and managing the book (C#, WCF, MVC).

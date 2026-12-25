@@ -2,7 +2,7 @@
     {
         "headline": "Seven of seven subsidiaries on one reporting platform",
         "company": "INTL FCStone",
-        "problem": "Seven US subsidiaries, each on its own legacy systems, had to report trades to the CFTC.",
+        "problem": "New Dodd-Frank rules meant seven US subsidiaries, each on its own systems, had to report trades to the CFTC.",
         "work": "I met with each one, often onsite, to learn its systems, then built the platform myself, full stack (C#, RabbitMQ, FIXML).",
         "result": "All seven adopted it in about 18 months.",
         "url": "/projects/large-trader-reporting/",

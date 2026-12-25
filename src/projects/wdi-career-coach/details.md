@@ -18,4 +18,6 @@ The program serves two groups, so the data has two sides. Job seekers keep their
 
 All eight record types extend one base class. It registers the type in WordPress, defines its fields, and gives it the same create, read, update and delete API, so adding a type means listing its fields instead of writing new endpoints.
 
-I no longer have access to the running system, so I drew these diagrams from the plugin's code.
+Not everything needed a language model. For plain search I recommended Algolia, and left the groundwork for it in the plugin.
+
+I handed the project over when the contract ended. I no longer have access to the running system, so I drew these diagrams from the plugin's code.
