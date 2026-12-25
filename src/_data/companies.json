@@ -45,7 +45,7 @@
         "subtitle": "Workforce Development Institute (WDI): NY",
         "name": "Workforce Development Institute (WDI)",
         "location": "NY",
-        "date": "Nov 2023 – Feb 2024",
+        "date": "Nov 2023 – Apr 2024",
         "urls": ["https://wdiny.org"],
         "image": "wdi.svg",
         "slug": "cwi",
@@ -69,7 +69,7 @@
         "urls": ["https://guavatech.com"],
         "image": "guavatech.jpg",
         "slug": "guavatech",
-        "description": "As Chief Architect and Lead Developer, I optimized and extended high-frequency trading systems using Java, Python, and C++. I also led the design and deployment of a custom market analytics suite and integrated disparate systems using RabbitMQ. Additionally, I  improved low-latency message deduplication software."
+        "description": "Reverse engineered a trading system bought at auction, then ran and extended it in S&P and Treasury futures as chief architect and lead developer (Java, Python, C++). Built Strategy Lab on top of it by myself: a graphical language for assembling trading systems from components. Adapted the C code that deduplicated market data sent over microwave links to new exchanges."
     },{
         "title": "Head of Transactional Data Exchange",
         "subtitle": "INTL FCStone Inc: Chicago, IL",
@@ -89,7 +89,7 @@
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
         "image": "intl-hanley.jpg",
         "slug": "hgc",
-        "description": "As INTL Hanley Director Of Software Development (Jun 2010 - Jan 2012): Developed, managed, operated and delivered C#, WPF, FIX/FAST based high frequency trading platform for proprietary market making in the futures and options markets. Designed and implemented C#, WCF and MVC based web application for OTC term structured derivatives valuation and book management."
+        "description": "Led a team of 15 across engineering, database, QA and deployment, building a high-frequency market-making platform for futures and options (C#, WPF, FIX/FAST): new exchange adapters, new strategies and the trading interface. Approved every code review and kept writing code throughout. Designed and built a web application for valuing OTC derivatives and managing the book (C#, WCF, MVC)."
     },{
         "title": "Manager of Financial Engineering",
         "subtitle": "Hanley Group: Chicago, IL",
@@ -99,7 +99,7 @@
         "urls": ["https://web.archive.org/web/20110304005706/http://www.hanleygroup.com/"],
         "image": "hanley.png",
         "slug": "hanley",
-        "description": "Developed and improved financial models for market making energy, foreign exchange, treasury and agricultural futures and options, leveraging Matlab, Python and C# based toolsets."
+        "description": "Started on the energy futures desk, developing pricing models and execution changes for market making, and built several trading strategies, including an \"N-Leg Spreader\". Then led five financial engineers who worked on the trading desks, covering energy, foreign exchange, treasury and agricultural futures and options (MATLAB, Python, C#)."
     },{
         "title": "It's Me!",
         "subtitle": "Personal Projects",

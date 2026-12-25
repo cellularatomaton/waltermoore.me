@@ -79,21 +79,18 @@
             "caption": "The system as deployed in late 2023."
         }
     ],
-    "wdi-career-coach": [
+    "lottery-simulation": [
         {
-            "file": "goals.webp",
-            "alt": "A job seeker's dashboard: three goals with progress bars, next to a pie chart of the jobs they qualify for",
-            "caption": "A job seeker's goals and the jobs they qualify for. Design mockup with sample data."
-        },
+            "file": "odds.webp",
+            "alt": "Four charts of the chance of winning one license as the number of teams grows from 21 to 200, for a team submitting 1, 5, 10 or 20 applications. More applications keep the odds higher.",
+            "caption": "The chance of winning at least one license in the Cook County region, by how many applications a team submits. Each line is a different average number of applications per team (ρ). From the whitepaper."
+        }
+    ],
+    "equiseed": [
         {
-            "file": "chat.webp",
-            "alt": "A chat between a job seeker and the coach, with a box for asking a question",
-            "caption": "The coaching chat. Design mockup with placeholder text."
-        },
-        {
-            "file": "jobs.webp",
-            "alt": "An admin list of job descriptions, each with its category, job type and number of open positions",
-            "caption": "The job descriptions staff manage. Design mockup with sample data."
+            "file": "lending.webp",
+            "alt": "A lender sends ETH to a smart contract lending pool and receives EST tokens; the pool lends the ETH to a dispensary, an infuser and a craft grower",
+            "caption": "How lending would work: lenders fund a pool, receive EST tokens in return, and the pool lends to license holders. From the whitepaper."
         }
     ]
 }
